@@ -3,11 +3,18 @@ from mistralai.client import Mistral
 
 MODEL = "open-mistral-nemo"
 
-api_key = "WvFVga3uNDYHnKEj6IBr8jAvF0uMR7yu"
+# Key: api_key.txt next to this script (see api_key.example.txt), else the MISTRAL_API_KEY environment variable.
+api_key_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "api_key.txt")
+api_key = ""
+if os.path.isfile(api_key_file):
+    with open(api_key_file, "r", encoding="utf-8") as f:
+        api_key = f.read().strip()
+if not api_key:
+    api_key = os.environ.get("MISTRAL_API_KEY", "").strip()
 
 if not api_key:
     raise RuntimeError(
-        "Missing MISTRAL_API_KEY. Set it first in your terminal."
+        "Missing Mistral API key: put it in api_key.txt next to this script, or set MISTRAL_API_KEY."
     )
 
 client = Mistral(api_key=api_key)

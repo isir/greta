@@ -97,7 +97,8 @@ bin/Common/Data/TurnManagement/sam_vap/**/*.ckpt
 **/*.MOV
 
 # Repo cleanup: compiled files, build outputs, secrets, runtime files
-*.class
+# Jython caches only: other tracked .class files are vendored libraries (Flipper, ActiveMQ)
+*$py.class
 *.pyc
 __pycache__/
 **/build/

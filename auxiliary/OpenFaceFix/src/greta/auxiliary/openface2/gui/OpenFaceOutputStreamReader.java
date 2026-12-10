@@ -348,14 +348,6 @@ public class OpenFaceOutputStreamReader extends javax.swing.JFrame implements AU
         buttonPanelFiller2 = new javax.swing.Box.Filler(new java.awt.Dimension(0, 0), new java.awt.Dimension(0, 0), new java.awt.Dimension(0, 32767));
         upButton = new javax.swing.JButton();
         downButton = new javax.swing.JButton();
-        jPanel2 = new javax.swing.JPanel();
-        filterCheckBox = new javax.swing.JCheckBox();
-        jSpinnerfilterMaxQueueSize = new javax.swing.JSpinner();
-        jSpinnerfilterPow = new javax.swing.JSpinner();
-        jSpinnerSendOSCPort = new javax.swing.JSpinner();
-        jCheckBoxSendOSC = new javax.swing.JCheckBox();
-        jCheckBox2 = new javax.swing.JCheckBox();
-        performCheckBox = new javax.swing.JCheckBox();
 
         csvFileChooser.setFileFilter(csvReader.getFileFilter());
 
@@ -734,74 +726,6 @@ public class OpenFaceOutputStreamReader extends javax.swing.JFrame implements AU
 
         outputPanel.add(outputButtonPanel, java.awt.BorderLayout.EAST);
 
-        jPanel2.setBorder(javax.swing.BorderFactory.createTitledBorder("Filter"));
-        jPanel2.setToolTipText("Fitler");
-        jPanel2.setName("Filter"); // NOI18N
-        jPanel2.setLayout(new java.awt.GridLayout(2, 2));
-
-        filterCheckBox.setText("On");
-        filterCheckBox.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                filterCheckBoxActionPerformed(evt);
-            }
-        });
-        jPanel2.add(filterCheckBox);
-
-        jSpinnerfilterMaxQueueSize.setModel(new javax.swing.SpinnerNumberModel(5, 1, 100, 1));
-        jSpinnerfilterMaxQueueSize.addChangeListener(new javax.swing.event.ChangeListener() {
-            public void stateChanged(javax.swing.event.ChangeEvent evt) {
-                jSpinnerfilterMaxQueueSizeStateChanged(evt);
-            }
-        });
-        jPanel2.add(jSpinnerfilterMaxQueueSize);
-
-        jSpinnerfilterPow.setModel(new javax.swing.SpinnerNumberModel(0.0d, 0.0d, null, 1.0d));
-        jSpinnerfilterPow.setEditor(new javax.swing.JSpinner.NumberEditor(jSpinnerfilterPow, "0.00"));
-        jSpinnerfilterPow.setValue(zeroMQReader.getFilterPow());
-        jSpinnerfilterPow.addChangeListener(new javax.swing.event.ChangeListener() {
-            public void stateChanged(javax.swing.event.ChangeEvent evt) {
-                jSpinnerfilterPowStateChanged(evt);
-            }
-        });
-        jPanel2.add(jSpinnerfilterPow);
-
-        jSpinnerSendOSCPort.setModel(new javax.swing.SpinnerNumberModel(6000, 6000, 99999, 1));
-        jSpinnerSendOSCPort.setValue(getOscOutPort());
-        jSpinnerSendOSCPort.addChangeListener(new javax.swing.event.ChangeListener() {
-            public void stateChanged(javax.swing.event.ChangeEvent evt) {
-                jSpinnerSendOSCPortStateChanged(evt);
-            }
-        });
-        jPanel2.add(jSpinnerSendOSCPort);
-
-        jCheckBoxSendOSC.setSelected(useOSC);
-        jCheckBoxSendOSC.setText("OSCOut");
-        jCheckBoxSendOSC.addChangeListener(new javax.swing.event.ChangeListener() {
-            public void stateChanged(javax.swing.event.ChangeEvent evt) {
-                jCheckBoxSendOSCStateChanged(evt);
-            }
-        });
-        jPanel2.add(jCheckBoxSendOSC);
-
-        jCheckBox2.setText("Flipper");
-        jCheckBox2.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jCheckBox2ActionPerformed(evt);
-            }
-        });
-        jPanel2.add(jCheckBox2);
-
-        performCheckBox.setText("Perform");
-        performCheckBox.setMargin(new java.awt.Insets(10, 2, 2, 2));
-        performCheckBox.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                performCheckBoxActionPerformed(evt);
-            }
-        });
-        jPanel2.add(performCheckBox);
-
-        outputPanel.add(jPanel2, java.awt.BorderLayout.PAGE_END);
-
         centerPanel.add(outputPanel, java.awt.BorderLayout.CENTER);
 
         mainPanel.add(centerPanel, java.awt.BorderLayout.CENTER);
@@ -1053,52 +977,10 @@ public class OpenFaceOutputStreamReader extends javax.swing.JFrame implements AU
         // TODO add your handling code here:
     }//GEN-LAST:event_performCheckBoxActionPerformed
 
-    private void connectMODIFFActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_connectMODIFFActionPerformed
-        // TODO add your handling code here:
-        if (this.cm.isPositive_manager()== false){
-            this.cm.setPositive_manager(true);
-            //System.out.println(" ON ENTRE DANS LE START SERVER");
-            //startServer("50150","134.157.19.61");
-            // String host = zeroMQHostTextField.getText();
-            // String port = zeroMQPortTextField.getText();
-            // startServer("50150","localhost");
-
-            String host = "localhost";
-            String port = "5560";
-
-            startServer(host,port);
-            this.flag = true;
-        }
-        else {
-            this.cm.setPositive_manager(false);
-            this.flag = false;
-            if (IsConnected == true){
-                try {
-                    server.stopConnection();
-                } catch (IOException ex) {
-                    Logger.getLogger(OpenFaceOutputStreamReader.class.getName()).log(Level.SEVERE, null, ex);
-                }
-            }
-         }    }//GEN-LAST:event_connectMODIFFActionPerformed
-
-    private void jCheckBox1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jCheckBox1ActionPerformed
-    if (jCheckBox1.isSelected()) {
-        
-        try {
-      
-        String basePath = System.getProperty("user.dir"); // gets the current working directory
-        System.out.println(basePath);
-        String batRelativePath = "Common\\Data\\MODIFF\\bat_run_modiff.bat";
-        String fullBatPath = basePath + "\\" + batRelativePath;
-        System.out.println(fullBatPath);
-        String command = "cmd /c start \"\" \"" + fullBatPath + "\"";
-        Process p = Runtime.getRuntime().exec(command);
-    } catch (IOException ex) {
-        ex.printStackTrace();
-    }  
-    }
-    else{}
-    }//GEN-LAST:event_jCheckBox1ActionPerformed
+    private void filterCheckBoxActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_filterCheckBoxActionPerformed
+        zeroMQReader.setUseFilter(filterCheckBox.isSelected());
+        csvReader.setUseFilter(filterCheckBox.isSelected());
+    }//GEN-LAST:event_filterCheckBoxActionPerformed
 
     private void SamVapActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_SamVapActionPerformed
         // TODO add your handling code here:

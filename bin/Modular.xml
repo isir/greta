@@ -140,6 +140,7 @@
                 <item module="FAP File Writer" name="FAP File Writer"/>
                 <item module="BAP File Writer" name="BAP File Writer"/>
                 <item module="Audio File Writer" name="Audio File Writer"/>
+                <item module="Frame Recorder" name="Frame Recorder"/>
             </menu>
 
             <menu name="Tools">
@@ -514,6 +515,10 @@
         </module>
         <module name="Audio File Writer" style="Animations">
             <object class="greta.core.util.audio.SaveAudioPerformer" lib_id="greta_util"/>
+        </module>
+        <module name="Frame Recorder" style="Animations">
+            <object class="greta.core.animation.mpeg4.file.FrameRecorder" lib_id="greta_mpeg4"/>
+            <parameter default="output/headless" get_method="getOutputDirectory" get_on="object" name="outputDirectory" set_method="setOutputDirectory" set_on="object" type="string"/>
         </module>
         <module name="BAP File Writer" style="Animations">
             <object class="greta.core.animation.mpeg4.bap.file.BAPFileWriter" lib_id="greta_mpeg4"/>

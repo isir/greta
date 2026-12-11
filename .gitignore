@@ -95,3 +95,21 @@ bin/Common/Data/TurnManagement/sam_vap/**/*.ckpt
 **/*.MP4
 **/*.mov
 **/*.MOV
+
+# Repo cleanup: compiled files, build outputs, secrets, runtime files
+# Jython caches only: other tracked .class files are vendored libraries (Flipper, ActiveMQ)
+*$py.class
+*.pyc
+__pycache__/
+**/build/
+**/api_key.txt
+**/SPEECH_KEY.txt
+**/*_Activation_Key.txt
+.env
+*.env
+bin/*.wav
+bin/fml_to_bml.xml
+bin/Common/Data/AzureTTS/output*.wav
+bin/Common/Data/AzureTTS/ssml[0-9]*.txt
+bin/Common/Data/AzureTTS/python_log.txt
+bin/log_*.txt

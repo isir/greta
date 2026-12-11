@@ -6,3 +6,24 @@
 *.java text eol=lf
 *.xml text eol=lf
 *.md text eol=lf
+*.sh text eol=lf
+
+# Binaries: never convert, never diff
+*.jar binary
+*.dll binary
+*.so binary
+*.exe binary
+*.mesh binary
+*.skeleton binary
+*.dds binary
+*.png binary
+*.jpg binary
+*.tga binary
+*.pt binary
+*.ckpt binary
+*.npy binary
+*.wav binary
+*.mp3 binary
+*.class binary
+*.pyc binary
+*.zip binary

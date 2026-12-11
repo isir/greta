@@ -115,3 +115,6 @@ bin/Common/Data/AzureTTS/python_log.txt
 bin/log_*.txt
 # Frame Recorder output (minimal-headless config)
 bin/output/
+
+.venv/
+.pytest_cache/

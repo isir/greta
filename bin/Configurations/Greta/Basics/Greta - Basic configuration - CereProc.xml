@@ -41,7 +41,7 @@
                     module="BML File Reader" name="BML File Reader"
                     w="80.0" x="130.0" y="30.0">
                     <parameter name="fileName" value=""/>
-                    <window h="143" visible="true" w="792" x="158" y="-1137"/>
+                    <window h="143" visible="true" w="792" x="20" y="200"/>
                 </element>
                 <element h="230.0"
                     id="Behavior Planner - 1544700734561-356"
@@ -100,7 +100,7 @@
                     id="NVBG_MM_Controller - 1619462027713-169"
                     module="NVBG_MM_Controller"
                     name="NVBG_MM_Controller" w="80.0" x="240.0" y="30.0">
-                    <window h="140" visible="true" w="324" x="164" y="-988"/>
+                    <window h="140" visible="true" w="324" x="20" y="360"/>
                 </element>
                 <element h="50.0"
                     id="Rest_Pose_Setter - 1621595871295-438"
@@ -114,7 +114,7 @@
                     name="FML File Reader Meaning Miner" w="80.0"
                     x="30.0" y="30.0">
                     <parameter name="fileName" value="D:\takeshi\NetBeansProjects\greta-master\greta\bin\Examples\DemoEN\MeaningMiner_FML_Example.xml"/>
-                    <window h="138" visible="true" w="792" x="158" y="-1281"/>
+                    <window h="138" visible="true" w="792" x="20" y="40"/>
                 </element>
             </element>
         </element>
@@ -126,7 +126,7 @@
             <parameter name="roll" value="0.0"/>
             <parameter name="pitch" value="-0.052931178361177444"/>
             <parameter name="yaw" value="-0.029251696541905403"/>
-            <window h="1148" visible="true" w="976" x="1385" y="-1245"/>
+            <window h="800" visible="true" w="700" x="820" y="10"/>
         </element>
     </elements>
     <connections>

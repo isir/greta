@@ -1,0 +1,20 @@
+[project]
+name = "greta-workspace"
+version = "0.0.0"
+requires-python = ">=3.11"
+dependencies = ["greta-client"]
+
+[dependency-groups]
+dev = ["pytest", "numpy"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+greta-client = { workspace = true }
+
+[tool.uv.workspace]
+members = ["clients/python"]
+
+[tool.pytest.ini_options]
+testpaths = ["clients/python/tests"]

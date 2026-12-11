@@ -164,6 +164,7 @@
             <menu name="Network Connections">
                 <menu name="ActiveMQ">
                     <item module="ActiveMQ Broker" name="Broker"/>
+                    <item module="ActiveMQ Embedded Broker" name="Embedded Broker"/>
                     <menu name="Senders">
                         <item module="ActiveMQ FML Sender" name="FML Sender"/>
                         <item module="ActiveMQ BML Sender" name="BML Sender"/>
@@ -581,6 +582,12 @@
         <module name="AzureTTS">
             <object class="greta.auxiliary.tts.azuretts.AzureTTSFrame" lib_id="greta_azuretts"/>
             <frame type="object"/>            
+        </module>
+        <module name="ActiveMQ Embedded Broker">
+            <object class="greta.auxiliary.activemq.EmbeddedBroker" lib_id="greta_activemq"/>
+            <frame type="noFrame"/>
+            <parameter default="61616" get_method="getOpenwirePort" get_on="object" name="openwire_port" set_method="setOpenwirePort" set_on="object" type="string"/>
+            <parameter default="61613" get_method="getStompPort" get_on="object" name="stomp_port" set_method="setStompPort" set_on="object" type="string"/>
         </module>
         <module name="ActiveMQ Broker">
             <object class="greta.auxiliary.activemq.Broker" lib_id="greta_activemq"/>

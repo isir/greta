@@ -113,3 +113,5 @@ bin/Common/Data/AzureTTS/output*.wav
 bin/Common/Data/AzureTTS/ssml[0-9]*.txt
 bin/Common/Data/AzureTTS/python_log.txt
 bin/log_*.txt
+# Frame Recorder output (minimal-headless config)
+bin/output/

@@ -58,11 +58,13 @@
                     <parameter name="scaleZ" value="1.0"/>
                     <window h="178" visible="false" w="457" x="10" y="10"/>
                 </element>
-                <element h="50.0" id="ActiveMQ FML Receiver - 1765500000000-001" module="ActiveMQ FML Receiver" name="ActiveMQ FML Receiver" w="80.0" x="30" y="350">
+                <element h="50.0" id="ActiveMQ Cancelable FML Receiver - 1765500000000-007" module="ActiveMQ Cancelable FML Receiver" name="ActiveMQ Cancelable FML Receiver" w="80.0" x="30" y="350">
                     <parameter name="host" value="localhost"/>
                     <parameter name="port" value="61616"/>
                     <parameter name="topic" value="greta.input.FML"/>
                     <parameter name="isQueue" value="false"/>
+                    <parameter name="cancel_topic" value="greta.input.cancel"/>
+                    <parameter name="rest_pose" value="rest=along"/>
                     <window h="166" visible="false" w="352" x="0" y="0"/>
                 </element>
                 <element h="50.0" id="AzureTTS - 1571148425368-281" module="AzureTTS" name="AzureTTS" w="80.0" x="540.0" y="30.0"/>
@@ -123,10 +125,12 @@
         <connection connector="addLogOutput" source="Logs - 1544700696093-682" target="Log Frame - 1544700702468-724"/>
         <connection connector="AUEmitterToAUPerformer" source="Face Keyframe Performer - 1554477530493-927" target="Simple AU Performer - 1544701096226-322"/>
         <connection connector="LipSourceForLipBlender" source="Lip Model - 1544701091338-924" target="Lip Blender - 1554477549928-147"/>
-        <connection connector="IntentionEmitterToIntentionPerformer" source="ActiveMQ FML Receiver - 1765500000000-001" target="Behavior Planner - 1544701075130-575"/>
+        <connection connector="IntentionEmitterToIntentionPerformer" source="ActiveMQ Cancelable FML Receiver - 1765500000000-007" target="Behavior Planner - 1544701075130-575"/>
         <connection connector="FAPFrameEmitterToFAPFramePerformer" source="Lip Blender - 1554477549928-147" target="ActiveMQ FAP Sender - 1765500000000-003"/>
         <connection connector="BAPFrameEmitterToBAPFramePerformer" source="Animation Keyframe Performer - 1544701084817-460" target="ActiveMQ BAP Sender - 1765500000000-004"/>
         <connection connector="SignalEmitterToKeyFramePerformer" source="Behavior Realizer - 1544713018144-582" target="ActiveMQ Audio Sender - 1765500000000-005"/>
         <connection connector="addFeedbackInput" source="Behavior Realizer - 1544713018144-582" target="ActiveMQ BML Callbacks Sender - 1765500000000-006"/>
+        <connection connector="SignalEmitterToSignalPerformer" source="ActiveMQ Cancelable FML Receiver - 1765500000000-007" target="Behavior Realizer - 1544713018144-582"/>
+        <connection connector="AudioEmitter To AudioPerformer" source="ActiveMQ Cancelable FML Receiver - 1765500000000-007" target="MPEG4 Animatable - 1544701103065-914"/>
     </connections>
 </modulated>

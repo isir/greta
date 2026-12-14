@@ -69,7 +69,7 @@ public class AudioSender extends Sender<Object> implements KeyframePerformer{
     @Override
     public void performKeyframes(List<Keyframe> keyframes, ID requestId) {
         for(Keyframe kf : keyframes){
-            if(kf instanceof AudioKeyFrame){
+            if(kf instanceof AudioKeyFrame && ((AudioKeyFrame)kf).getAudio() != null){
                 AudioKeyFrame akf = (AudioKeyFrame)kf;
 
                 HashMap<String,Object> map = new HashMap<String,Object>();

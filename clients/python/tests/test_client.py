@@ -115,3 +115,18 @@ async def test_async_callback():
     rid = await c.speak("<fml-apml/>")
     feedback(c, rid, "start")
     await asyncio.wait_for(got.wait(), 1)
+
+
+async def test_slow_reader_drops_oldest_and_counts():
+    c = GretaClient(queue_size=2)
+    c._conn = FakeConn()
+    c._loop = asyncio.get_running_loop()
+    rid = await c.speak("<fml-apml/>")
+    reader = asyncio.ensure_future(c.frames().__anext__())
+    await asyncio.sleep(0)
+    fap(c, rid)
+    await asyncio.sleep(0)
+    assert reader.done()
+    for _ in range(5):
+        fap(c, rid)
+    assert c.dropped == {"frames": 3, "audio": 0}

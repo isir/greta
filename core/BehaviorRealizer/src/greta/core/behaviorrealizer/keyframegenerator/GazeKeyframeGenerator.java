@@ -985,6 +985,7 @@ public class GazeKeyframeGenerator extends KeyframeGenerator implements Environm
                         AUKeyFrame auKeyFrame = new AUKeyFrame("AUs_at_"+time, time, frame);
                         outputKeyframe.add(auKeyFrame);
                     }
+                    interpolator.clear();
                 } else {
                     boolean left; // TODO FIXME left, up and pitch are assigned but never used, why keep them ?
                     boolean up;

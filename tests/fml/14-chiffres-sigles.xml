@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fml-apml>
+	<bml>
+		<speech id="s1" start="0.0" language="english" voice="marytts" type="SAPI4" text="">
+			<description level="1" type="gretabml"><reference>tmp/from-fml-apml.pho</reference></description>
+			<tm id="tm1"/>On 12/03/2025, at 9:45,
+			<tm id="tm2"/>the CNRS and the NASA signed 3 contracts
+			<tm id="tm3"/>worth 1,250,000 dollars; really?
+			<tm id="tm4"/>
+			<boundary type="LL" id="s1b" start="s1:tm4" end="s1:tm4+0.5"/>
+		</speech>
+	</bml>
+	<fml>
+	</fml>
+</fml-apml>

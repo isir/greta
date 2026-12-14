@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fml-apml>
+	<bml>
+		<speech id="s1" start="0.0" language="english" voice="marytts" type="SAPI4" text="">
+			<description level="1" type="gretabml"><reference>tmp/from-fml-apml.pho</reference></description>
+			<tm id="tm1"/>Look over there,
+			<tm id="tm2"/>on your left.
+			<tm id="tm3"/>
+			<boundary type="LL" id="s1b" start="s1:tm3" end="s1:tm3+0.5"/>
+		</speech>
+		<gaze id="g1" start="s1:tm1" end="s1:tm3" influence="EYES" offsetAngle="20" offsetDirection="LEFT"/>
+	</bml>
+	<fml>
+	</fml>
+</fml-apml>

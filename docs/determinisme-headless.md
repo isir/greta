@@ -19,6 +19,17 @@ Protocol: launch Greta, send the FML once, stop Greta; start again. Frames of th
 3. **Body.** Random draws in `BodyAnimationPerformer` (arm noise, BAP emitter: ≈ 43 calls), the shoulder phase in `ShoulderKeyframeGenerator` (Behavior Realizer), and signal choices in the Planner (`MSESelector`, `MultimodalSignalSelector`, `SignalItem`). Timing stays stable, only values differ.
 4. **FAP emission timing.** The face interpolator sends its frames from a thread driven by the clock (`FaceKeyframePerformer.startInterpolation`), so a few frame times differ from one run to the next (11/150), and the "resting face" frames keep coming after the speech as long as Greta runs.
 
+## Planner choices (update 2026-12-14)
+
+Measured with `tests/fml/` (phase 2.3). The Planner draws at two levels, both driven by character data, not code:
+
+- **Which modalities are used.** `MultimodalSignalSelector` keeps a modality only if `Math.random() <= OAC` (baseline expressivity; Camille uses `BehaviorPlanner/Baseline/baseline.xml`: OAC 0.95, head 0.8, one modality 0.4). With `deictic-youpoint`, 12 runs gave the full gesture 8 times, torso/head only twice, nothing twice. **Fixed in the test configs** (`minimal-headless`, `minimal-headless-activemq`, `minimal-visual-activemq`): their Ini Manager loads `Configurations/Minimal/deterministic.ini` over `Greta.ini`, which maps `CAMILLE` to `Common/Data/characters/Camille_deterministic.ini` (a copy of `Camille.ini` plus `BASELINE = baseline_deterministic.xml`, OAC = 1.0 everywhere). Same movement on every run afterwards. `minimal-visual` and `Camille.ini` are unchanged. Keep `Camille_deterministic.ini` in sync with `Camille.ini`.
+- **Which alternative of a signal.** Lexicon entries with `<alternative probability=...>` (e.g. `deictic-you`: four pointing gestures) are drawn regardless of OAC. The test FML only use intentions without alternatives (`03-geste-pointage` uses `deictic-youpoint`).
+
+Other findings:
+- In an FML file, the `<bml>` block is read **only for `<speech>`** (`FMLTranslator`): a `<gaze>`, `<head>` or `<gesture>` there is silently ignored. Gaze in FML: `performative type="lookleft"` (head ≈ 14°, eyes). It still varies slightly (7 or 14 head channels moving) and one run in three once never sent its end callback.
+- Head nods (`nod`, `NOD`, `Nod_Big`) all give the same ≈ 2° movement: the sizes of `HeadGestures.xml` do not seem to apply (Behavior Realizer, not investigated).
+
 ## Consequences for phase 2
 
 - **Audio:** compare duration (and phoneme timings), **not the bytes**.

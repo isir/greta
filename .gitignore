@@ -118,3 +118,6 @@ bin/output/
 
 .venv/
 .pytest_cache/
+
+# Captures written by tests/test_reference.py when a reference test fails
+tests/output/

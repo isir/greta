@@ -10,6 +10,6 @@
 		</speech>
 	</bml>
 	<fml>
-		<emotion id="e1" type="anger" start="s1:tm1" end="s1:tm3" importance="1.0"/>
+		<emotion id="e1" type="small_anger" start="s1:tm1" end="s1:tm3" importance="1.0"/>
 	</fml>
 </fml-apml>

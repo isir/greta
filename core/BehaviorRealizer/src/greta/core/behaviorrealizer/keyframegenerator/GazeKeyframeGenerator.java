@@ -1864,12 +1864,14 @@ public class GazeKeyframeGenerator extends KeyframeGenerator implements Environm
      * @param outputKeyframes the list to  which we must add the default gaze
      */
     private void handleGazeStillInProgress (double time, List<Keyframe> outputKeyframes) {
-        defaultGazeLeft.setOnset(time);
-        defaultGazeLeft.setOffset(time);
-        defaultGazeRight.setOnset(time);
-        defaultGazeRight.setOffset(time);
-        outputKeyframes.add(defaultGazeLeft);
-        outputKeyframes.add(defaultGazeRight);
+        // Copies: this can run twice per request, and the Realizer shifts every keyframe of the
+        // list by the request start; a shared object listed twice would be shifted twice.
+        AUKeyFrame left = new AUKeyFrame(defaultGazeLeft.getId(), time, new AUAPFrame(defaultGazeLeft.getAus()));
+        left.setOnset(time);
+        AUKeyFrame right = new AUKeyFrame(defaultGazeRight.getId(), time, new AUAPFrame(defaultGazeRight.getAus()));
+        right.setOnset(time);
+        outputKeyframes.add(left);
+        outputKeyframes.add(right);
     }
 
     /**

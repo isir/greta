@@ -10,6 +10,7 @@ Tested on Windows 11. Linux: see `docs/notes-linux.md` (phase 1.6).
 | Ant | 1.10+ | Standalone Ant, or the one bundled with NetBeans (`NetBeans-25\netbeans\extide\ant\bin\ant.bat`). |
 | conda | Miniconda / Anaconda | For AzureTTS (`py310_azuretts` environment). |
 | Unity | **2020.3.5f1** (via Unity Hub) | Only for the `minimal-visual` config. |
+| uv | 0.5+ | Python client and tests (`clients/python/`, `tests/`). Installs Python itself. |
 
 The NetBeans `CopyLibs` task is provided in `tools/ant/`: NetBeans itself is not needed.
 
@@ -42,6 +43,10 @@ The aliases match `bin/Configurations/Minimal/<alias>.xml`:
 |---|---|---|
 | `minimal-visual` | FML → Planner → Realizer → AzureTTS → **Unity** (Thrift) | Azure, Unity running |
 | `minimal-headless` | Same pipeline, no renderer; **Frame Recorder** writes `bin/output/headless/` (`faps.tsv`, `baps.tsv`, `audio_*.wav`). Blinking disabled. | Azure |
+| `minimal-headless-activemq` | `minimal-headless` + embedded ActiveMQ broker: driven from Python (`clients/python`). Used by the reference tests. | Azure |
+| `minimal-visual-activemq` | `minimal-visual` + the same ActiveMQ modules: play FML from Python and watch them in Unity. | Azure, Unity running |
+
+The `-activemq` configs and `minimal-headless` load Camille with OAC = 1 (`Configurations/Minimal/deterministic.ini`), so the Planner does not draw which modalities to use.
 
 Send an FML: in the **FML File Reader** window (preloaded with `Examples/DemoEN/1-Welcome.xml`), click **Send**.
 
@@ -50,6 +55,29 @@ Send an FML: in the **FML File Reader** window (preloaded with `Examples/DemoEN/
 1. Conda environment (once): `bin\Common\Data\AzureTTS\init_env.bat` (creates `py310_azuretts`, Python 3.10, `azure-cognitiveservices-speech`).
 2. Key: put it in `bin/Common/Data/AzureTTS/SPEECH_KEY.txt` (ignored by git, see `SPEECH_KEY.example.txt`). Region: `SPEECH_REGION.txt` (`westeurope`).
 3. conda must be on Greta's `PATH`: `run.bat`/`run.sh` handle it.
+
+## Python (client and tests)
+
+1. Install uv: `winget install astral-sh.uv` (Windows) or `curl -LsSf https://astral.sh/uv/install.sh | sh`.
+2. At the repository root: `uv sync` (creates `.venv`, ≈ 3 s).
+3. Python goes through uv only: `uv add <package>` for a dependency, `uv run …` to run. Never `pip install`.
+
+Client usage: `clients/python/README.md`.
+
+## Reference tests
+
+Each FML of `tests/fml/` is sent to Greta; the face (FAP), body (BAP) and audio it produces are compared with `tests/golden/<name>/`.
+
+```
+run minimal-headless-activemq     # in another terminal; wait ≈ 20 s
+uv run pytest tests/              # ≈ 2 min for the 16 FML; skipped if Greta is not running
+```
+
+- On failure, the message gives the FML, the channel and the frames; the new capture is written to `tests/output/<name>/` (ignored by git).
+- Tolerances: `tests/tolerances.toml` (why each value, measured noise). Eyes are not compared (random gaze in the Behavior Realizer); the face only during speech; ±1 frame.
+- `uv run pytest` alone runs only the client unit tests (no Greta).
+- **New references** (`uv run python tests/record.py [names]`) only by hand, when a change of behaviour is intended, with the reason in the commit message. Never to make a failing test pass without understanding why. `meta.json` records the Greta commit, date and machine.
+- Watch the test FML in Unity: `run minimal-visual-activemq`, then `uv run python tests/play.py`.
 
 ## Unity (`minimal-visual`)
 
@@ -70,3 +98,5 @@ Send an FML: in the **FML File Reader** window (preloaded with `Examples/DemoEN/
 - **`check_env.py` under Python ≥ 3.12** (conda base): fails (`FileNotFoundError`) but Greta carries on. Harmless.
 - **Errors at every startup, not blocking** (pre-existing): XML errors at lines 1337/1344 of `bin/Modular.xml`, `NullPointerException` in `IniManagerFrame`, "Failed to load parameter" for InterruptionClicker/TurnManagementWoZ, wrong jackson paths in `bin/Modular.xml` (`External/jackson/` does not exist).
 - **Determinism**: two runs do not give identical files (Azure, body noise, Planner choices). See `docs/determinisme-headless.md`.
+- **Laugh**: `<laugh>` produces neither audio nor animation (no laugh synthesizer in the configs; its recorded data is not in the repository). The request still ends.
+- **Rare AzureTTS crash**: once, after a slow Azure answer (2.4 s), a `NullPointerException` in `Speech.getCurrentPlayingScheduledSpeech` (`Speech.java:1010`) left two sentences without animation. Not fixed yet.

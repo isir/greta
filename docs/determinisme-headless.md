@@ -27,8 +27,27 @@ Measured with `tests/fml/` (phase 2.3). The Planner draws at two levels, both dr
 - **Which alternative of a signal.** Lexicon entries with `<alternative probability=...>` (e.g. `deictic-you`: four pointing gestures) are drawn regardless of OAC. The test FML only use intentions without alternatives (`03-geste-pointage` uses `deictic-youpoint`).
 
 Other findings:
-- In an FML file, the `<bml>` block is read **only for `<speech>`** (`FMLTranslator`): a `<gaze>`, `<head>` or `<gesture>` there is silently ignored. Gaze in FML: `performative type="lookleft"` (head ≈ 14°, eyes). It still varies slightly (7 or 14 head channels moving) and one run in three once never sent its end callback.
+- In an FML file, the `<bml>` block is read **only for `<speech>`** (`FMLTranslator`): a `<gaze>`, `<head>` or `<gesture>` there is silently ignored. Gaze in FML: `performative type="lookleft"` (head ≈ 14°, eyes). It still varies slightly (7 or 14 head channels moving). The missing end callbacks seen at first came from the gaze bug below.
 - Head nods (`nod`, `NOD`, `Nod_Big`) all give the same ≈ 2° movement: the sizes of `HeadGestures.xml` do not seem to apply (Behavior Realizer, not investigated).
+
+## Gaze bug: requests that never end (fixed 2026-12-14)
+
+After a few gazes (FML `15-regard`, and `07-emotion-tristesse` whose sadness includes a gaze), requests stopped receiving their `end` callback, then every following request did too (laugh, plain sentences). Cause, in `GazeKeyframeGenerator` (Behavior Realizer):
+
+1. A "gaze expression" builds its eye frames with an `AUAPFrameInterpolator` kept for the whole session, and **never cleared it**: each new gaze sent again the frames of every previous gaze.
+2. Those old frames already carried absolute times (`AUs_at_36.08`); the Realizer added the request start to them a second time (36.08 + 48.06 = 84.14 s).
+3. The Realizer ends a request at its last keyframe (`lastKeyFrameTime`), and in blend mode this value is a maximum that never goes down: the end moved tens of seconds away for that request and all the following ones.
+
+The delay was about the Greta clock at the previous gaze, so it grew during a session: early gazes ended late but within the wait, later ones did not. Fix: `interpolator.clear()` after use, as `FaceKeyframeGenerator` does (branch `fix/regard-interpolateur-vide`). The earlier fix `fix/regard-copie-pose-repos` (copies in `handleGazeStillInProgress`) is sound but was not this case.
+
+## Reference tests (phase 2.3)
+
+`tests/test_reference.py` compares each FML of `tests/fml/` with `tests/golden/`; values and reasons in `tests/tolerances.toml`. Measured after the gaze fix, on 3 complete runs plus the references:
+
+- **BAP**: same frames ±1 (the audio start, origin of the frame numbers, falls between two frames); values within 3000 (≈ 1.7°; arm noise up to ~1440).
+- **FAP**: during speech, noise under ~35 on 90 % of frames; tolerance 150. Eyes (FAP 23–26) not compared.
+- **Emotions with an MSE version** (joy, anger, …) are drawn by `MSESelector` and change from run to run: `06` and `09` use `joyStrong` and `small_anger`, which have none.
+- **Sensitivity**: moving the hands of the beat `Beat_Pos_B_Social` closer to the body makes `04` and `11` fail (8 arm channels, up to ≈ 32°), the others pass. Halving AU12 of `joy` is not seen: during speech the smile is faint in the FAP (≈ 200–470), the lip movement dominates the mouth.
 
 ## Consequences for phase 2
 

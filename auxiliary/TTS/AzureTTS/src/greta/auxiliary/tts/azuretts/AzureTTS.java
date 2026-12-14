@@ -78,6 +78,7 @@ import java.io.BufferedInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
+import java.io.OutputStream;
 import java.io.OutputStreamWriter;
 import java.util.Arrays;
 import java.util.Collections;
@@ -116,10 +117,11 @@ public class AzureTTS extends CharacterDependentAdapter implements TTS {
     private GretaFurhatSpeechTextSender speechtextserver;
     private GretaFurhatAudioSender audioserver;
     
-    private String ssml_path = "Common\\Data\\AzureTTS\\ssml.txt";
     private String audio_path = "Common\\Data\\AzureTTS\\output.wav";
-    private String AzureTTS_bat_path = "Common\\Data\\AzureTTS\\run_azuretts.bat";
-    private Process main_process;
+    private static final String SERVER_BAT_PATH = "Common\\Data\\AzureTTS\\run_azuretts_server.bat";
+    private Process server;
+    private OutputStream serverInput;
+    private BufferedReader serverOutput;
     
     private ClientPhoneme clientPhoneme = new ClientPhoneme();
     
@@ -298,93 +300,26 @@ public class AzureTTS extends CharacterDependentAdapter implements TTS {
                 ArrayList<String> unprocessedEventsBuffer = new ArrayList<>();
                 
                 try {
-                    
-                    String tmp_ssml_path = ssml_path.replace(".txt", Integer.toString(numGeneration) + ".txt");
+
                     String tmp_audio_path = audio_path.replace(".wav", Integer.toString(numGeneration) + ".wav");
-                    
+
                     s_time = greta.core.util.time.Timer.getTime();
-                    
-                    FileOutputStream fos = new FileOutputStream(tmp_ssml_path);
-                    DataOutputStream outStream = new DataOutputStream(new BufferedOutputStream(fos));
-                    outStream.writeUTF(ssmlSpeechAzureTTS);
-                    outStream.close();
-                    
-                    System.out.println("greta.auxiliary.tts.azuretts.AzureTTS.compute(): language: " + this.getCharacterManager().language);
-                    
-                    OutputStreamWriter writer;
-                    if (this.getCharacterManager().language.contains("FR")) {
-                        writer = new OutputStreamWriter(new FileOutputStream(tmp_ssml_path), StandardCharsets.ISO_8859_1);                    
-                    }
-                    else {
-                        writer = new OutputStreamWriter(new FileOutputStream(tmp_ssml_path), StandardCharsets.UTF_8);                        
-                    }
-                    try {
-                        writer.write(ssmlSpeechAzureTTS);
-                    } finally {
-                        writer.close();
-                    }
-                        
-                    
-                    if (this.getCharacterManager().language.contains("FR")) {
-                        main_process = new ProcessBuilder(AzureTTS_bat_path, tmp_ssml_path, tmp_audio_path, selectedVoiceLocal, "ISO-8859-1").redirectErrorStream(true).start();                    
-                    }
-                    else {
-                        main_process = new ProcessBuilder(AzureTTS_bat_path, tmp_ssml_path, tmp_audio_path, selectedVoiceLocal, "UTF-8").redirectErrorStream(true).start();                                            
-                    }
-                    main_process.waitFor();
-                    
+
+                    unprocessedEventsBuffer = synthesize(ssmlSpeechAzureTTS, selectedVoiceLocal, tmp_audio_path);
+
                     e_time = greta.core.util.time.Timer.getTime();
-                    
+
                     excution_time = e_time - s_time;
-                    
+
                     System.out.println("greta.auxiliary.tts.azuretts.AzureTTS.compute(): python excution time: " + excution_time);
-                    
+
                     if (doAudio) {
-                        
+
                         rawAudioBuffer = loadAudioBufferFromFile(tmp_audio_path);
                         audio = new Audio(new AudioFormat(AudioFormat.Encoding.PCM_SIGNED, 16000, 16, 1, 2, 16000, false), rawAudioBuffer); //endianness - true=big, false=little), rawAudioBuffer);
 
                     }
-                    
-//                    System.out.println("greta.auxiliary.tts.azuretts.AzureTTS.compute: python completed");
-                    
-//                    InputStream inputStream = main_process.getInputStream();
-//                    BufferedReader reader = new BufferedReader(new InputStreamReader(inputStream, StandardCharsets.UTF_8));
-//                    while (true) {
-//                        try {
-//                            String line = reader.readLine();
-//    //                        if (line.contains("viseme")) {
-//    //                            convertViseme2phoneme(line);
-//    //                        }
-//    //                        else if (line.contains("bookmark")) {
-//    //                            convertBookmark2timemarker(line);
-//    //                        }
-//                            System.out.println("greta.auxiliary.tts.azuretts.AzureTTS.compute: output from python: " + line);
-//                            unprocessedEventsBuffer.add(line);
-//                            
-//                        }
-//                        catch (IOException e) {
-//                            break;
-//                        }
-//                    }
 
-                    BufferedReader reader = 
-                                    new BufferedReader(new InputStreamReader(main_process.getInputStream()));
-//                    StringBuilder builder = new StringBuilder();
-                    String line = null;
-                    while ( (line = reader.readLine()) != null) {
-                            System.out.println("greta.auxiliary.tts.azuretts.AzureTTS.compute(): output from python: " + line);
-                            unprocessedEventsBuffer.add(line);
-                    }
-//                    String result = builder.toString();                    
-                    
-//                    InputStream inputStream = main_process.getInputStream();
-//                    String result = new BufferedReader(
-//                            new InputStreamReader(inputStream, StandardCharsets.UTF_8))
-//                            .lines()
-//                            .collect(Collectors.joining("\n")
-//                            );
-                    
                     currentPlayingSpeech = Speech.getCurrentPlayingScheduledSpeech(false);
                     speech.setGeneratedSSML(ssmlSpeech);
                     
@@ -520,6 +455,70 @@ public class AzureTTS extends CharacterDependentAdapter implements TTS {
         // numGeneration += 1;
     }
     
+    /**
+     * Starts the long-lived Python worker (azuretts_server.py) if it is not running.
+     * It keeps the Azure SDK loaded and its connection open between sentences.
+     */
+    public synchronized void startServer() throws IOException {
+        if (server != null && server.isAlive()) {
+            return;
+        }
+        server = new ProcessBuilder("cmd", "/c", SERVER_BAT_PATH).redirectErrorStream(true).start();
+        serverInput = server.getOutputStream();
+        serverOutput = new BufferedReader(new InputStreamReader(server.getInputStream(), StandardCharsets.UTF_8));
+    }
+
+    public synchronized void stopServer() {
+        if (server == null) {
+            return;
+        }
+        try {
+            serverInput.close();
+        } catch (IOException ex) {
+            // the worker exits on stdin EOF; nothing else to do
+        }
+        server.destroy();
+        server = null;
+    }
+
+    private synchronized ArrayList<String> synthesize(String ssml, String voice, String audioPath) throws IOException {
+        try {
+            return requestSynthesis(ssml, voice, audioPath);
+        } catch (IOException ex) {
+            if (server != null && server.isAlive()) {
+                throw ex;
+            }
+            Logs.warning("AzureTTS: worker stopped (" + ex.getMessage() + "), restarting it.");
+            stopServer();
+            return requestSynthesis(ssml, voice, audioPath);
+        }
+    }
+
+    private ArrayList<String> requestSynthesis(String ssml, String voice, String audioPath) throws IOException {
+        startServer();
+        byte[] body = ssml.getBytes(StandardCharsets.UTF_8);
+        String header = "synth " + voice + " " + Paths.get(audioPath).getFileName() + " " + body.length + "\n";
+        serverInput.write(header.getBytes(StandardCharsets.UTF_8));
+        serverInput.write(body);
+        serverInput.flush();
+
+        ArrayList<String> events = new ArrayList<>();
+        String line;
+        while ((line = serverOutput.readLine()) != null) {
+            if (line.startsWith("viseme") || line.startsWith("bookmark")) {
+                events.add(line);
+            } else if (line.equals("done")) {
+                return events;
+            } else if (line.startsWith("error")) {
+                throw new IOException("Azure TTS " + line);
+            } else {
+                System.out.println("greta.auxiliary.tts.azuretts.AzureTTS: python: " + line);
+            }
+        }
+        server = null;
+        throw new IOException("worker exited");
+    }
+
     private ArrayList<String> trimUnprocessedEventsBuffer(ArrayList<String> unprocessedEventsBuffer) {
         
         ArrayList<String> output = new ArrayList<>();

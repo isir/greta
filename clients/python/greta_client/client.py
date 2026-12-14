@@ -84,6 +84,7 @@ class GretaClient:
         self._frame_queues: set[asyncio.Queue] = set()
         self._audio_queues: set[asyncio.Queue] = set()
         self._closing = False
+        self.dropped = {"frames": 0, "audio": 0}
 
     async def __aenter__(self) -> GretaClient:
         await self.connect()
@@ -195,10 +196,10 @@ class GretaClient:
             if req is None or req.cancelled:
                 return
             if kind == "audio":
-                self._publish(self._audio_queues, parse_audio(headers, body))
+                self._publish("audio", self._audio_queues, parse_audio(headers, body))
             else:
                 for f in parse_frames(kind, body.decode("utf-8"), rid):
-                    self._publish(self._frame_queues, f)
+                    self._publish("frames", self._frame_queues, f)
         except Exception:
             log.exception("bad %s message", kind)
 
@@ -232,9 +233,11 @@ class GretaClient:
             except Exception:
                 log.exception("speech callback failed")
 
-    @staticmethod
-    def _publish(queues: set[asyncio.Queue], item: Any) -> None:
+    def _publish(self, stream: str, queues: set[asyncio.Queue], item: Any) -> None:
         for q in queues:
             if q.full():
                 q.get_nowait()
+                if not self.dropped[stream]:
+                    log.warning("a %s reader is too slow: oldest items are dropped (see GretaClient.dropped)", stream)
+                self.dropped[stream] += 1
             q.put_nowait(item)

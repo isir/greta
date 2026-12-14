@@ -55,6 +55,8 @@ async def main(args: argparse.Namespace) -> None:
         for t in tasks:
             t.cancel()
         log(f"frames received: {dict(counts)}")
+        if any(greta.dropped.values()):
+            log(f"dropped (reader too slow): {greta.dropped}")
 
 
 def cli() -> None:

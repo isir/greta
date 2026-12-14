@@ -227,6 +227,12 @@ public class AzureTTSFrame extends javax.swing.JFrame implements TTS {
                 break;
             }
         }
+
+        try {
+            azureTTS.startServer();
+        } catch (IOException ex) {
+            Logs.error("AzureTTS: cannot start the Python worker: " + ex.getMessage());
+        }
 //        catch (Exception e) {
 //            
 //            System.out.println("greta.auxiliary.tts.azuretts.AzureTTSFrame.AzureTTSFrame(): exception - " + e);

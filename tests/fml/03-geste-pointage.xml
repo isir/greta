@@ -10,6 +10,6 @@
 		</speech>
 	</bml>
 	<fml>
-		<deictic id="d1" type="you" start="s1:tm1" end="s1:tm3" importance="1.0"/>
+		<deictic id="d1" type="youpoint" start="s1:tm1" end="s1:tm3" importance="1.0"/>
 	</fml>
 </fml-apml>

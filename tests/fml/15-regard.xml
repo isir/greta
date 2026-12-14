@@ -8,8 +8,8 @@
 			<tm id="tm3"/>
 			<boundary type="LL" id="s1b" start="s1:tm3" end="s1:tm3+0.5"/>
 		</speech>
-		<gaze id="g1" start="s1:tm1" end="s1:tm3" influence="EYES" offsetAngle="20" offsetDirection="LEFT"/>
 	</bml>
 	<fml>
+		<performative id="p1" type="lookleft" start="s1:tm1" end="s1:tm3" importance="1.0"/>
 	</fml>
 </fml-apml>

@@ -139,8 +139,9 @@ public class AzureTTSFrame extends javax.swing.JFrame implements TTS {
         "fr-FR-LucienMultilingualNeural",
         "fr-FR-VivienneMultilingualNeural"
     };
-    private String selectedVoice = "en-GB-AdaMultilingualNeural";
-    
+    private static final String DEFAULT_VOICE = "en-GB-AdaMultilingualNeural";
+    private String selectedVoice = DEFAULT_VOICE;
+
     private Process main_process;
         
     private AzureTTS azureTTS;
@@ -216,6 +217,21 @@ public class AzureTTSFrame extends javax.swing.JFrame implements TTS {
             
         } catch (IOException ex) {
             Logger.getLogger(AzureTTSFrame.class.getName()).log(Level.SEVERE, null, ex);
+        }
+
+        // Adding the first item to the combo box auto-selects it and overwrites selectedVoice:
+        // select the default voice explicitly (items look like "12,en-GB-AdaMultilingualNeural (Female)").
+        for (int i = 0; i < jComboBox1.getItemCount(); i++) {
+            if (jComboBox1.getItemAt(i).toString().contains("," + DEFAULT_VOICE + " ")) {
+                jComboBox1.setSelectedIndex(i);
+                break;
+            }
+        }
+
+        try {
+            azureTTS.startServer();
+        } catch (IOException ex) {
+            Logs.error("AzureTTS: cannot start the Python worker: " + ex.getMessage());
         }
 //        catch (Exception e) {
 //            

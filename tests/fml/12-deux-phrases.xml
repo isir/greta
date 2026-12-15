@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fml-apml>
+	<bml>
+		<speech id="s1" start="0.0" language="english" voice="marytts" type="SAPI4" text="">
+			<description level="1" type="gretabml"><reference>tmp/from-fml-apml.pho</reference></description>
+			<tm id="tm1"/>First sentence.
+			<tm id="tm2"/>
+			<boundary type="LL" id="s1b" start="s1:tm2" end="s1:tm2+0.5"/>
+		</speech>
+		<speech id="s2" start="s1:end+0.3" language="english" voice="marytts" type="SAPI4" text="">
+			<description level="1" type="gretabml"><reference>tmp/from-fml-apml.pho</reference></description>
+			<tm id="tm1"/>And here is the second one.
+			<tm id="tm2"/>
+			<boundary type="LL" id="s2b" start="s2:tm2" end="s2:tm2+0.5"/>
+		</speech>
+	</bml>
+	<fml>
+	</fml>
+</fml-apml>

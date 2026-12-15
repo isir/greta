@@ -1,0 +1,27 @@
+# Tolerances of tests/test_reference.py. Measured on 3 recordings of every FML
+# (2 in one Greta session, 1 after a restart), see docs/determinisme-headless.md.
+#
+# A frame is "off" on a channel when |value - reference| > value.
+# A channel fails when more than bad_frames of its frames are off: this absorbs the few
+# frames where a previous gaze or a return to rest overlaps the request.
+
+[request]
+frame_count = 2     # BAP frames may differ by this many (end of the request moves by 1)
+coverage = 0.8      # FAP: share of reference frames that must find a frame within +/- frame_shift
+audio_s = 0.05      # audio duration, seconds (Azure is not bit-exact but durations are stable)
+
+[bap]
+value = 3000        # 1e-5 rad: ~1.7 deg. Arm noise reaches ~1440, a neck posture ~2600
+bad_frames = 0.10
+frame_shift = 1     # frames count from the audio start, which falls between two frames: +/- 1 frame
+
+[fap]
+value = 150         # face noise stays under ~35 on 90% of frames (3 runs after the gaze fix)
+bad_frames = 0.10
+frame_shift = 1     # the Lip Blender emits on a clock tick: frames jitter by one
+speech_only = true  # after the audio, face frames go on until the next face change
+ignore = [23, 24, 25, 26]  # eyeballs: random gaze moves in the Behavior Realizer
+
+# Per-FML overrides, e.g.
+# [fml."15-regard".bap]
+# value = 5000

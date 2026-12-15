@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fml-apml>
+	<bml>
+		<speech id="s1" start="0.0" language="english" voice="marytts" type="SAPI4" text="">
+			<description level="1" type="gretabml"><reference>tmp/from-fml-apml.pho</reference></description>
+			<tm id="tm1"/>This is not acceptable.
+			<tm id="tm2"/>Not at all.
+			<tm id="tm3"/>
+			<boundary type="LL" id="s1b" start="s1:tm3" end="s1:tm3+0.5"/>
+		</speech>
+	</bml>
+	<fml>
+		<emotion id="e1" type="small_anger" start="s1:tm1" end="s1:tm3" importance="1.0"/>
+	</fml>
+</fml-apml>

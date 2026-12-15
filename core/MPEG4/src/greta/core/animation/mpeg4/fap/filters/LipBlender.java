@@ -160,7 +160,9 @@ public class LipBlender extends FAPFrameEmitterImpl implements CancelableFAPFram
             FAPFrame out;
             if (currentFaceState != null && currentLipState != null) {
                 out = blend(currentFaceState.frame, currentLipState.frame);
-                outId = currentFaceState.animId;
+                // The face state is kept until a new face frame arrives, so it can belong to an
+                // earlier request: the lips carry the id of the speech being played.
+                outId = currentLipState.animId;
             } else if (currentFaceState != null) {
                 out = new FAPFrame(currentFaceState.frame);
                 outId = currentFaceState.animId;

@@ -1,0 +1,107 @@
+# Compiles Greta, starts minimal-headless-activemq and runs the reference tests,
+# on Windows and Linux. TTS is replayed from tests/tts: no Azure key, no secret.
+name: tests
+
+# On master, on pull requests to master (to know before merging), and by hand
+# (Actions tab > tests > Run workflow) for any other branch.
+on:
+  push:
+    branches: ["master"]
+  pull_request:
+    branches: ["master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  ANT_VERSION: "1.10.15"
+  GRETA_TTS_REPLAY: tests/tts
+  GRETA_REQUIRED: "1"
+
+jobs:
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "8"
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Install Ant
+        run: |
+          base="https://archive.apache.org/dist/ant/binaries/apache-ant-${ANT_VERSION}-bin.zip"
+          curl -fsSL -o ant.zip "$base"
+          curl -fsSL -o ant.zip.sha512 "$base.sha512"
+          echo "$(cut -d' ' -f1 ant.zip.sha512)  ant.zip" | sha512sum -c -
+          mkdir -p .ant && (cd .ant && jar xf ../ant.zip)
+          rm ant.zip ant.zip.sha512
+
+      - name: Compile
+        run: java -cp ".ant/apache-ant-${ANT_VERSION}/lib/ant-launcher.jar" org.apache.tools.ant.launch.Launcher -f build-all.xml
+
+      - name: Client unit tests
+        run: |
+          uv sync --locked
+          uv run pytest
+
+      - name: Start Greta (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          command -v xvfb-run || (sudo apt-get update && sudo apt-get install -y xvfb)
+          nohup xvfb-run -a ./run.sh minimal-headless-activemq > greta.log 2>&1 &
+
+      - name: Start Greta (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          Start-Process -FilePath cmd.exe -WorkingDirectory $PWD -WindowStyle Hidden `
+            -ArgumentList '/c', 'run.bat minimal-headless-activemq > greta.log 2>&1'
+
+      - name: Wait for Greta
+        run: uv run python tests/wait_greta.py --timeout 300
+
+      - name: Reference tests
+        run: uv run pytest tests/
+
+      - name: Stop Greta
+        if: always()
+        shell: pwsh
+        run: |
+          if ($IsWindows) {
+            Get-CimInstance Win32_Process -Filter "Name='java.exe'" | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }
+          } else {
+            pkill -f Modular.jar
+          }
+          exit 0
+
+      - name: Keep the captures and Greta's log
+        if: failure()
+        uses: actions/upload-artifact@v5
+        with:
+          name: failure-${{ matrix.os }}
+          path: |
+            tests/output/
+            greta.log
+          if-no-files-found: ignore

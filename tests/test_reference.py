@@ -1,6 +1,7 @@
 """Replay every tests/fml/*.xml on a running Greta and compare with tests/golden/.
 
-Needs Greta running `minimal-headless-activemq` (skipped otherwise):
+Needs Greta running `minimal-headless-activemq` (skipped otherwise; with GRETA_REQUIRED set,
+as in CI, a missing Greta is an error instead):
     run minimal-headless-activemq
     uv run pytest tests/
 
@@ -11,6 +12,7 @@ On failure, the new capture is written to tests/output/<name>/ (same format as g
 from __future__ import annotations
 
 import asyncio
+import os
 import socket
 import sys
 import time
@@ -36,6 +38,9 @@ def greta_running(host: str = "localhost", port: int = 61613) -> bool:
     except OSError:
         return False
 
+
+if os.environ.get("GRETA_REQUIRED") and not greta_running():
+    raise RuntimeError("GRETA_REQUIRED is set but Greta is not running on port 61613")
 
 pytestmark = pytest.mark.skipif(not greta_running(), reason="Greta is not running (run minimal-headless-activemq)")
 

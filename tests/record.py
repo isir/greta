@@ -58,9 +58,13 @@ async def record_variant(greta: GretaClient, path: Path, golden: Path, args: arg
     if not golden.is_dir():
         print(f"{path.stem:24} no main reference yet: record it first, without --variant")
         return
+    fml = read_fml(path)
     for attempt in range(1, args.tries + 1):
-        cap = await capture(greta, read_fml(path))
+        cap = await capture(greta, fml)
         await asyncio.sleep(PAUSE_S)
+        if "<speech" in fml and cap.audio_duration == 0:
+            print(f"{path.stem:24} {summary(cap)} no audio (TTS failed? see Greta's log), stopping")
+            return
         ref = matched_reference(cap, path, golden)
         if ref is None:
             save(cap, golden / args.variant, {**meta, "fml": path.name, "variant": args.variant})
@@ -80,10 +84,14 @@ async def main(args: argparse.Namespace) -> None:
             if args.variant:
                 await record_variant(greta, path, args.out / path.stem, args, meta)
                 continue
-            cap = await capture(greta, read_fml(path))
+            fml = read_fml(path)
+            cap = await capture(greta, fml)
+            await asyncio.sleep(PAUSE_S)
+            if "<speech" in fml and cap.audio_duration == 0:
+                print(f"{path.stem:24} {summary(cap)} NOT SAVED: no audio (TTS failed? see Greta's log)")
+                continue
             save(cap, args.out / path.stem, {**meta, "fml": path.name})
             print(f"{path.stem:24} {summary(cap)}")
-            await asyncio.sleep(PAUSE_S)
 
 
 def cli() -> None:

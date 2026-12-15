@@ -65,4 +65,4 @@ fi
 
 echo "Configuration: $CONFIG"
 cd "$BIN" || exit 1
-exec "$JAVA" -jar Modular.jar "$CONFIG"
+exec "$JAVA" -Dfile.encoding=UTF-8 -jar Modular.jar "$CONFIG"

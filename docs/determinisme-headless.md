@@ -46,6 +46,7 @@ The delay was about the Greta clock at the previous gaze, so it grew during a se
 
 - **BAP**: same frames ±1 (the audio start, origin of the frame numbers, falls between two frames); values within 3000 (≈ 1.7°; arm noise up to ~1440).
 - **FAP**: during speech, noise under ~35 on 90 % of frames; tolerance 150. Eyes (FAP 23–26) not compared.
+- **`07-emotion-tristesse` has two variants** (`tests/golden/07-emotion-tristesse/` and its `short/` subfolder). In `emotion-sadness` (`bin/BehaviorPlanner/IntentionLexicon/lexicon.xml`) only the face is required; the gesture `adjectival=dispersed` and the gaze `look_down` are optional and come together. The Planner left both out in 2 of 5 runs on 2026-12-15: head and face only, request ≈ 1.5 s shorter (3.71 s instead of 5.17 s in the Realizer).
 - **Emotions with an MSE version** (joy, anger, …) are drawn by `MSESelector` and change from run to run: `06` and `09` use `joyStrong` and `small_anger`, which have none.
 - **Sensitivity**: moving the hands of the beat `Beat_Pos_B_Social` closer to the body makes `04` and `11` fail (8 arm channels, up to ≈ 32°), the others pass. Halving AU12 of `joy` is not seen: during speech the smile is faint in the FAP (≈ 200–470), the lip movement dominates the mouth.
 

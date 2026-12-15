@@ -77,6 +77,7 @@ uv run pytest tests/              # ≈ 2 min for the 16 FML; skipped if Greta i
 - Tolerances: `tests/tolerances.toml` (why each value, measured noise). Eyes are not compared (random gaze in the Behavior Realizer); the face only during speech; ±1 frame.
 - `uv run pytest` alone runs only the client unit tests (no Greta).
 - **New references** (`uv run python tests/record.py [names]`) only by hand, when a change of behaviour is intended, with the reason in the commit message. Never to make a failing test pass without understanding why. `meta.json` records the Greta commit, date and machine.
+- **Variants**: when the Behavior Planner randomly picks between several behaviours for an FML, each one gets its own reference in a subfolder of `tests/golden/<name>/`, and a capture passes if it matches any of them. `uv run python tests/record.py 07 --variant short` replays the FML until a capture matches none of the existing references, and saves only that one. Current variants: `docs/determinisme-headless.md`.
 - Watch the test FML in Unity: `run minimal-visual-activemq`, then `uv run python tests/play.py`.
 
 ## Unity (`minimal-visual`)

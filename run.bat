@@ -53,7 +53,7 @@ if not exist "%BIN%\Modular.jar" (
 
 echo Configuration: %CONFIG%
 cd /d "%BIN%"
-"%JAVA%" -jar Modular.jar "%CONFIG%"
+"%JAVA%" -Dfile.encoding=UTF-8 -jar Modular.jar "%CONFIG%"
 exit /b %errorlevel%
 
 :usage

@@ -8,8 +8,7 @@
 #
 # Java: $JAVA_HOME/bin/java if JAVA_HOME is set, otherwise java from the PATH.
 #       Greta targets JDK 8.
-# Conda (needed by AzureTTS): added to the PATH if it is not already there,
-#       from $CONDA_ROOT, otherwise ~/miniconda3 or ~/anaconda3.
+# uv (needed by AzureTTS, which runs its Python worker with uv): must be on the PATH.
 
 BIN="$(cd "$(dirname "$0")" && pwd)/bin"
 MINIMAL="$BIN/Configurations/Minimal"
@@ -52,18 +51,10 @@ if ! "$JAVA" -version 2>&1 | grep -q 'version "1\.8\.'; then
     echo
 fi
 
-# --- Conda (AzureTTS) ---
-if ! command -v conda >/dev/null 2>&1; then
-    found=
-    for d in "$CONDA_ROOT" "$HOME/miniconda3" "$HOME/anaconda3"; do
-        if [ -n "$d" ] && [ -x "$d/bin/conda" ]; then
-            PATH="$d/condabin:$d/bin:$PATH"
-            export PATH
-            found=1
-            break
-        fi
-    done
-    [ -n "$found" ] || echo "Warning: conda not found (AzureTTS will not work). Set CONDA_ROOT."
+# --- uv (AzureTTS) ---
+if ! command -v uv >/dev/null 2>&1; then
+    echo "Warning: uv not found on the PATH (AzureTTS will not work). See BUILD.md."
+    echo
 fi
 
 # --- Modular.jar compiled? ---

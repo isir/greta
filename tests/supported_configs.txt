@@ -1,0 +1,8 @@
+# Supported configs: tests/test_configs.py checks that they can be loaded,
+# tools/module_inventory.py keeps the modules they need.
+# One path per line, relative to the repository.
+bin/Configurations/Minimal/minimal-headless.xml
+bin/Configurations/Minimal/minimal-headless-activemq.xml
+bin/Configurations/Minimal/minimal-visual.xml
+bin/Configurations/Minimal/minimal-visual-activemq.xml
+bin/Configurations/Greta/Advanced/20260731- Greta - Expé Joel_MODIFF_VQ.xml

@@ -66,6 +66,9 @@ jobs:
           uv sync --locked
           uv run pytest
 
+      - name: Supported configs can be loaded
+        run: uv run pytest tests/test_configs.py
+
       - name: Start Greta (Linux)
         if: runner.os == 'Linux'
         run: |

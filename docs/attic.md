@@ -25,3 +25,14 @@ Recompile (`ant -f build-all.xml`) and add the configs that use it to `tests/sup
 | SequenceMining | `auxiliary/SequenceMining`, `bin/Common/Lib/External/sequencemining` | Only MultiLayerAttitudePlanner used it |
 | ConversationalGaze | `auxiliary/ConversationalGaze` | No config uses it |
 | SSI | `auxiliary/SSI`, `bin/Examples/SSI` | Only ConversationalGaze used it; no config uses it |
+| PlanCapture | `auxiliary/PlanCapture` | Only used by unsupported configs (below) |
+| VideoCapture | `tools/VideoCapture` | Only used by unsupported configs (below). `bin/Player/Lib/External/xuggle-xuggler-5.4.jar` is kept: OgrePlayer lists it in its files |
+| DialogueManager (Flipper) | `auxiliary/DialogueManager`, `bin/Common/Lib/External/Flipper`, `bin/Common/Lib/External/HMIFlipper`, `bin/Common/Data/FlipperResources` | Only used by unsupported configs (below) |
+
+## Unsupported configs removed with their modules
+
+| Config | Module |
+|---|---|
+| `bin/Configurations/Greta/Advanced/AU_OpenFace/Greta - Record AU.xml` | PlanCapture, VideoCapture |
+| `bin/Configurations/Greta/Advanced/Greta - BVH - CereProc.xml` | VideoCapture |
+| `bin/Configurations/Greta/Advanced/Greta - ActiveMQ - ASR - Flipper2.xml` | DialogueManager |

@@ -160,22 +160,6 @@
                 <id>jar</id>
             </reference>
             <reference>
-                <foreign-project>FlipperDemoExample</foreign-project>
-                <artifact-type>jar</artifact-type>
-                <script>build.xml</script>
-                <target>jar</target>
-                <clean-target>clean</clean-target>
-                <id>jar</id>
-            </reference>
-            <reference>
-                <foreign-project>FlipperLib</foreign-project>
-                <artifact-type>jar</artifact-type>
-                <script>build.xml</script>
-                <target>jar</target>
-                <clean-target>clean</clean-target>
-                <id>jar</id>
-            </reference>
-            <reference>
                 <foreign-project>GestureAnimation</foreign-project>
                 <artifact-type>jar</artifact-type>
                 <script>build.xml</script>
@@ -320,14 +304,6 @@
                 <id>jar</id>
             </reference>
             <reference>
-                <foreign-project>PlanCapture</foreign-project>
-                <artifact-type>jar</artifact-type>
-                <script>build.xml</script>
-                <target>jar</target>
-                <clean-target>clean</clean-target>
-                <id>jar</id>
-            </reference>
-            <reference>
                 <foreign-project>Signals</foreign-project>
                 <artifact-type>jar</artifact-type>
                 <script>build.xml</script>
@@ -393,14 +369,6 @@
             </reference>
             <reference>
                 <foreign-project>Utilx</foreign-project>
-                <artifact-type>jar</artifact-type>
-                <script>build.xml</script>
-                <target>jar</target>
-                <clean-target>clean</clean-target>
-                <id>jar</id>
-            </reference>
-            <reference>
-                <foreign-project>VideoCapture</foreign-project>
                 <artifact-type>jar</artifact-type>
                 <script>build.xml</script>
                 <target>jar</target>

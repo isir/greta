@@ -92,6 +92,12 @@ def save(cap: Capture, folder: Path, meta: dict) -> None:
     (folder / "meta.json").write_text(json.dumps({"end": cap.end, **meta}, indent=2) + "\n")
 
 
+def references(folder: Path) -> list[Path]:
+    """The reference in folder, then its variants: subfolders holding a reference too."""
+    variants = sorted(d for d in folder.iterdir() if (d / "meta.json").is_file())
+    return [folder, *variants]
+
+
 def load(folder: Path) -> Capture:
     meta = json.loads((folder / "meta.json").read_text())
     audio = json.loads((folder / "audio.json").read_text())

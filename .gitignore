@@ -32,6 +32,8 @@ bin/fml_mistral_renew.xml
 bin/fml_to_bml.xml
 bin/fml_gpt3.xml
 bin/test_fml.xml
+bin/interaction_log.csv
+bin/.jython_cache/
 bin/Common/Data/MODIFF/saved_model_NewmodelChunkd1000.pth
 bin/Common/Data/RealTimeMod/MODIFF/saved_model_NewmodelChunkd1000.pth
 bin/Modular.jar
@@ -53,8 +55,6 @@ bin/Common/Data/**/api_key.txt
 bin/Common/Data/**/SPEECH_KEY.txt
 bin/Common/Data/**/SPEECH_REGION.txt
 
-bin/Common/Data/FMLAnnotator/Output/output.xml
-bin/Common/Data/MultiLayerAttitude/BML/ComputedSequences.csv
 
 bin/Common/Data/AzureTTS/SPEECH_KEY.txt
 bin/Common/Data/AzureTTS/SPEECH_REGION.txt
@@ -97,7 +97,7 @@ bin/Common/Data/TurnManagement/sam_vap/**/*.ckpt
 **/*.MOV
 
 # Repo cleanup: compiled files, build outputs, secrets, runtime files
-# Jython caches only: other tracked .class files are vendored libraries (Flipper, ActiveMQ)
+# Jython caches only: other tracked .class files are vendored libraries (ActiveMQ)
 *$py.class
 *.pyc
 __pycache__/

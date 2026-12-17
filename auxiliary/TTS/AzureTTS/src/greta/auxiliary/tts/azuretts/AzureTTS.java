@@ -117,8 +117,9 @@ public class AzureTTS extends CharacterDependentAdapter implements TTS {
     private GretaFurhatSpeechTextSender speechtextserver;
     private GretaFurhatAudioSender audioserver;
     
-    private String audio_path = "Common\\Data\\AzureTTS\\output.wav";
-    private static final String SERVER_BAT_PATH = "Common\\Data\\AzureTTS\\run_azuretts_server.bat";
+    /** Folder of the Python worker and its uv project, relative to bin/. */
+    public static final java.nio.file.Path SCRIPTS_DIR = Paths.get("Common", "Data", "AzureTTS");
+    private String audio_path = SCRIPTS_DIR.resolve("output.wav").toString();
     private Process server;
     private OutputStream serverInput;
     private BufferedReader serverOutput;
@@ -324,7 +325,8 @@ public class AzureTTS extends CharacterDependentAdapter implements TTS {
                     speech.setGeneratedSSML(ssmlSpeech);
                     
                 } catch (IOException ex) {
-                    Logger.getLogger(AzureTTS.class.getName()).log(Level.SEVERE, null, ex);
+                    Logs.error("AzureTTS: no audio for this speech: " + ex.getMessage());
+                    return;
                 }
 
 
@@ -463,9 +465,20 @@ public class AzureTTS extends CharacterDependentAdapter implements TTS {
         if (server != null && server.isAlive()) {
             return;
         }
-        server = new ProcessBuilder("cmd", "/c", SERVER_BAT_PATH).redirectErrorStream(true).start();
+        server = pythonScript("azuretts_server.py").redirectErrorStream(true).start();
         serverInput = server.getOutputStream();
         serverOutput = new BufferedReader(new InputStreamReader(server.getInputStream(), StandardCharsets.UTF_8));
+    }
+
+    /**
+     * A Python script of SCRIPTS_DIR, run with uv in that folder's project (uv creates or updates
+     * its environment on the first run). Throws IOException at start() if uv is not on the PATH.
+     */
+    public static ProcessBuilder pythonScript(String script) {
+        ProcessBuilder builder = new ProcessBuilder("uv", "run", "--project", ".", "python", "-u", script);
+        builder.directory(SCRIPTS_DIR.toFile());
+        builder.environment().put("PYTHONIOENCODING", "utf-8");
+        return builder;
     }
 
     public synchronized void stopServer() {

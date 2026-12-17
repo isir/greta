@@ -8,8 +8,7 @@ rem   run               lists the aliases
 rem
 rem Java: %JAVA_HOME%\bin\java.exe if JAVA_HOME is set, otherwise java from the PATH.
 rem       Greta targets JDK 8.
-rem Conda (needed by AzureTTS): added to the PATH if it is not already there,
-rem       from %CONDA_ROOT%, otherwise %USERPROFILE%\miniconda3 or %USERPROFILE%\anaconda3.
+rem uv (needed by AzureTTS, which runs its Python worker with uv): must be on the PATH.
 setlocal EnableExtensions
 
 set "BIN=%~dp0bin"
@@ -39,9 +38,12 @@ if errorlevel 1 (
     echo.
 )
 
-rem --- Conda (AzureTTS) ---
-where conda >nul 2>&1
-if errorlevel 1 call :add_conda
+rem --- uv (AzureTTS) ---
+where uv >nul 2>&1
+if errorlevel 1 (
+    echo Warning: uv not found on the PATH ^(AzureTTS will not work^). See BUILD.md.
+    echo.
+)
 
 rem --- Modular.jar compiled? ---
 if not exist "%BIN%\Modular.jar" (
@@ -51,18 +53,8 @@ if not exist "%BIN%\Modular.jar" (
 
 echo Configuration: %CONFIG%
 cd /d "%BIN%"
-"%JAVA%" -jar Modular.jar "%CONFIG%"
+"%JAVA%" -Dfile.encoding=UTF-8 -jar Modular.jar "%CONFIG%"
 exit /b %errorlevel%
-
-:add_conda
-for %%D in ("%CONDA_ROOT%" "%USERPROFILE%\miniconda3" "%USERPROFILE%\anaconda3") do (
-    if not "%%~D"=="" if exist "%%~D\condabin\conda.bat" (
-        set "PATH=%%~D\condabin;%%~D;%PATH%"
-        goto :eof
-    )
-)
-echo Warning: conda not found ^(AzureTTS will not work^). Set CONDA_ROOT.
-goto :eof
 
 :usage
 echo Usage: run ^<alias^> ^| run ^<config.xml^>

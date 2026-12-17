@@ -17,7 +17,10 @@ Greta must run a config with the ActiveMQ modules (embedded broker, Cancelable F
 ```
 run minimal-headless-activemq    # no rendering
 run minimal-visual-activemq      # with Unity (gretaUnity in Play mode)
+./run.sh minimal-headless-activemq   # Linux (WSL2 too): the demo and the tests work the same
 ```
+
+Without an Azure key or network, start Greta with `GRETA_TTS_REPLAY=tests/tts`: the test FML then speak from recordings (other sentences give no audio). See `BUILD.md`, "Replayed TTS".
 
 The broker listens on `localhost:61613` (STOMP) and `61616` (OpenWire). Wait for the AzureTTS worker to be ready (≈ 20 s after launch) before the first FML.
 

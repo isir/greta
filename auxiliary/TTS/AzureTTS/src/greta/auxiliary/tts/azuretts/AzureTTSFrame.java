@@ -124,12 +124,7 @@ public class AzureTTSFrame extends javax.swing.JFrame implements TTS {
     
     private GretaFurhatSpeechTextSender speechtextserver;
     private GretaFurhatAudioSender audioserver;
-    
-    private String AzureTTS_env_checker_path = "Common\\Data\\AzureTTS\\check_env.py";
-    private String AzureTTS_env_installer_path = "Common\\Data\\AzureTTS\\init_env.bat";
 
-    private String getAvailableVoices_bat_path = "Common\\Data\\AzureTTS\\get_available_voices.bat";
-    
     private String[] voiceNames = {
         // Check here to add others: https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts
         "en-GB-AdaMultilingualNeural", //female 
@@ -164,43 +159,17 @@ public class AzureTTSFrame extends javax.swing.JFrame implements TTS {
         clean();
         tmnumber = 0;
 
-        try{
-            main_process = new ProcessBuilder("python", AzureTTS_env_checker_path).redirectErrorStream(true).start();
-            main_process.waitFor();
-        } catch (Exception e){
-           e.printStackTrace();
-        }        
-
-        InputStream inputStream = main_process.getInputStream();
-        String result = new BufferedReader(
-                new InputStreamReader(inputStream, StandardCharsets.UTF_8))
-                .lines()
-                .collect(Collectors.joining("\n")
-                );
-        System.out.println("greta.auxiliary.tts.azuretts.AzureTTSFrame.AzureTTSFrame(): python env exist: " + result);
-        
-        if(result.equals("0")){
-            
-            System.out.println("greta.auxiliary.tts.azuretts.AzureTTSFrame.AzureTTSFrame(): installing python environment...");
-            try{
-                main_process = new ProcessBuilder(AzureTTS_env_installer_path).redirectErrorStream(true).redirectOutput(ProcessBuilder.Redirect.INHERIT).start();
-                main_process.waitFor();
-            } catch (Exception e){
-                e.printStackTrace();
-            }
-            
-        }        
-        
         try {
-            main_process = new ProcessBuilder(getAvailableVoices_bat_path).redirectErrorStream(true).start();                    
-            //main_process.waitFor();
-            BufferedReader reader = 
-                new BufferedReader(new InputStreamReader(main_process.getInputStream()));
+            // uv creates or updates the Python environment of Common/Data/AzureTTS on the first run
+            main_process = AzureTTS.pythonScript("get_available_voices.py")
+                    .redirectError(ProcessBuilder.Redirect.INHERIT).start();
+            BufferedReader reader =
+                new BufferedReader(new InputStreamReader(main_process.getInputStream(), StandardCharsets.UTF_8));
             String line = null;
             int index = 0;
             while ( (line = reader.readLine()) != null) {
                 // System.out.println("greta.auxiliary.tts.azuretts.AzureTTSFrame.AzureTTSFrame(): output from python: " + line);
-                if (!line.contains("INFO")) {
+                if (!line.contains("INFO") && line.contains(",")) {
                     String[] data = line.split(",");
                     String gender = "";
                     if (data[1].contains("Male")) {
@@ -216,7 +185,7 @@ public class AzureTTSFrame extends javax.swing.JFrame implements TTS {
             }
             
         } catch (IOException ex) {
-            Logger.getLogger(AzureTTSFrame.class.getName()).log(Level.SEVERE, null, ex);
+            Logs.error("AzureTTS: cannot list the voices (is uv installed and on the PATH?): " + ex.getMessage());
         }
 
         // Adding the first item to the combo box auto-selects it and overwrites selectedVoice:

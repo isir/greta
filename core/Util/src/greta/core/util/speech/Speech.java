@@ -1007,7 +1007,7 @@ public class Speech implements Temporizable{
                 Speech s = iter.next();
 
                 // Clean up finished ones
-                if (s.getAudio().getPlayingBufferPos() == Audio.PLAYING_BUFFER_POSITION_FINISHED) {
+                if ((s.getAudio() == null) || (s.getAudio().getPlayingBufferPos() == Audio.PLAYING_BUFFER_POSITION_FINISHED)) {
                     iter.remove();
                 }
                 // We remove the next scheduled ones too if clearScheduled is set to true

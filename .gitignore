@@ -53,8 +53,6 @@ bin/Common/Data/**/api_key.txt
 bin/Common/Data/**/SPEECH_KEY.txt
 bin/Common/Data/**/SPEECH_REGION.txt
 
-bin/Common/Data/FMLAnnotator/Output/output.xml
-bin/Common/Data/MultiLayerAttitude/BML/ComputedSequences.csv
 
 bin/Common/Data/AzureTTS/SPEECH_KEY.txt
 bin/Common/Data/AzureTTS/SPEECH_REGION.txt
@@ -97,7 +95,7 @@ bin/Common/Data/TurnManagement/sam_vap/**/*.ckpt
 **/*.MOV
 
 # Repo cleanup: compiled files, build outputs, secrets, runtime files
-# Jython caches only: other tracked .class files are vendored libraries (Flipper, ActiveMQ)
+# Jython caches only: other tracked .class files are vendored libraries (ActiveMQ)
 *$py.class
 *.pyc
 __pycache__/

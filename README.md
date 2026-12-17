@@ -80,6 +80,12 @@ For general instructions on installing, compiling, and using Greta, see the [Wik
 
 **Note:** Model checkpoints and weights must be available locally before running their respective inference pipelines. The Sam VAP checkpoint weights are not stored in Git.
 
+### Archived modules
+
+To keep the repository maintainable, modules that no supported configuration uses were removed from `master` and kept in the [`attic`](https://github.com/isir/greta/tree/attic) branch, with their full history: MultiLayerAttitudePlanner, SequenceMining, ConversationalGaze, SSI, PlanCapture, VideoCapture, DialogueManager (Flipper), ChatGPT, EnvironmentManager, FMLAnnotator, GroupBehavior, SocialTouchClassifier, SpeechRecognizer, ircamAlign, Voxygen, and the configurations that used them.
+
+To build on one of them, restore it from `attic`, e.g. `git checkout attic -- auxiliary/SSI` (each module's paths are listed in `docs/attic.md`). What was removed, why, and how to plug a module back in: [docs/attic.md](docs/attic.md).
+
 ## Functionality
 
 The Greta project is divided into this public repository and a private repository where Catherine Pelachaud's research group develops future functionality.

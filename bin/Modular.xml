@@ -243,7 +243,6 @@
                 <item module="InterruptionTester" name="Interruption Tester"/>
                 <item module="InterruptionClicker" name="Interruption Clicker"/>
             </menu>
-            <item module="IrcamAlign" name="IrcamAlign"/>
 
             <menu name="Laugh Synthetizer">
                 <item module="Laugh Synthetizer" name="Controller"/>
@@ -496,10 +495,6 @@
         </module>
         <module name="CereProc">
             <object class="greta.auxiliary.tts.cereproc.CereProcTTS" lib_id="greta_cereproc"/>
-            <frame type="noFrame"/>
-        </module>
-        <module name="Voxygen">
-            <object class="greta.auxiliary.tts.voxygen.VoxygenTTS" lib_id="greta_voxygen"/>
             <frame type="noFrame"/>
         </module>
         <module name="AzureTTS">
@@ -1106,10 +1101,6 @@
                 <link method="setModule" on="frame"/>
             </frame>
         </module>
-         <module name="IrcamAlign" style="DEFAULT">
-            <object class="greta.auxiliary.ircamalign.IrcamAlignFrame" lib_id="greta_ircamalign"/>
-             <frame type="object"/>
-        </module>
 		
         <module name="Mistral" style="Intentions">
             <object class="greta.auxiliary.llm.MistralFrame" lib_id="greta_llm"/>
@@ -1261,9 +1252,6 @@
         <lib id="ext_thrift.libthrift" path="./Common/Lib/External/thrift/libthrift-0.13.0.jar"/>
         <lib id="ext_thrift.servlet-api" path="./Common/Lib/External/thrift/servlet-api-2.5.jar"/>
         <lib id="ext_thrift.slf4j-api" path="./Common/Lib/External/thrift/slf4j-api-1.7.25.jar"/>
-        <lib id="ext_voxygen" path="./Common/Lib/External/voxygen/voxygen.jar">
-            <needs path="./Common/Data/Voxygen/**"/>
-        </lib>
         <lib id="greta_activemq" path="./Common/Lib/Internal/ActiveMQ.jar">
             <depends lib_id="ext_activemq-all"/>
             <depends lib_id="ext_jackson-annotations"/>
@@ -1278,9 +1266,6 @@
             <depends lib_id="greta_util"/>
         </lib>
         <lib id="greta_animation_core" path="./Common/Lib/Internal/AnimationCore.jar">
-            <depends lib_id="greta_util"/>
-        </lib>
-        <lib id="greta_ircamalign" path="./Common/Lib/Internal/IrcamAlign.jar">
             <depends lib_id="greta_util"/>
         </lib>
         <lib id="greta_animation_dynamics" path="./Common/Lib/Internal/AnimationDynamics.jar">
@@ -1478,12 +1463,6 @@
         </lib>
         <lib id="greta_utilx" path="./Common/Lib/Internal/Utilx.jar">
             <depends lib_id="greta_util"/>
-        </lib>
-        <lib id="greta_voxygen" path="./Common/Lib/Internal/Voxygen.jar">
-            <depends lib_id="ext_voxygen"/>
-            <depends lib_id="greta_util"/>
-            <needs path="./Common/Data/Voxygen/*"/>
-            <needs path="./Common/Lib/External/voxygen/**"/>
         </lib>
         <lib id="ext_javax.jms" path="Common/Lib/External/javax.jms.jar"/>
         <lib id="greta_osc" path="./Common/Lib/Internal/OSC.jar">

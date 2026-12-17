@@ -34,6 +34,8 @@ Recompile (`ant -f build-all.xml`) and add the configs that use it to `tests/sup
 | GroupBehavior | `auxiliary/GroupBehavior` | No config uses it |
 | SocialTouchClassifier | `auxiliary/SocialTouchClassifier`, `bin/TouchSequences.arff`, `bin/TrainTouchSequences.arff` | Not declared in `Modular.xml`: no config can load it |
 | SpeechRecognizer | `auxiliary/SpeechRecognizer`, `bin/Common/Data/ASRResources` (with `chromedriver.exe`), `bin/Common/Lib/External/seleniumWebDriver` | No config uses it |
+| ircamAlign | `auxiliary/ircamAlign`, `bin/ircamAlign` (140 MB) | No config uses it. Modular's `build-impl.xml` loaded its library definitions from `auxiliary/ircamAlign/lib/`: `build-all.xml` now gives it `tools/ant/nblibraries.properties` |
+| Voxygen | `auxiliary/TTS/Voxygen`, `bin/Common/Lib/External/voxygen`, `bin/Common/Data/Voxygen` | No config uses it. Its settings in `bin/Greta.ini` and `characters/default.ini` are left, unused |
 
 ## Unsupported configs removed with their modules
 

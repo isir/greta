@@ -21,6 +21,8 @@
 <project name="Greta_Build_All" default="build" basedir=".">
 
     <property name="copylibs.jar" location="tools/ant/org-netbeans-modules-java-j2seproject-copylibstask.jar"/>
+    <!-- Modular's build-impl.xml loads its library definitions from auxiliary/ircamAlign/lib/ (archived). -->
+    <property name="nblibraries" location="tools/ant/nblibraries.properties"/>
 
     <macrodef name="module">
         <attribute name="dir"/>
@@ -28,6 +30,7 @@
         <sequential>
             <ant dir="@{dir}" antfile="build.xml" target="@{target}" inheritAll="false" useNativeBasedir="true">
                 <property name="libs.CopyLibs.classpath" value="${copylibs.jar}"/>
+                <property name="libraries.path" value="${nblibraries}"/>
             </ant>
         </sequential>
     </macrodef>

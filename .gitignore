@@ -32,6 +32,8 @@ bin/fml_mistral_renew.xml
 bin/fml_to_bml.xml
 bin/fml_gpt3.xml
 bin/test_fml.xml
+bin/interaction_log.csv
+bin/.jython_cache/
 bin/Common/Data/MODIFF/saved_model_NewmodelChunkd1000.pth
 bin/Common/Data/RealTimeMod/MODIFF/saved_model_NewmodelChunkd1000.pth
 bin/Modular.jar

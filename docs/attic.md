@@ -37,6 +37,15 @@ Recompile (`ant -f build-all.xml`) and add the configs that use it to `tests/sup
 | ircamAlign | `auxiliary/ircamAlign`, `bin/ircamAlign` (140 MB) | No config uses it. Modular's `build-impl.xml` loaded its library definitions from `auxiliary/ircamAlign/lib/`: `build-all.xml` now gives it `tools/ant/nblibraries.properties` |
 | Voxygen | `auxiliary/TTS/Voxygen`, `bin/Common/Lib/External/voxygen`, `bin/Common/Data/Voxygen` | No config uses it. Its settings in `bin/Greta.ini` and `characters/default.ini` are left, unused |
 
+## Other files
+
+| Files | Why |
+|---|---|
+| `bin/Common/Lib/External/jython-standalone-2.7.2.jar` (42 MB) | Referenced nowhere: Greta uses `jython.jar` |
+| `bin/Modular_tmp.xml`, `bin/Modular_main.xml`, `bin/Modular_withTurnTaking.xml` | Old copies of `bin/Modular.xml`; Greta only reads `bin/Modular.xml` |
+
+Files written by Greta at run time are no longer tracked (they stay on disk, ignored by `.gitignore`): `bin/.jython_cache/`, `bin/fml_gpt3.xml`, `bin/fml_mistral_renew.xml`, `bin/interaction_log.csv`.
+
 ## Unsupported configs removed with their modules
 
 | Config | Module |

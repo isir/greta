@@ -22,3 +22,6 @@ Recompile (`ant -f build-all.xml`) and add the configs that use it to `tests/sup
 | Module | Paths | Why |
 |---|---|---|
 | MultiLayerAttitudePlanner | `auxiliary/MultiLayerAttitudePlanner`, `bin/Common/Data/MultiLayerAttitude` | No config uses it |
+| SequenceMining | `auxiliary/SequenceMining`, `bin/Common/Lib/External/sequencemining` | Only MultiLayerAttitudePlanner used it |
+| ConversationalGaze | `auxiliary/ConversationalGaze` | No config uses it |
+| SSI | `auxiliary/SSI`, `bin/Examples/SSI` | Only ConversationalGaze used it; no config uses it |

@@ -184,9 +184,6 @@
                         <item module="ActiveMQ BAP Receiver" name="BAP Receiver"/>
                         <item module="ActiveMQ FAP Receiver" name="FAP Receiver"/>
                         <item module="ActiveMQ Callbacks Receiver" name="Callbacks Receiver"/>
-                        <item module="ActiveMQ SSI Translator" name="SSI XML-to-Frame Translator"/>
-                        <item module="ActiveMQ SSI Filter" name="SSI XML Filter"/>
-                        <item module="ActiveMQ SSI Frame To Signal" name="SSI Frame-to-Signal Translator"/>
                         <item module="ActiveMQ Message Logger" name="Message Logger"/>
                         <item module="ActiveMQ BML Callbacks Receiver" name="BML Callbacks Receiver"/>
                         <!--<item module="ActiveMQ ASR Receiver" name="ASR Receiver"/>-->
@@ -273,11 +270,6 @@
                 <item module="Phoneme Generator Laugh Synthetizer" name="Phoneme Generator Laugh Synthetizer"/>
             </menu>
 
-            <menu name="Face-to-Face Conversation">
-                <item module="Agent Gaze User" name="Agent Gaze User"/>
-                <item module="User" name="User"/>
-                <item module="Conversational Group" name="Conversational Group"/>
-            </menu>
 
             <!-- others: end -->
 
@@ -448,52 +440,6 @@
             <object class="greta.core.behaviorplanner.Planner" lib_id="greta_behavior_planner"/>
             <frame class="greta.core.behaviorplanner.gui.UpdateLexiconPlanner" lib_id="greta_behavior_planner" type="frame">
                 <link method="UpdateLexicon" on="frame"/>
-            </frame>
-        </module>
-        <module name="ActiveMQ SSI Translator" style="DEFAULT">
-            <object class="greta.auxiliary.ssi.SSIXMLToFrameTranslator" lib_id="greta_ssi"/>
-            <frame class="greta.auxiliary.activemq.gui.WhitboardFrame" lib_id="greta_activemq" type="frame">
-                <link method="setWhitboard" on="frame"/>
-            </frame>
-            <parameter default="localhost" get_method="getHost" get_on="object" name="host" set_method="setHost" set_on="object" type="string"/>
-            <parameter default="61616" get_method="getPort" get_on="object" name="port" set_method="setPort" set_on="object" type="string"/>
-            <parameter default="semaine.data.ssi.text" get_method="getTopic" get_on="object" name="topic" set_method="setTopic" set_on="object" type="string"/>
-            <parameter default="false" get_method="isQueue" get_on="object" name="isQueue" set_method="setIsQueue" set_on="object" type="boolean"/>
-        </module>
-        <module name="ActiveMQ SSI Filter" style="DEFAULT">
-            <object class="greta.auxiliary.ssi.SSIFilterForm" lib_id="greta_ssi"/>
-            <frame type="object"/>
-        </module>
-        <module name="ActiveMQ SSI Frame To Signal" style="DEFAULT">
-            <object class="greta.auxiliary.ssi.SSIFrameToSignal" lib_id="greta_ssi"/>
-        </module>
-        <module name="Agent Gaze User" style="Signals">
-            <object class="greta.auxiliary.conversationalGaze.AgentGazeUser" lib_id="greta_conversational_gaze"/>
-            <frame class="greta.auxiliary.conversationalGaze.Gui.SetCamPos" lib_id="greta_conversational_gaze" type="frame">
-                <link method="setPosandOrient" on="frame"/>
-            </frame>
-            <parameter default="6000" get_method="getMutualGaze" get_on="frame" name="agent_MG" set_method="setAgentMG" set_on="frame" type="double"/>
-            <parameter default="1500" get_method="getLookAway" get_on="frame" name="agent_LA" set_method="setAgentLA" set_on="frame" type="double"/>
-            <parameter default="5000" get_method="getAU_MG" get_on="frame" name="AU_mutualGaze" set_method="setAU_MG" set_on="frame" type="double"/>
-            <parameter default="1500" get_method="getAU_LA" get_on="frame" name="AU_lookAway" set_method="setAU_LA" set_on="frame" type="double"/>
-            <parameter default="0.2" get_method="getThreshold" get_on="frame" name="threshold" set_method="setThreshold" set_on="frame" type="double"/>
-        </module>
-        <module name="User" style="Signals">
-            <object class="greta.auxiliary.conversationalGaze.User" lib_id="greta_conversational_gaze"/>
-            <frame class="greta.auxiliary.conversationalGaze.Gui.UserGui" lib_id="greta_conversational_gaze" type="frame">
-                <link method="setUserParticipant" on="frame"/>
-            </frame>
-            <parameter default="0" get_method="getCoordinateX" get_on="frame" name="pos_x" set_method="setCoordinateX" set_on="frame" type="double"/>
-            <parameter default="0" get_method="getCoordinateY" get_on="frame" name="pos_y" set_method="setCoordinateY" set_on="frame" type="double"/>
-            <parameter default="0" get_method="getCoordinateZ" get_on="frame" name="pos_z" set_method="setCoordinateZ" set_on="frame" type="double"/>
-            <parameter default="0" get_method="getOrientationX" get_on="frame" name="rot_yaw" set_method="setOrientationX" set_on="frame" type="double"/>
-            <parameter default="0" get_method="getOrientationY" get_on="frame" name="rot_pitch" set_method="setOrientationY" set_on="frame" type="double"/>
-            <parameter default="0" get_method="getOrientationZ" get_on="frame" name="rot_roll" set_method="setOrientationZ" set_on="frame" type="double"/>
-        </module>
-        <module name="Conversational Group" style="Signals">
-            <object class="greta.auxiliary.conversationalGaze.ConversationalGroup" lib_id="greta_conversational_gaze"/>
-            <frame class="greta.auxiliary.conversationalGaze.Gui.ConversationGroup_Gui" lib_id="greta_conversational_gaze" type="frame">
-                <link method="setGui" on="frame"/>
             </frame>
         </module>
         <module name="Behavior Realizer" style="BehaviorRealizer">
@@ -1484,14 +1430,6 @@
             <depends lib_id="libGretaFurhatInterface"/>
             <depends lib_id="greta_behavior_realizer"/>
         </lib>
-        <lib id="greta_conversational_gaze" path="./Common/Lib/Internal/ConversationalGaze.jar">
-            <depends lib_id="greta_activemq"/>
-            <depends lib_id="greta_feedbacks"/>
-            <depends lib_id="greta_mpeg4"/>
-            <depends lib_id="greta_signals"/>
-            <depends lib_id="greta_ssi"/>
-            <depends lib_id="greta_util"/>
-        </lib>
         <lib id="greta_editors" path="./Common/Lib/Internal/Editors.jar">
             <depends lib_id="greta_behavior_planner"/>
             <depends lib_id="greta_intentions"/>
@@ -1648,12 +1586,6 @@
         <lib id="greta_social_parameters" path="./Common/Lib/Internal/SocialParameters.jar">
             <depends lib_id="greta_util"/>
         </lib>
-        <lib id="greta_ssi" path="./Common/Lib/Internal/SSI.jar">
-            <depends lib_id="ext_activemq-all"/>
-            <depends lib_id="greta_activemq"/>
-            <depends lib_id="greta_signals"/>
-            <depends lib_id="greta_util"/>
-        </lib>
         <lib id="greta_subject_planner" path="./Common/Lib/Internal/SubjectPlanner.jar">
             <depends lib_id="greta_util"/>
         </lib>
@@ -1790,19 +1722,10 @@
             <depends lib_id="greta_feedbacks"/>
             <depends lib_id="greta_incrementality"/>
         </lib>
-        <lib id="sequence_mining" path="./Common/Lib/Internal/SequenceMining.jar">
-            <depends lib_id="ext_bfograph"/>
-            <depends lib_id="ext_clodhopper_core"/>
-            <depends lib_id="ext_opencsv_2.3"/>
-            <depends lib_id="ext_spmf"/>
-        </lib>
         
         <lib id="ext_opencsv_2.3" path="./Common/Lib/External/opencsv-2.3.jar"/>
         <lib id="ext_weka" path="./Common/Lib/External/weka/weka.jar"/>
         <lib id="ext_weka_src" path="./Common/Lib/External/weka/weka-src.jar"/>
-        <lib id="ext_bfograph" path="./Common/Lib/External/sequencemining/bfograph.jar"/>
-        <lib id="ext_clodhopper_core" path="./Common/Lib/External/sequencemining/clodhopper-core-1.0.0.jar"/>
-        <lib id="ext_spmf" path="./Common/Lib/External/sequencemining/spmf.jar"/>
         
         <lib id="greta_incrementality" path="./Common/Lib/Internal/Incrementality.jar">
             <depends lib_id="greta_util"/>
@@ -1901,12 +1824,6 @@
             <output class="greta.core.signals.SignalPerformer" lib_id="greta_signals"/>
             <connect from="input" method="addSignalPerformer" to="output"/>    <!-- it will call input.addIntentionPerformer(output) on arrow connection -->
             <disconnect from="input" method="removeSignalPerformer" to="output"/>    <!-- it will call input.removeIntentionPerformer(output) on arrow disconnection  -->
-        </connector>
-        <connector id="SSIFrameEmitterToSSIFramePerformer">
-            <input class="greta.auxiliary.ssi.SSIFrameEmitter" lib_id="greta_ssi"/>
-            <output class="greta.auxiliary.ssi.SSIFramePerfomer" lib_id="greta_ssi"/>
-            <connect from="input" method="addSSIFramePerformer" to="output"/>
-            <disconnect from="input" method="removeSSIFramePerformer" to="output"/>
         </connector>
         <connector id="InterruptionReactionEmitterToInterruptionReactionPerformer">
             <input class="greta.core.interruptions.reactions.InterruptionReactionEmitter" lib_id="greta_interruptions"/>
@@ -2118,12 +2035,6 @@
             <connect from="input" method="addSocialParameterPerformer" to="output"/>
             <disconnect from="input" method="removeSocialParameterPerformer" to="output"/>
         </connector>
-        <connector id="connectSSIFilterToSSITranslator" unique="true">
-            <input class="greta.auxiliary.ssi.SSIFilterForm" lib_id="greta_ssi"/>
-            <output class="greta.auxiliary.ssi.SSIXMLToFrameTranslator" lib_id="greta_ssi"/>
-            <connect from="input" method="setSSITranslator" to="output"/>
-            <disconnect from="null" method="" to="null"/>
-        </connector>
         <connector id="connectPlanCaptureControllerToCapturable" unique="true">
             <input class="greta.auxiliary.plancapture.PlanCapturecontroller" lib_id="greta_plan_capture"/>
             <output class="greta.auxiliary.player.ogre.capture.Capturable" lib_id="greta_ogre_player"/>
@@ -2141,24 +2052,6 @@
             <output class="greta.core.intentions.FMLFileReader" lib_id="greta_intentions"/>
             <connect from="input" method="setFMLFileReader" to="output"/>
             <disconnect from="null" method="" to="null"/>
-        </connector>
-        <connector id="ParticipantsAddedintheGroup">
-            <input class="greta.auxiliary.conversationalGaze.AgentGazeUser" lib_id="greta_conversational_gaze"/>
-            <output class="greta.auxiliary.conversationalGaze.ConversationalGroup" lib_id="greta_conversational_gaze"/>
-            <connect from="output" method="AddParticipant" to="input"/>
-            <disconnect from="output" method="RemoveParticipant" to="input"/>
-        </connector>
-        <connector id="AddedUser">
-            <input class="greta.auxiliary.conversationalGaze.User" lib_id="greta_conversational_gaze"/>
-            <output class="greta.auxiliary.conversationalGaze.AgentGazeUser" lib_id="greta_conversational_gaze"/>
-            <connect from="output" method="AddParticipant" to="input"/>
-            <disconnect from="output" method="RemoveParticipant" to="input"/>
-        </connector>
-        <connector id="AddUserinGroup">
-            <input class="greta.auxiliary.conversationalGaze.User" lib_id="greta_conversational_gaze"/>
-            <output class="greta.auxiliary.conversationalGaze.ConversationalGroup" lib_id="greta_conversational_gaze"/>
-            <connect from="output" method="AddParticipantUser" to="input"/>
-            <disconnect from="output" method="RemoveParticipantUser" to="input"/>
         </connector>
         <connector id="connectParserCaptureController_AUToAUParserFileReader" unique="true">
             <input class="greta.auxiliary.plancapture.ParserCaptureController_AU" lib_id="greta_plan_capture"/>

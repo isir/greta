@@ -237,8 +237,6 @@
 
             <!-- others: start -->
 
-            <item module="Group Behavior" name="Group Behavior"/>
-            <item module="Speech Recognizer" name="Speech Recognizer"/>
 
             <menu name="Interruptions">
                 <item module="Interruption Manager" name="Interruption Manager"/>
@@ -1112,27 +1110,7 @@
             <object class="greta.auxiliary.ircamalign.IrcamAlignFrame" lib_id="greta_ircamalign"/>
              <frame type="object"/>
         </module>
-        <module name="Group Behavior" style="DEFAULT">
-            <object class="greta.auxiliary.groupbehavior.GroupBehaviorMain" lib_id="greta_group_behavior"/>
-            <frame class="greta.auxiliary.groupbehavior.GroupBehaviorFrame" lib_id="greta_group_behavior" type="frame">
-                <link method="setGroupBehaviorMain" on="frame"/>
-            </frame>
-            <parameter default="localhost" get_method="getHost" get_on="object" name="host" set_method="setHost" set_on="object" type="string"/>
-            <parameter default="61616" get_method="getPort" get_on="object" name="port" set_method="setPort" set_on="object" type="string"/>
-            <parameter default="COUCH/GBM/REQUEST" get_method="getRequestTopic" get_on="object" name="requestTopic" set_method="setRequestTopic" set_on="object" type="string"/>
-            <parameter default="COUCH/GBM/RESPONSE" get_method="getResponseTopic" get_on="object" name="responseTopic" set_method="setResponseTopic" set_on="object" type="string"/>
-        </module>
 		
-        <module name="Speech Recognizer" style="DEFAULT">
-            <object class="greta.auxiliary.asr.ASRMain" lib_id="greta_speech_recognizer"/>
-            <frame class="greta.auxiliary.asr.SpeechRecognizerFrame" lib_id="greta_speech_recognizer" type="frame">
-                <link method="setGroupBehaviorMain" on="frame"/>
-            </frame>
-            <parameter default="localhost" get_method="getHost" get_on="object" name="host" set_method="setHost" set_on="object" type="string"/>
-            <parameter default="61616" get_method="getPort" get_on="object" name="port" set_method="setPort" set_on="object" type="string"/>
-            <parameter default="greta.asr.request" get_method="getRequestTopic" get_on="object" name="requestTopic" set_method="setRequestTopic" set_on="object" type="string"/>
-            <parameter default="greta.asr.response" get_method="getResponseTopic" get_on="object" name="responseTopic" set_method="setResponseTopic" set_on="object" type="string"/>
-        </module>		
         <module name="Mistral" style="Intentions">
             <object class="greta.auxiliary.llm.MistralFrame" lib_id="greta_llm"/>
             <frame type="object"/>
@@ -1388,13 +1366,6 @@
             <depends lib_id="greta_util"/>
             <depends lib_id="greta_utilx"/>
         </lib>
-        <lib id="greta_group_behavior" path="./Common/Lib/Internal/GroupBehavior.jar">
-            <depends lib_id="ext_activemq-all"/>
-            <depends lib_id="ext_jackson-annotations"/>
-            <depends lib_id="ext_jackson-core"/>
-            <depends lib_id="ext_jackson-databind"/>
-            <depends lib_id="greta_activemq"/>
-        </lib>
         <lib id="greta_intentions" path="./Common/Lib/Internal/Intentions.jar">
             <depends lib_id="greta_util"/>
         </lib>
@@ -1514,43 +1485,6 @@
             <needs path="./Common/Data/Voxygen/*"/>
             <needs path="./Common/Lib/External/voxygen/**"/>
         </lib>
-        <lib id="greta_speech_recognizer" path="Common/Lib/Internal/SpeechRecognizer.jar">
-            <depends lib_id="ext_grizzly-http-all"/>
-            <depends lib_id="ext_gson-2.8.0"/>
-            <depends lib_id="ext_guava-21.0"/>
-            <depends lib_id="ext_httpclient-4.5.3"/>
-            <depends lib_id="ext_httpcore-4.4.6"/>
-            <depends lib_id="ext_selenium-remote-driver-3.4.0"/>
-            <depends lib_id="ext_jna-4.1.0"/>
-            <depends lib_id="ext_jna-platform-4.1.0"/>
-            <depends lib_id="ext_selenium-api-3.4.0"/>
-            <depends lib_id="ext_selenium-chrome-driver-3.4.0"/>
-            <depends lib_id="ext_selenium-api-3.4.0"/>
-            <depends lib_id="ext_cglib-nodep-3.2.4"/>
-            <depends lib_id="ext_commons-codec-1.10"/>
-            <depends lib_id="ext_commons-exec-1.3"/>
-            <depends lib_id="ext_activemq-all"/>
-            <depends lib_id="greta_activemq"/>
-            <depends lib_id="ext_jackson-annotations"/>
-            <depends lib_id="ext_jackson-core"/>
-            <depends lib_id="ext_jackson-databind"/>
-        </lib>
-        <lib id="ext_grizzly-http-all" path="Common/Lib/External/seleniumWebDriver/grizzly-http-all-2.4.4.jar">
-            <depends lib_id="ext_selenium-api-3.4.0"/>
-        </lib>
-        <lib id="ext_selenium-api-3.4.0" path="Common/Lib/External/seleniumWebDriver/selenium-api-3.4.0.jar"/>
-        <lib id="ext_selenium-chrome-driver-3.4.0" path="Common/Lib/External/seleniumWebDriver/selenium-chrome-driver-3.4.0.jar"/>
-        <lib id="ext_selenium-remote-driver-3.4.0" path="Common/Lib/External/seleniumWebDriver/selenium-remote-driver-3.4.0.jar"/>
-        <lib id="ext_httpclient-4.5.3" path="Common/Lib/External/seleniumWebDriver/httpclient-4.5.3.jar"/>
-        <lib id="ext_httpcore-4.4.6" path="Common/Lib/External/seleniumWebDriver/httpcore-4.4.6.jar"/>
-        <lib id="ext_jna-4.1.0" path="Common/Lib/External/seleniumWebDriver/jna-4.1.0.jar"/>
-        <lib id="ext_jna-platform-4.1.0" path="Common/Lib/External/seleniumWebDriver/jna-platform-4.1.0.jar"/>
-        <lib id="ext_gson-2.8.0" path="Common/Lib/External/seleniumWebDriver/gson-2.8.0.jar"/>
-        <lib id="ext_guava-21.0" path="Common/Lib/External/seleniumWebDriver/guava-21.0.jar"/>
-        <lib id="ext_cglib-nodep-3.2.4" path="Common/Lib/External/seleniumWebDriver/cglib-nodep-3.2.4.jar"/>
-        <lib id="ext_commons-codec-1.10" path="Common/Lib/External/seleniumWebDriver/commons-codec-1.10.jar"/>
-        <lib id="ext_commons-exec-1.3" path="Common/Lib/External/seleniumWebDriver/commons-exec-1.3.jar"/>
-        <lib id="ext_commons-logging-1.2" path="Common/Lib/External/seleniumWebDriver/commons-logging-1.2.jar"/>
         <lib id="ext_javax.jms" path="Common/Lib/External/javax.jms.jar"/>
         <lib id="greta_osc" path="./Common/Lib/Internal/OSC.jar">
             <depends lib_id="ext_jeromq"/>

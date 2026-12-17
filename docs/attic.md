@@ -31,6 +31,9 @@ Recompile (`ant -f build-all.xml`) and add the configs that use it to `tests/sup
 | ChatGPT | `auxiliary/ChatGPT`, `bin/Common/Data/ChatGPT` | Only used by an unsupported config (below) |
 | EnvironmentManager | `auxiliary/EnvironmentManager` | No config uses it |
 | FMLAnnotator | `auxiliary/FMLAnnotator`, `bin/Common/Data/FMLAnnotator` | Only used by an unsupported config (below) |
+| GroupBehavior | `auxiliary/GroupBehavior` | No config uses it |
+| SocialTouchClassifier | `auxiliary/SocialTouchClassifier`, `bin/TouchSequences.arff`, `bin/TrainTouchSequences.arff` | Not declared in `Modular.xml`: no config can load it |
+| SpeechRecognizer | `auxiliary/SpeechRecognizer`, `bin/Common/Data/ASRResources` (with `chromedriver.exe`), `bin/Common/Lib/External/seleniumWebDriver` | No config uses it |
 
 ## Unsupported configs removed with their modules
 

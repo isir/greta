@@ -160,14 +160,6 @@
                 <id>jar</id>
             </reference>
             <reference>
-                <foreign-project>GroupBehavior</foreign-project>
-                <artifact-type>jar</artifact-type>
-                <script>build.xml</script>
-                <target>jar</target>
-                <clean-target>clean</clean-target>
-                <id>jar</id>
-            </reference>
-            <reference>
                 <foreign-project>Incrementality</foreign-project>
                 <artifact-type>jar</artifact-type>
                 <script>build.xml</script>
@@ -289,22 +281,6 @@
             </reference>
             <reference>
                 <foreign-project>SocialParameters</foreign-project>
-                <artifact-type>jar</artifact-type>
-                <script>build.xml</script>
-                <target>jar</target>
-                <clean-target>clean</clean-target>
-                <id>jar</id>
-            </reference>
-            <reference>
-                <foreign-project>SocialTouchClassifier</foreign-project>
-                <artifact-type>jar</artifact-type>
-                <script>build.xml</script>
-                <target>jar</target>
-                <clean-target>clean</clean-target>
-                <id>jar</id>
-            </reference>
-            <reference>
-                <foreign-project>SpeechRecognizer</foreign-project>
                 <artifact-type>jar</artifact-type>
                 <script>build.xml</script>
                 <target>jar</target>

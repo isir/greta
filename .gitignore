@@ -54,7 +54,6 @@ bin/Common/Data/**/SPEECH_KEY.txt
 bin/Common/Data/**/SPEECH_REGION.txt
 
 bin/Common/Data/FMLAnnotator/Output/output.xml
-bin/Common/Data/MultiLayerAttitude/BML/ComputedSequences.csv
 
 bin/Common/Data/AzureTTS/SPEECH_KEY.txt
 bin/Common/Data/AzureTTS/SPEECH_REGION.txt

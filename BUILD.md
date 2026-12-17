@@ -24,7 +24,21 @@ ant -f build-all.xml          # compiles everything (≈ 40 s), jars → bin/ an
 ant -f build-all.xml clean    # deletes classes and jars
 ```
 
-The jars produced are **ignored by git**: a fresh clone contains none, so compile before the first launch.
+The jars produced are **ignored by git**: a fresh clone contains none, so compile before the first launch. A full build gives `bin/Modular.jar`, 39 jars in `bin/Common/Lib/Internal/` and 2 in `bin/Player/Lib/Internal/`.
+
+## Supported configs and module inventory
+
+`tests/supported_configs.txt` lists the configs the repository keeps working: the 4 minimal configs and `20260731- Greta - Expé Joel_MODIFF_VQ.xml`. Modules no supported config needs were archived in the `attic` branch (phase 4): list and recovery in `docs/attic.md`.
+
+```
+uv run pytest tests/test_configs.py                        # after compiling, no Greta needed
+uv run python tools/module_inventory.py                    # every source module: supported configs and modules that need it
+uv run python tools/module_inventory.py OgrePlayer         # one module, in detail
+```
+
+`tests/test_configs.py` checks that every module and connector of the supported configs is declared in `bin/Modular.xml`, that its jars and their dependencies exist, and that each class is in its jar (as Modular does at startup).
+
+**Removing a module**: `ant -f build-all.xml clean` **before** `git rm`, otherwise its old jar stays on disk (ignored by git) and the local build still works while a fresh clone does not. Then remove it from `bin/Modular.xml`, `application/Modular/nbproject/project.properties` and `project.xml`, recompile, run `tests/test_configs.py` and the reference tests.
 
 ## Running
 
@@ -98,7 +112,7 @@ Status of the Linux problems found in phase 1: `docs/notes-linux.md`.
 
 ## CI (GitHub Actions)
 
-`.github/workflows/tests.yml`, on Windows and Linux in parallel: JDK 8, uv, Ant 1.10.15 (downloaded, checksum checked), `build-all.xml`, client unit tests, Greta `minimal-headless-activemq` in replay mode (`xvfb-run` on Linux), `tests/wait_greta.py` (waits until Greta answers `01` with audio), then the 16 reference tests. No secret: TTS is replayed from `tests/tts/`. ≈ 4–5 min per system.
+`.github/workflows/tests.yml`, on Windows and Linux in parallel: JDK 8, uv, Ant 1.10.15 (downloaded, checksum checked), `build-all.xml`, client unit tests, `tests/test_configs.py`, Greta `minimal-headless-activemq` in replay mode (`xvfb-run` on Linux), `tests/wait_greta.py` (waits until Greta answers `01` with audio), then the 16 reference tests. No secret: TTS is replayed from `tests/tts/`. ≈ 4–5 min per system.
 
 - Runs on every push to `master`, on every pull request to `master`, and by hand (Actions tab → tests → Run workflow; the button appears once the workflow is on `master`).
 - On failure: the artifact `failure-<os>` holds `tests/output/` and Greta's log (`greta.log`).
@@ -114,13 +128,14 @@ Status of the Linux problems found in phase 1: `docs/notes-linux.md`.
 
 ## Known pitfalls
 
-- **CopyLibs required**: some modules (TurnManagement…) compile only thanks to the `Class-Path` that CopyLibs adds to dependency jars. `build-all.xml` passes `tools/ant/…copylibstask.jar` automatically.
+- **CopyLibs required**: some modules (TurnManagement…) compile only thanks to the `Class-Path` that CopyLibs adds to dependency jars. `build-all.xml` passes `tools/ant/…copylibstask.jar` automatically, and the library definitions Modular loads at startup (`tools/ant/nblibraries.properties`).
 - **MODIFF / MODIFF_VQ** are not referenced by Modular: `build-all.xml` compiles them separately.
 - **Project paths**: two `project.*` entries assumed the folder was named `greta` (fixed). Any new path in a `nbproject/project.properties` must stay relative to the repository.
 - **Old `build.xml` at the root**: obsolete (incomplete module list), use `build-all.xml`.
 - **`JAVA_HOME` on a recent Java**: Ant refuses to compile; `run.bat`/`run.sh` show a warning. Check the terminal you launch Greta from: a JDK 23 there runs Greta on Java 23.
 - **AzureTTS without a key or without network**: the voice list stays empty and the default voice (`en-GB-AdaMultilingualNeural`) is used; each sentence then fails with an explicit error in the log (no audio). With `GRETA_TTS_REPLAY`, neither is needed.
-- **Errors at every startup, not blocking** (pre-existing): XML errors at lines 1337/1344 of `bin/Modular.xml`, `NullPointerException` in `IniManagerFrame`, "Failed to load parameter" for InterruptionClicker/TurnManagementWoZ.
+- **Errors at every startup, not blocking** (pre-existing): two XML errors in `bin/Modular.xml` (`frame` found where `parameter` is expected; the line numbers move as the file changes), `NullPointerException` in `IniManagerFrame`, "Failed to load parameter" for InterruptionClicker/TurnManagementWoZ.
+- **Broker port taken by Windows** (Windows): 61613 and 61616 lie in Windows' range of temporary ports, so another program (seen: the Settings app, even with its window closed) can hold one by chance. The embedded broker then does not start, its error goes only to Greta's log window, and `tests/wait_greta.py` waits in vain. Check with `Get-NetTCPConnection -LocalPort 61613,61616 | Select-Object LocalPort, State, OwningProcess`, stop that process, restart Greta.
 - **Determinism**: two runs do not give identical files (Azure, body noise, Planner choices). See `docs/determinisme-headless.md`.
 - **Laugh**: `<laugh>` produces neither audio nor animation (no laugh synthesizer in the configs; its recorded data is not in the repository). The request still ends.
 - **Failed Azure request** (slow answer, network cut): that sentence has no audio and no animation. Before phase 3 the next sentence was lost too (`NullPointerException` in `Speech.getCurrentPlayingScheduledSpeech`); fixed in `fix/speech-crash-slow-azure`.

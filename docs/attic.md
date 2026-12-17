@@ -28,6 +28,9 @@ Recompile (`ant -f build-all.xml`) and add the configs that use it to `tests/sup
 | PlanCapture | `auxiliary/PlanCapture` | Only used by unsupported configs (below) |
 | VideoCapture | `tools/VideoCapture` | Only used by unsupported configs (below). `bin/Player/Lib/External/xuggle-xuggler-5.4.jar` is kept: OgrePlayer lists it in its files |
 | DialogueManager (Flipper) | `auxiliary/DialogueManager`, `bin/Common/Lib/External/Flipper`, `bin/Common/Lib/External/HMIFlipper`, `bin/Common/Data/FlipperResources` | Only used by unsupported configs (below) |
+| ChatGPT | `auxiliary/ChatGPT`, `bin/Common/Data/ChatGPT` | Only used by an unsupported config (below) |
+| EnvironmentManager | `auxiliary/EnvironmentManager` | No config uses it |
+| FMLAnnotator | `auxiliary/FMLAnnotator`, `bin/Common/Data/FMLAnnotator` | Only used by an unsupported config (below) |
 
 ## Unsupported configs removed with their modules
 
@@ -36,3 +39,4 @@ Recompile (`ant -f build-all.xml`) and add the configs that use it to `tests/sup
 | `bin/Configurations/Greta/Advanced/AU_OpenFace/Greta - Record AU.xml` | PlanCapture, VideoCapture |
 | `bin/Configurations/Greta/Advanced/Greta - BVH - CereProc.xml` | VideoCapture |
 | `bin/Configurations/Greta/Advanced/Greta - ActiveMQ - ASR - Flipper2.xml` | DialogueManager |
+| `bin/Configurations/Greta/Advanced/Greta - ChatGPT - CereProc.xml` | ChatGPT, FMLAnnotator |

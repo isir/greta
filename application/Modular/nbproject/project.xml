@@ -96,14 +96,6 @@
                 <id>jar</id>
             </reference>
             <reference>
-                <foreign-project>ChatGPT</foreign-project>
-                <artifact-type>jar</artifact-type>
-                <script>build.xml</script>
-                <target>jar</target>
-                <clean-target>clean</clean-target>
-                <id>jar</id>
-            </reference>
-            <reference>
                 <foreign-project>CorrectionMesh</foreign-project>
                 <artifact-type>jar</artifact-type>
                 <script>build.xml</script>
@@ -129,22 +121,6 @@
             </reference>
             <reference>
                 <foreign-project>EmotionML</foreign-project>
-                <artifact-type>jar</artifact-type>
-                <script>build.xml</script>
-                <target>jar</target>
-                <clean-target>clean</clean-target>
-                <id>jar</id>
-            </reference>
-            <reference>
-                <foreign-project>EnvironmentManager</foreign-project>
-                <artifact-type>jar</artifact-type>
-                <script>build.xml</script>
-                <target>jar</target>
-                <clean-target>clean</clean-target>
-                <id>jar</id>
-            </reference>
-            <reference>
-                <foreign-project>FMLAnnotator</foreign-project>
                 <artifact-type>jar</artifact-type>
                 <script>build.xml</script>
                 <target>jar</target>

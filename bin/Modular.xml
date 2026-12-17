@@ -19,15 +19,6 @@
             <menu name="Environment">
                 <item module="Environment" name="Environment"/>
                 <item module="MPEG4 Animatable" name="MPEG-4 Animatable"/>
-                <menu name="Environment Manager">
-                    <menu name="Generic">
-                        <item module="Generic Environment Manager" name="Environment Manager"/>
-                    </menu>
-                    <menu name="ActiveMQ">
-                        <item module="ActiveMQ Primary Environment Server" name="Primary Environment Server"/>
-                        <item module="ActiveMQ Replica Environment Server" name="Replica Environment Server"/>
-                    </menu>
-                </menu>
             </menu>
             <menu name="Animation Filters">
                 <menu name="Face">
@@ -103,7 +94,6 @@
                 <item module="Old BAP To New BAP" name="Old BAP to New BAP"/>
                 <item module="Body Head Noise" name="Body Head Noise"/>
                 <item module="AU Parser File Reader" name="AU Parser File Reader"/>
-                <item module="FML Annotator" name="FML Annotator"/>
                 <menu name="Meaning Miner">
                     <item module="Image Schema Extractor" name="Image Schema Extractor"/>
                     <item module="FML File Reader Meaning Miner" name="MM FML File Reader"/>
@@ -223,7 +213,6 @@
 
             <menu name="Dialogue">
                 <menu name="LLM">
-                    <item module="ChatGPT" name="ChatGPT"/>
                     <item module="Mistral" name="Mistral"/>
                     <item module="MistralIncremental" name="Mistral Incremental"/>
                     <item module="MI Counselor" name="MI Counselor"/>
@@ -1123,31 +1112,6 @@
             <object class="greta.auxiliary.ircamalign.IrcamAlignFrame" lib_id="greta_ircamalign"/>
              <frame type="object"/>
         </module>
-        <module name="FML Annotator" style="Intentions">
-            <object class="greta.auxiliary.fmlannotator.View" lib_id="greta_fml_annotator"/>
-            <frame type="object"/>
-        </module>
-        <module name="Generic Environment Manager" style="DEFAULT">
-            <object class="greta.auxiliary.environmentmanager.core.mvc.EnvironmentManagerController" lib_id="greta_environment_manager_generic"/>
-            <frame type="object"/>
-            <!--
-            <frame class="greta.auxiliary.environmentmanager.core.mvc.EnvironmentManagerFrame" lib_id="greta_environment_manager_generic" type="frame">
-                <link method="setCore" on="frame"/>
-            </frame>
-            -->
-        </module>
-        <module name="ActiveMQ Primary Environment Server" style="DEFAULT">
-            <object class="greta.auxiliary.environmentmanager.impl.activemq.PrimaryEnvironmentServer" lib_id="greta_environment_manager_activemq"/>
-            <frame class="greta.auxiliary.environmentmanager.core.mvc.EnvironmentManagerFrame" lib_id="greta_environment_manager_activemq" type="frame">
-                <link method="setCore" on="frame"/>
-            </frame>
-        </module>
-        <module name="ActiveMQ Replica Environment Server" style="DEFAULT">
-            <object class="greta.auxiliary.environmentmanager.impl.activemq.ReplicaEnvironmentServer" lib_id="greta_environment_manager_activemq"/>
-            <frame class="greta.auxiliary.environmentmanager.core.mvc.EnvironmentManagerFrame" lib_id="greta_environment_manager_activemq" type="frame">
-                <link method="setCore" on="frame"/>
-            </frame>
-        </module>
         <module name="Group Behavior" style="DEFAULT">
             <object class="greta.auxiliary.groupbehavior.GroupBehaviorMain" lib_id="greta_group_behavior"/>
             <frame class="greta.auxiliary.groupbehavior.GroupBehaviorFrame" lib_id="greta_group_behavior" type="frame">
@@ -1169,10 +1133,6 @@
             <parameter default="greta.asr.request" get_method="getRequestTopic" get_on="object" name="requestTopic" set_method="setRequestTopic" set_on="object" type="string"/>
             <parameter default="greta.asr.response" get_method="getResponseTopic" get_on="object" name="responseTopic" set_method="setResponseTopic" set_on="object" type="string"/>
         </module>		
-        <module name="ChatGPT">
-            <object class="greta.auxiliary.chatgpt.ChatGPT" lib_id="greta_ChatGPT"/>
-            <frame class="greta.auxiliary.chatgpt.ChatGPTFrame" lib_id="greta_ChatGPT" type="frame"/>
-        </module>
         <module name="Mistral" style="Intentions">
             <object class="greta.auxiliary.llm.MistralFrame" lib_id="greta_llm"/>
             <frame type="object"/>
@@ -1409,29 +1369,9 @@
             <depends lib_id="greta_social_parameters"/>
             <depends lib_id="greta_util"/>
         </lib>
-        <lib id="greta_environment_manager_generic" path="./Common/Lib/Internal/EnvironmentManager.jar">
-            <depends lib_id="greta_environment_manager_activemq"/>
-            <depends lib_id="greta_environment_manager_thrift"/>
-        </lib>
-        <lib id="greta_environment_manager_activemq" path="./Common/Lib/Internal/EnvironmentManager.jar">
-            <depends lib_id="ext_activemq-all"/>
-            <depends lib_id="greta_activemq"/>
-            <depends lib_id="greta_mpeg4"/>
-            <depends lib_id="greta_util"/>
-        </lib>
-        <lib id="greta_environment_manager_thrift" path="./Common/Lib/Internal/EnvironmentManager.jar">
-            <depends lib_id="ext_activemq-all"/>
-            <depends lib_id="greta_mpeg4"/>
-            <depends lib_id="greta_thrift"/>
-            <depends lib_id="greta_util"/>
-        </lib>
         <lib id="greta_feedbacks" path="./Common/Lib/Internal/Feedbacks.jar">
             <depends lib_id="greta_intentions"/>
             <depends lib_id="greta_signals"/>
-            <depends lib_id="greta_util"/>
-        </lib>
-        <lib id="greta_fml_annotator" path="./Common/Lib/Internal/FMLAnnotator.jar">
-            <depends lib_id="greta_intentions"/>
             <depends lib_id="greta_util"/>
         </lib>
         <lib id="greta_gesture_animation" path="./Common/Lib/Internal/GestureAnimation.jar">
@@ -1670,14 +1610,6 @@
             <depends lib_id="greta_activemq"/>
         </lib>
         
-        <lib id="greta_ChatGPT" path="./Common/Lib/Internal/ChatGPT.jar">
-            <depends lib_id="greta_osc"/>
-            <depends lib_id="greta_util"/>
-            <depends lib_id="greta_intentions"/>
-            <depends lib_id="greta_signals"/>
-            <depends lib_id="greta_meaning_miner"/>
-            <depends lib_id="ext_javax.jms"/>
-        </lib>
         <lib id="greta_llm" path="./Common/Lib/Internal/LLM.jar">
             <depends lib_id="greta_osc"/>
             <depends lib_id="greta_util"/>
@@ -1901,18 +1833,6 @@
             <connect from="input" method="setEnvironment" to="output"/>
             <disconnect from="input" method="setEnvironment" to="null"/>
         </connector>
-        <connector id="connectActiveMQPrimaryEnvironmentServerToEnvironment" unique="true">
-            <input class="greta.auxiliary.environmentmanager.impl.activemq.PrimaryEnvironmentServer" lib_id="greta_environment_manager_activemq"/>
-            <output class="greta.core.util.environment.Environment" lib_id="greta_util"/>
-            <connect from="input" method="setLocalEnvironment" to="output"/>
-            <disconnect from="input" method="setLocalEnvironment" to="null"/>
-        </connector>
-        <connector id="connectActiveMQReplicaEnvironmentServerToEnvironment" unique="true">
-            <input class="greta.auxiliary.environmentmanager.impl.activemq.ReplicaEnvironmentServer" lib_id="greta_environment_manager_activemq"/>
-            <output class="greta.core.util.environment.Environment" lib_id="greta_util"/>
-            <connect from="input" method="setLocalEnvironment" to="output"/>
-            <disconnect from="input" method="setLocalEnvironment" to="null"/>
-        </connector>
         <connector id="connectCaptureControllerToCapturable" unique="true">
             <input class="greta.auxiliary.player.ogre.capture.Capturecontroller" lib_id="greta_ogre_player"/>
             <output class="greta.auxiliary.player.ogre.capture.Capturable" lib_id="greta_ogre_player"/>
@@ -1990,18 +1910,6 @@
             <output class="greta.auxiliary.BVHMocap.BVHReaderGUI" lib_id="greta_bvh_mocap"/>
             <connect from="input" method="setBVHFileReader" to="output"/>
             <disconnect from="null" method="" to="null"/>
-        </connector>
-        <connector id="connectActiveMQPrimaryEnvironmentServerToEnvironment" unique="true">
-            <input class="greta.auxiliary.environmentmanager.impl.activemq.PrimaryEnvironmentServer" lib_id="greta_environment_manager_activemq"/>
-            <output class="greta.core.util.environment.Environment" lib_id="greta_util"/>
-            <connect from="input" method="setLocalEnvironment" to="output"/>
-            <disconnect from="input" method="setLocalEnvironment" to="null"/>
-        </connector>
-        <connector id="connectActiveMQReplicaEnvironmentServerToEnvironment" unique="true">
-            <input class="greta.auxiliary.environmentmanager.impl.activemq.ReplicaEnvironmentServer" lib_id="greta_environment_manager_activemq"/>
-            <output class="greta.core.util.environment.Environment" lib_id="greta_util"/>
-            <connect from="input" method="setLocalEnvironment" to="output"/>
-            <disconnect from="input" method="setLocalEnvironment" to="null"/>
         </connector>
         <connector id="connectIncInteractionToRealizer">
             <input class="greta.auxiliary.incrementality.IncrementalityInteractionEmitter" lib_id="greta_incrementality"/>

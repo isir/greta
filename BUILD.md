@@ -70,7 +70,7 @@ Greta runs the Python worker `bin/Common/Data/AzureTTS/azuretts_server.py` with 
 2. Key: put it in `bin/Common/Data/AzureTTS/SPEECH_KEY.txt` (ignored by git, see `SPEECH_KEY.example.txt`). Region: `SPEECH_REGION.txt` (`westeurope`).
 3. For the tests, no key is needed: the worker can replay recorded answers (see "Replayed TTS" below).
 
-The old `.bat` files (`init_env.bat`, `run_azuretts_server.bat`…) are no longer used by Greta; they are kept until the phase 4 clean-up.
+The old `.bat` files (`init_env.bat`, `run_azuretts_server.bat`…) were archived in phase 4 (`docs/attic.md`).
 
 ## Python (client and tests)
 

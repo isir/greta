@@ -43,6 +43,7 @@ Recompile (`ant -f build-all.xml`) and add the configs that use it to `tests/sup
 |---|---|
 | `bin/Common/Lib/External/jython-standalone-2.7.2.jar` (42 MB) | Referenced nowhere: Greta uses `jython.jar` |
 | `bin/Modular_tmp.xml`, `bin/Modular_main.xml`, `bin/Modular_withTurnTaking.xml` | Old copies of `bin/Modular.xml`; Greta only reads `bin/Modular.xml` |
+| `bin/Common/Data/AzureTTS/{init_env,run_azuretts_server,check_env,get_available_voices}.bat` | Conda launchers; since phase 3 Greta starts the AzureTTS worker with `uv run` |
 
 Files written by Greta at run time are no longer tracked (they stay on disk, ignored by `.gitignore`): `bin/.jython_cache/`, `bin/fml_gpt3.xml`, `bin/fml_mistral_renew.xml`, `bin/interaction_log.csv`.
 

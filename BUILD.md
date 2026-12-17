@@ -120,7 +120,7 @@ Status of the Linux problems found in phase 1: `docs/notes-linux.md`.
 - **Old `build.xml` at the root**: obsolete (incomplete module list), use `build-all.xml`.
 - **`JAVA_HOME` on a recent Java**: Ant refuses to compile; `run.bat`/`run.sh` show a warning. Check the terminal you launch Greta from: a JDK 23 there runs Greta on Java 23.
 - **AzureTTS without a key or without network**: the voice list stays empty and the default voice (`en-GB-AdaMultilingualNeural`) is used; each sentence then fails with an explicit error in the log (no audio). With `GRETA_TTS_REPLAY`, neither is needed.
-- **Errors at every startup, not blocking** (pre-existing): XML errors at lines 1337/1344 of `bin/Modular.xml`, `NullPointerException` in `IniManagerFrame`, "Failed to load parameter" for InterruptionClicker/TurnManagementWoZ, wrong jackson paths in `bin/Modular.xml` (`External/jackson/` does not exist).
+- **Errors at every startup, not blocking** (pre-existing): XML errors at lines 1337/1344 of `bin/Modular.xml`, `NullPointerException` in `IniManagerFrame`, "Failed to load parameter" for InterruptionClicker/TurnManagementWoZ.
 - **Determinism**: two runs do not give identical files (Azure, body noise, Planner choices). See `docs/determinisme-headless.md`.
 - **Laugh**: `<laugh>` produces neither audio nor animation (no laugh synthesizer in the configs; its recorded data is not in the repository). The request still ends.
 - **Failed Azure request** (slow answer, network cut): that sentence has no audio and no animation. Before phase 3 the next sentence was lost too (`NullPointerException` in `Speech.getCurrentPlayingScheduledSpeech`); fixed in `fix/speech-crash-slow-azure`.

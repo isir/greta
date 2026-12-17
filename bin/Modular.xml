@@ -1394,9 +1394,9 @@
             <needs path="./Common/Data/CereProc/**"/>
         </lib>
         <lib id="ext_commons-math_3" path="./Common/Lib/External/commons-math3-3.6.1.jar"/>
-        <lib id="ext_jackson-annotations" path="./Common/Lib/External/jackson/jackson-annotations-2.9.9.jar"/>
-        <lib id="ext_jackson-core" path="./Common/Lib/External/jackson/jackson-core-2.9.9.jar"/>
-        <lib id="ext_jackson-databind" path="./Common/Lib/External/jackson/jackson-databind-2.9.9.3.jar"/>
+        <lib id="ext_jackson-annotations" path="./Common/Lib/External/jackson-2.99/jackson-annotations-2.9.9.jar"/>
+        <lib id="ext_jackson-core" path="./Common/Lib/External/jackson-2.99/jackson-core-2.9.9.jar"/>
+        <lib id="ext_jackson-databind" path="./Common/Lib/External/jackson-2.99/jackson-databind-2.9.9.3.jar"/>
         <lib id="ext_jwiwordnet" path="./Common/Lib/External/edu.mit.jwi_2.4.0_jdk.jar">
             <needs path="./Common/Data/wordnet30/dict/data.adj"/>
             <needs path="./Common/Data/wordnet30/dict/data.adv"/>
@@ -1836,9 +1836,9 @@
             <depends lib_id="greta_mpeg4"/>
         </lib>
 	
-        <lib id="ext_jackson-annotations-2.15" path="./Common/Lib/External/jackson/jackson-annotations-2.15.2.jar"/>
-        <lib id="ext_jackson-core-2.15" path="./Common/Lib/External/jackson/jackson-core-2.15.2.jar"/>
-        <lib id="ext_jackson-databind-2.15" path="./Common/Lib/External/jackson/jackson-databind-2.15.2.jar"/>        
+        <lib id="ext_jackson-annotations-2.15" path="./Common/Lib/External/jackson-2.15/jackson-annotations-2.15.2.jar"/>
+        <lib id="ext_jackson-core-2.15" path="./Common/Lib/External/jackson-2.15/jackson-core-2.15.2.jar"/>
+        <lib id="ext_jackson-databind-2.15" path="./Common/Lib/External/jackson-2.15/jackson-databind-2.15.2.jar"/>        
         <lib id="ext_jeromq" path="./Common/Lib/External/jeromq-0.5.1.jar"/>
         
         <!-- Greta Furhat Interface library adding -->

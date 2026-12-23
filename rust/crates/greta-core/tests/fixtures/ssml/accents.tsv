@@ -1,0 +1,49 @@
+id	name	type	importance	start	end
+strong	speech	speech	0.5	null 0.0	-
+a1	pitchaccent	Hstar	0.8	strong:tm2 0.0	strong:tm3 0.0
+over	speech	speech	0.5	null 0.0	-
+a2	pitchaccent	Lstar	1.0	over:tm1 0.0	over:tm3 0.0
+weak	speech	speech	0.5	null 0.0	-
+a3	pitchaccent	Lstar	1.0	weak:tm1 0.0	weak:tm2 0.0
+a4	pitchaccent	LstarplusH	1.0	weak:tm2 0.0	weak:tm3 0.0
+a5	pitchaccent	LplusHstar	1.0	weak:tm3 0.0	weak:tm4 0.0
+a6	pitchaccent	Hstar	1.0	weak:tm4 0.0	weak:tm5 0.0
+types	speech	speech	0.5	null 0.0	-
+a7	pitchaccent	HstarplusL	1.0	types:tm1 0.0	types:tm2 0.0
+a8	pitchaccent	HplusLstar	1.0	types:tm2 0.0	types:tm3 0.0
+a9	pitchaccent	Hstar	1.0	types:tm3 0.0	types:tm4 0.0
+noend	speech	speech	0.5	null 0.0	-
+a10	pitchaccent	Lstar	1.0	noend:tm2 0.0	a10:start 0.6
+noend2	speech	speech	0.5	null 0.0	-
+a11	pitchaccent	Hstar	1.0	noend2:tm1 0.0	a11:start 1.0
+nowhere	speech	speech	0.5	null 0.0	-
+a12	pitchaccent	Hstar	1.0	nowhere:tm2 0.0	nowhere:tm9 0.0
+case	speech	speech	0.5	null 0.0	-
+a13	pitchaccent	Hstar	1.0	CASE:TM1 0.0	case:TM2 0.0
+a14	pitchaccent	Hstar	1.0	case:tm3 0.0	CASE:tm4 0.0
+offset	speech	speech	0.5	null 0.0	-
+a15	pitchaccent	Hstar	2.0	offset:tm1 0.25	offset:tm2 0.5
+empty	speech	speech	0.5	null 0.0	-
+a16	pitchaccent	Hstar	1.0	empty:tm2 0.0	empty:tm3 0.0
+break	speech	speech	0.5	null 0.0	-
+b1	boundary	LL	0.5	break:tm2 0.0	break:tm2 0.5
+b2	boundary	L	0.5	break:tm3 0.0	b2:start 0.3
+a17	pitchaccent	Hstar	1.0	break:tm2 0.0	break:tm4 0.0
+overlap	speech	speech	0.5	null 0.0	-
+a18	pitchaccent	Hstar	1.0	overlap:tm1 0.0	overlap:tm3 0.0
+a19	pitchaccent	Hstar	1.0	overlap:tm2 0.0	overlap:tm4 0.0
+twice	speech	speech	0.5	null 0.0	-
+a20	pitchaccent	Hstar	1.0	twice:tm1 0.0	twice:tm2 0.0
+a21	pitchaccent	Lstar	1.0	twice:tm1 0.0	twice:tm3 0.0
+skipped	speech	speech	0.5	null 0.0	-
+s1	speech	speech	0.5	null 0.0	-
+a23	pitchaccent	Hstar	1.0	s1:tm1 0.0	a23:start 1.0
+a24	pitchaccent	Hstar	1.0	s1:tm3 0.0	a24:start 1.0
+lost	speech	speech	0.5	null 0.0	-
+b3	boundary	LL	0.5	lost:tm9 0.0	lost:tm9 0.5
+b4	boundary	L	0.5	null 0.5	null 1.0
+a25	pitchaccent	Hstar	1.0	lost:tm0 0.0	lost:tm1 0.0
+a26	pitchaccent	Hstar	1.0	s1:tm1 0.0	lost:tm4 0.0
+a27	pitchaccent	Hstar	1.0	null 0.25	lost:tm4 0.0
+c1	certainty	uncertain	0.7	s1:tm1 0.0	s1:tm3 0.0
+c2	certainty		0.5	s1:tm1 0.0	s1:tm3 0.0

@@ -1,0 +1,19 @@
+{
+ "fml": "01-salutation",
+ "fml_sha256": "83bb41ec4bbc00ba6246d1503e152ca8f24518c8f3b48e938ed1687f7819fdc7",
+ "pass": 2,
+ "request_id": "jt5c4142d7b37f",
+ "bml": [
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<bml xmlns=\"http://www.mindmakers.org/projects/BML\" character=\"Greta\"\n    composition=\"blend\" reaction_duration=\"NONE\" reaction_type=\"NONE\" social_attitude=\"neutral\">\n    <speech xmlns=\"\" id=\"s1\" language=\"english\" start=\"0.0\" text=\"\"\n        type=\"SAPI4\" voice=\"marytts\">\n        <description level=\"1\" type=\"gretabml\">\n            <reference>tmp/from-fml-apml.pho</reference>\n        </description>\n        <tm id=\"tm1\"/>Hello,\n\t\t\t<tm id=\"tm2\"/>my name is Camille.\n\t\t\t<tm\n            id=\"tm3\"/>Welcome!\n\t\t\t<tm id=\"tm4\"/>\n        <boundary end=\"s1:tm4+0.5\" id=\"s1b\" start=\"s1:tm4\" type=\"LL\"/>\n    </speech>\n    <face amount=\"1.000\" end=\"2.325\" id=\"p1_0\" start=\"0.025\">\n        <lexeme lexeme=\"greet\"/>\n    </face>\n    <gesture id=\"p1_1\" lexeme=\"GreetNew_Ges_R\" ready=\"0.025\" relax=\"2.325\">\n        <description priority=\"1\" type=\"gretabml\">\n            <reference>performative=GreetNew_Ges_R</reference>\n            <intensity>1.000</intensity>\n            <SPC.value>0.000</SPC.value>\n            <TMP.value>0.020</TMP.value>\n            <FLD.value>1.000</FLD.value>\n            <PWR.value>0.600</PWR.value>\n            <REP.value>-0.100</REP.value>\n            <OPN.value>0.000</OPN.value>\n            <TEN.value>0.000</TEN.value>\n        </description>\n    </gesture>\n    <head end=\"2.325\" id=\"p1_2\" lexeme=\"NOD\" start=\"0.025\">\n        <description priority=\"1\" type=\"gretabml\">\n            <reference>NOD</reference>\n            <intensity>1.000</intensity>\n            <SPC.value>0.400</SPC.value>\n            <TMP.value>-0.700</TMP.value>\n            <FLD.value>0.000</FLD.value>\n            <PWR.value>-0.500</PWR.value>\n            <REP.value>0.000</REP.value>\n            <OPN.value>0.000</OPN.value>\n            <TEN.value>0.000</TEN.value>\n        </description>\n    </head>\n    <head end=\"4.326\" id=\"s1b_0\" lexeme=\"Down_Left\" start=\"3.826\">\n        <description priority=\"1\" type=\"gretabml\">\n            <reference>DOWN_LEFT</reference>\n            <intensity>1.000</intensity>\n            <SPC.value>0.400</SPC.value>\n            <TMP.value>-0.700</TMP.value>\n            <FLD.value>0.000</FLD.value>\n            <PWR.value>-0.500</PWR.value>\n            <REP.value>0.000</REP.value>\n            <OPN.value>0.000</OPN.value>\n            <TEN.value>0.000</TEN.value>\n        </description>\n    </head>\n</bml>\n"
+ ],
+ "feedback": [
+  "start",
+  "end"
+ ],
+ "start_ms": 117033,
+ "end_ms": 121349,
+ "audio_start_s": 117.022,
+ "audio_bytes": 122446,
+ "audio_sha256": "8724a70d5291ba7900894c98d385445583a5b736e38affc6a7531fbd788b1c5b",
+ "end_after_audio_ms": 4327
+}

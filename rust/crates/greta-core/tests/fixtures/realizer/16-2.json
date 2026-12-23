@@ -1,0 +1,101 @@
+{
+ "fml": "16-hochement",
+ "pass": 2,
+ "last": 3.488,
+ "signals": [
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "HeadSignal",
+   "p1_0",
+   {
+    "start": 0.025,
+    "attack": 0.275,
+    "sustain": 0.275,
+    "end": 0.525
+   }
+  ],
+  [
+   "HeadSignal",
+   "s1b_0",
+   {
+    "start": 2.988,
+    "attack": 3.238,
+    "sustain": 3.238,
+    "end": 3.488
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "p1_0",
+   "null",
+   0.025,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "p1_0",
+   "null",
+   0.275,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "p1_0",
+   "null",
+   0.275,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "p1_0",
+   "null",
+   0.525,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   2.988,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.238,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.488,
+   null
+  ]
+ ]
+}

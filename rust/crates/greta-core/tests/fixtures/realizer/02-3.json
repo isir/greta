@@ -1,0 +1,59 @@
+{
+ "fml": "02-phrase-neutre",
+ "pass": 3,
+ "last": 3.363,
+ "signals": [
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "HeadSignal",
+   "s1b_0",
+   {
+    "start": 2.863,
+    "attack": 3.113,
+    "sustain": 3.113,
+    "end": 3.363
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   2.863,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.113,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.363,
+   null
+  ]
+ ]
+}

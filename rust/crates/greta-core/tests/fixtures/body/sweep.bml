@@ -1,0 +1,759 @@
+request sweep-001
+<bml composition="blend">
+<gesture id="g_0" lexeme="emotion=Joy_Signal_12" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>emotion=Joy_Signal_12</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="UP" start="0.050" end="2.050"><description priority="1" type="gretabml"><reference>UP</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="Neutral" start="0.050" end="2.050"><description priority="1" type="gretabml"><reference>Neutral</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-002
+<bml composition="blend">
+<gesture id="g_0" lexeme="emotion=Relief_Signal_13" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>emotion=Relief_Signal_13</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="DOWN" start="0.900" end="1.500"><description priority="1" type="gretabml"><reference>DOWN</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="TorsoDoNothing" start="0.900" end="1.500"><description priority="1" type="gretabml"><reference>TorsoDoNothing</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-003
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=Down_Ges_R" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>deictic=Down_Ges_R</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="ASIDE_RIGHT" start="0.400" end="1.600"><description priority="1" type="gretabml"><reference>ASIDE_RIGHT</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>-0.500</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="TorsoHeadDown" start="0.400" end="1.600"><description priority="1" type="gretabml"><reference>TorsoHeadDown</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>-0.500</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-004
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=Slide_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>deictic=Slide_Ges_R</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>-0.500</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="SHAKE" start="0.050" end="2.050"><description priority="1" type="gretabml"><reference>SHAKE</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="TorsoLookUpLeft" start="0.050" end="2.050"><description priority="1" type="gretabml"><reference>TorsoLookUpLeft</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-005
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=Move_Ges_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>deictic=Move_Ges_R</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="NOD" start="0.900" end="1.200"><description priority="1" type="gretabml"><reference>NOD</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="TorsoLookDownLeft" start="0.900" end="1.200"><description priority="1" type="gretabml"><reference>TorsoLookDownLeft</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-006
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=Index_Ges_R" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>deictic=Index_Ges_R</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Aside_Left" start="0.400" end="2.400"><description priority="1" type="gretabml"><reference>Aside_Left</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="LeftSide" start="0.400" end="2.400"><description priority="1" type="gretabml"><reference>LeftSide</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-007
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=OnMyLeft_Ges_L" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>deictic=OnMyLeft_Ges_L</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Nod_Middle" start="0.050" end="0.650"><description priority="1" type="gretabml"><reference>Nod_Middle</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.960</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="LeftBack" start="0.050" end="0.650"><description priority="1" type="gretabml"><reference>LeftBack</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.960</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-008
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=indicateAt" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>deictic=indicateAt</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.960</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Nod_Big" start="0.900" end="2.100"><description priority="1" type="gretabml"><reference>Nod_Big</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="IndicateLeft" start="0.900" end="2.100"><description priority="1" type="gretabml"><reference>IndicateLeft</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-009
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=indicateAt_R" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>deictic=indicateAt_R</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Nod_Small" start="0.400" end="2.400"><description priority="1" type="gretabml"><reference>Nod_Small</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="IndicateRight" start="0.400" end="2.400"><description priority="1" type="gretabml"><reference>IndicateRight</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-010
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=Self_Pos_L" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>deictic=Self_Pos_L</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Shake_Middle" start="0.050" end="0.350"><description priority="1" type="gretabml"><reference>Shake_Middle</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="Me" start="0.050" end="0.350"><description priority="1" type="gretabml"><reference>Me</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-011
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=Chop_Ges_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>iconic=Chop_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Shake_Big" start="0.900" end="2.900"><description priority="1" type="gretabml"><reference>Shake_Big</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.600</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="Negative" start="0.900" end="2.900"><description priority="1" type="gretabml"><reference>Negative</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.600</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-012
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=Beat_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>beat=Beat_Ges_L</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.600</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Shake_Small" start="0.400" end="1.000"><description priority="1" type="gretabml"><reference>Shake_Small</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="BodyLean" start="0.400" end="1.000"><description priority="1" type="gretabml"><reference>BodyLean</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-013
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=Beat_Ges_R_Open" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>beat=Beat_Ges_R_Open</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Neutral" start="0.050" end="1.250"><description priority="1" type="gretabml"><reference>Neutral</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="shakeHead" start="0.050" end="1.250"><description priority="1" type="gretabml"><reference>shakeHead</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-014
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=Beat_Pos_B_Social" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>beat=Beat_Pos_B_Social</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="DOWN_ASIDE_RIGHT" start="0.900" end="2.900"><description priority="1" type="gretabml"><reference>DOWN_ASIDE_RIGHT</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.400</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="smallSlideRightHead" start="0.900" end="2.900"><description priority="1" type="gretabml"><reference>smallSlideRightHead</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.400</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-015
+<bml composition="blend">
+<gesture id="g_0" lexeme="adjectival=Continue_Ges_R" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>adjectival=Continue_Ges_R</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.400</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="DOWN_ASIDE_LEFT" start="0.400" end="0.700"><description priority="1" type="gretabml"><reference>DOWN_ASIDE_LEFT</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.450</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="smallInclinationTorsoLeft" start="0.400" end="0.700"><description priority="1" type="gretabml"><reference>smallInclinationTorsoLeft</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.450</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-016
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=You_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>deictic=You_Ges_B</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.450</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="DOWN_LEFT" start="0.050" end="2.050"><description priority="1" type="gretabml"><reference>DOWN_LEFT</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="rightNod" start="0.050" end="2.050"><description priority="1" type="gretabml"><reference>rightNod</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-017
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=You_Ges_R_Center" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>deictic=You_Ges_R_Center</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="DOWN_RIGHT" start="0.900" end="1.500"><description priority="1" type="gretabml"><reference>DOWN_RIGHT</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="strongLookLeft" start="0.900" end="1.500"><description priority="1" type="gretabml"><reference>strongLookLeft</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-018
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=You_Ges_R_Drop" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>deictic=You_Ges_R_Drop</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="NeutralPosition" start="0.400" end="1.600"><description priority="1" type="gretabml"><reference>NeutralPosition</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.960</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="subtleBodyLean" start="0.400" end="1.600"><description priority="1" type="gretabml"><reference>subtleBodyLean</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.960</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-019
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=You_Ges_R_High" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>deictic=You_Ges_R_High</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.960</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="head=NeutralPosition" start="0.050" end="2.050"><description priority="1" type="gretabml"><reference>head=NeutralPosition</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.100</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="You" start="0.050" end="2.050"><description priority="1" type="gretabml"><reference>You</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.100</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-020
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=Self_Pos_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>deictic=Self_Pos_R</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.100</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="UP_RIGHT" start="0.900" end="1.200"><description priority="1" type="gretabml"><reference>UP_RIGHT</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="ReceiveRt01Torso" start="0.900" end="1.200"><description priority="1" type="gretabml"><reference>ReceiveRt01Torso</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-021
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=HandWave_Ges_R" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>iconic=HandWave_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="UP_LEFT" start="0.400" end="2.400"><description priority="1" type="gretabml"><reference>UP_LEFT</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="SafeLf01Torso" start="0.400" end="2.400"><description priority="1" type="gretabml"><reference>SafeLf01Torso</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-022
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=Beat_Ges_B_Social" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>beat=Beat_Ges_B_Social</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="UP_ASIDE_LEFT" start="0.050" end="0.650"><description priority="1" type="gretabml"><reference>UP_ASIDE_LEFT</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="ScratchChest01" start="0.050" end="0.650"><description priority="1" type="gretabml"><reference>ScratchChest01</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-023
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=Beat_Ges_R_Pointing" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>beat=Beat_Ges_R_Pointing</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="UP_ASIDE_RIGHT" start="0.900" end="2.100"><description priority="1" type="gretabml"><reference>UP_ASIDE_RIGHT</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.200</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="ScratchHead01" start="0.900" end="2.100"><description priority="1" type="gretabml"><reference>ScratchHead01</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.200</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-024
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=Inform_Ges_B_Spread" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>performative=Inform_Ges_B_Spread</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.200</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Pride_Signal_8" start="0.400" end="2.400"><description priority="1" type="gretabml"><reference>Pride_Signal_8</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.300</TMP.value><FLD.value>1.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="ScratchTempleLf01" start="0.400" end="2.400"><description priority="1" type="gretabml"><reference>ScratchTempleLf01</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.300</TMP.value><FLD.value>1.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-025
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=Inform_Ges_B_Drop" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>performative=Inform_Ges_B_Drop</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.300</TMP.value><FLD.value>1.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Pride_Signal_9" start="0.050" end="0.350"><description priority="1" type="gretabml"><reference>Pride_Signal_9</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="HeadLean" start="0.050" end="0.350"><description priority="1" type="gretabml"><reference>HeadLean</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-026
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=Inform_Ges_B_Up" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>performative=Inform_Ges_B_Up</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Relief_Signal_14" start="0.900" end="2.900"><description priority="1" type="gretabml"><reference>Relief_Signal_14</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="ShouldersUP" start="0.900" end="2.900"><description priority="1" type="gretabml"><reference>ShouldersUP</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-027
+<bml composition="blend">
+<gesture id="g_0" lexeme="certainty=Uncertain_Ges_R" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>certainty=Uncertain_Ges_R</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="embarrassment_signal_1" start="0.400" end="1.000"><description priority="1" type="gretabml"><reference>embarrassment_signal_1</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.800</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="HeadLeanLeft" start="0.400" end="1.000"><description priority="1" type="gretabml"><reference>HeadLeanLeft</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.800</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-028
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=GreetNew_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>performative=GreetNew_Ges_R</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.800</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="embarrassment_signal_2" start="0.050" end="1.250"><description priority="1" type="gretabml"><reference>embarrassment_signal_2</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="HeadLeanRight" start="0.050" end="1.250"><description priority="1" type="gretabml"><reference>HeadLeanRight</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-029
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=Beat_Ges_L_Hand_Front" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>beat=Beat_Ges_L_Hand_Front</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Joy_Signal_7" start="0.900" end="2.900"><description priority="1" type="gretabml"><reference>Joy_Signal_7</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.960</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<torso id="t_0" lexeme="HeadPointLeft" start="0.900" end="2.900"><description priority="1" type="gretabml"><reference>HeadPointLeft</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.960</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request sweep-030
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=Beat_Ges_L_Hand" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>beat=Beat_Ges_L_Hand</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.960</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="Joy_Signal_8" start="0.400" end="0.700"><description priority="1" type="gretabml"><reference>Joy_Signal_8</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request sweep-031
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=Beat_Ges_R_Hand" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>beat=Beat_Ges_R_Hand</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="regret_signal_13" start="0.050" end="2.050"><description priority="1" type="gretabml"><reference>regret_signal_13</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.300</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request sweep-032
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=Beat_Ges_R_Hand_Front" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>beat=Beat_Ges_R_Hand_Front</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.300</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="regret_signal_14" start="0.900" end="1.500"><description priority="1" type="gretabml"><reference>regret_signal_14</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request sweep-033
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=Suggest_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>performative=Suggest_Ges_B</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="regret_signal_16" start="0.400" end="1.600"><description priority="1" type="gretabml"><reference>regret_signal_16</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request sweep-034
+<bml composition="blend">
+<gesture id="g_0" lexeme="adjectival=Warning_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>adjectival=Warning_Ges_R</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="regret_signal_24" start="0.050" end="2.050"><description priority="1" type="gretabml"><reference>regret_signal_24</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request sweep-035
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=raiseHand_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>performative=raiseHand_R</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="rejoice_signal_13" start="0.900" end="1.200"><description priority="1" type="gretabml"><reference>rejoice_signal_13</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>1.000</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request sweep-036
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=good" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>performative=good</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>1.000</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="rejoice_signal_14" start="0.400" end="2.400"><description priority="1" type="gretabml"><reference>rejoice_signal_14</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>1.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request sweep-037
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=presentTheOthers" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>performative=presentTheOthers</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>1.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="rejoice_signal_21" start="0.050" end="0.650"><description priority="1" type="gretabml"><reference>rejoice_signal_21</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request sweep-038
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=Beat_Pos_R_Low" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>beat=Beat_Pos_R_Low</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+<head id="h_0" lexeme="rejoice_signal_20" start="0.900" end="2.100"><description priority="1" type="gretabml"><reference>rejoice_signal_20</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request sweep-039
+<bml composition="blend">
+<gesture id="g_0" lexeme="adjectival=Three_Ges_R" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>adjectival=Three_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-040
+<bml composition="blend">
+<gesture id="g_0" lexeme="adjectival=Large_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>adjectival=Large_Ges_B</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.000</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-041
+<bml composition="blend">
+<gesture id="g_0" lexeme="adjectival=Wipe_Ges_B" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>adjectival=Wipe_Ges_B</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.960</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-042
+<bml composition="blend">
+<gesture id="g_0" lexeme="emotion=Pride_Signal_5" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>emotion=Pride_Signal_5</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.100</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-043
+<bml composition="blend">
+<gesture id="g_0" lexeme="emotion=Pride_Signal_7" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>emotion=Pride_Signal_7</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.300</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-044
+<bml composition="blend">
+<gesture id="g_0" lexeme="emotion=Tension_Signal_10" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>emotion=Tension_Signal_10</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.700</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-045
+<bml composition="blend">
+<gesture id="g_0" lexeme="emotion=Anger_Signal_4" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>emotion=Anger_Signal_4</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-046
+<bml composition="blend">
+<gesture id="g_0" lexeme="emotion=Anger_Signal_6" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>emotion=Anger_Signal_6</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-047
+<bml composition="blend">
+<gesture id="g_0" lexeme="emotion=Anger_Signal_10" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>emotion=Anger_Signal_10</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-048
+<bml composition="blend">
+<gesture id="g_0" lexeme="emotion=Joy_Signal_13" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>emotion=Joy_Signal_13</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>-0.500</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-049
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=OBJECT_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=OBJECT_Ges_B</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.600</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-050
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=OBJECT_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=OBJECT_Ges_L</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-051
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=OBJECT_Ges_R" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=OBJECT_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-052
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=UP_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=UP_Ges_B</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.960</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-053
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=UP_Ges_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=UP_Ges_R</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-054
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=UP_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=UP_Ges_L</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-055
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=DOWN_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=DOWN_Ges_B</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-056
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=DOWN_Ges_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=DOWN_Ges_R</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.600</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-057
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=DOWN_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=DOWN_Ges_L</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-058
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=FULL_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=FULL_Ges_B</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-059
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=FULL_Ges_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=FULL_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-060
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=FULL_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=FULL_Ges_L</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.450</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-061
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=EMPTY_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=EMPTY_Ges_B</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-062
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=EMPTY_Ges_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=EMPTY_Ges_R</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-063
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=EMPTY_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=EMPTY_Ges_L</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.960</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-064
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=LEFT_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=LEFT_Ges_B</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.020</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.100</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-065
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=LEFT_Ges_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=LEFT_Ges_R</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-066
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=LEFT_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=LEFT_Ges_L</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-067
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=RIGHT_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=RIGHT_Ges_B</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-068
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=RIGHT_Ges_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=RIGHT_Ges_R</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.200</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-069
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=RIGHT_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=RIGHT_Ges_L</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-070
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=FRONT_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=FRONT_Ges_B</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-071
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=FRONT_Ges_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=FRONT_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-072
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=FRONT_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=FRONT_Ges_L</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.800</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-073
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=BACK_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=BACK_Ges_B</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-074
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=BACK_Ges_R" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=BACK_Ges_R</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.960</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-075
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=BACK_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=BACK_Ges_L</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-076
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=NEAR_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=NEAR_Ges_B</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.300</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-077
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=NEAR_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=NEAR_Ges_L</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-078
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=FAR_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=FAR_Ges_B</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-079
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=FAR_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=FAR_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-080
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=FAR_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=FAR_Ges_L</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>1.000</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-081
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=INTERVAL_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=INTERVAL_Ges_B</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>1.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-082
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=INTERVAL_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=INTERVAL_Ges_R</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-083
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=INTERVAL_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=INTERVAL_Ges_L</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-084
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=BIG_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=BIG_Ges_B</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.600</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.000</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-085
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=BIG_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=BIG_Ges_R</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.960</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-086
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=BIG_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=BIG_Ges_L</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.100</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-087
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=SMALL_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=SMALL_Ges_B</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.300</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-088
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=SMALL_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=SMALL_Ges_R</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.700</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-089
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=SMALL_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=SMALL_Ges_L</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-090
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=CONTAINER_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=CONTAINER_Ges_B</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-091
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=CONTAINER_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=CONTAINER_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-092
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=CONTAINER_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=CONTAINER_Ges_L</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>-0.500</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-093
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=IN_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=IN_Ges_B</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-094
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=IN_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=IN_Ges_R</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-095
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=IN_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=IN_Ges_L</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-096
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=OUT_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=OUT_Ges_B</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.960</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-097
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=OUT_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=OUT_Ges_R</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-098
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=OUT_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=OUT_Ges_L</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-099
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=SURFACE_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=SURFACE_Ges_B</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-100
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=SURFACE_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=SURFACE_Ges_R</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.600</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-101
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=SURFACE_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=SURFACE_Ges_L</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-102
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=ATTRACTION_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=ATTRACTION_Ges_B</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-103
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=ATTRACTION_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=ATTRACTION_Ges_R</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-104
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=ATTRACTION_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=ATTRACTION_Ges_L</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.450</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-105
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=ENABLEMENT_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=ENABLEMENT_Ges_B</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.600</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-106
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=ENABLEMENT_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=ENABLEMENT_Ges_R</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-107
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=ENABLEMENT_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=ENABLEMENT_Ges_L</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.960</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-108
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=ITERATION_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=ITERATION_Ges_B</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.100</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-109
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=ITERATION_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=ITERATION_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.300</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-110
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=ITERATION_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=ITERATION_Ges_L</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-111
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=CONTRAST_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=CONTRAST_Ges_B</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-112
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=CONTRAST_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=CONTRAST_Ges_R</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.200</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-113
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=CONTRAST_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=CONTRAST_Ges_L</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-114
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=MERGING_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=MERGING_Ges_B</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-115
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=MERGING_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=MERGING_Ges_R</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-116
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=MERGING_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=MERGING_Ges_L</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.800</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-117
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=LINK_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=LINK_Ges_B</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-118
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=LINK_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=LINK_Ges_R</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.960</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-119
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=LINK_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=LINK_Ges_L</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-120
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=WHOLE_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>imageschema=WHOLE_Ges_B</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.020</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.300</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-121
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=WHOLE_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>imageschema=WHOLE_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-122
+<bml composition="blend">
+<gesture id="g_0" lexeme="imageschema=WHOLE_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>imageschema=WHOLE_Ges_L</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-123
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=Besides_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>deictic=Besides_Ges_L</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-124
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=Chop_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>iconic=Chop_Ges_B</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>1.000</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-125
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=Chop_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>iconic=Chop_Ges_L</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-126
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=Chop2_Ges_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>iconic=Chop2_Ges_L</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-127
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=Chop2_Ges_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>iconic=Chop2_Ges_R</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-128
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=Contemplate_Pos_B" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>iconic=Contemplate_Pos_B</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.000</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-129
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=Example_Pos_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>performative=Example_Pos_L</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.960</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-130
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=HereBt01" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>iconic=HereBt01</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.100</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-131
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=HereBt02" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>iconic=HereBt02</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.300</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-132
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=InclusivityNegBt02" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>iconic=InclusivityNegBt02</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.700</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-133
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=InclusivityPosBt01" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>iconic=InclusivityPosBt01</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-134
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=IndicateLeft_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>deictic=IndicateLeft_L</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-135
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=IndicateLeft_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>deictic=IndicateLeft_B</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.400</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-136
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=IndicateRight_R" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>deictic=IndicateRight_R</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>-0.500</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-137
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=IndicateRight_B" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>deictic=IndicateRight_B</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-138
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=Me_Pos_L" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>deictic=Me_Pos_L</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-139
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=NegativeBottom1_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>performative=NegativeBottom1_Ges_B</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-140
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=NegativeBt3_Ges_B" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>performative=NegativeBt3_Ges_B</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.600</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.960</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-141
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=NegativeRT1_Ges_R" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>performative=NegativeRT1_Ges_R</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-142
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=OfferBoth_Ges_B" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>iconic=OfferBoth_Ges_B</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-143
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=Offer_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>iconic=Offer_Ges_L</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-144
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=PleaBt2_Ges_B" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>performative=PleaBt2_Ges_B</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.600</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-145
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=PointLeft1" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>deictic=PointLeft1</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-146
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=PointHandLeft" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>deictic=PointHandLeft</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-147
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=TouchHands" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>iconic=TouchHands</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-148
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=WeRt01" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>iconic=WeRt01</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.450</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-149
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=WeRt02" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>iconic=WeRt02</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-150
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=WhenBt01" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>iconic=WhenBt01</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-151
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=WhenBt02" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>iconic=WhenBt02</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.960</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-152
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=You_Pos_L_2" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>deictic=You_Pos_L_2</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.100</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-153
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=You_Pos_L_3" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>deictic=You_Pos_L_3</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.300</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-154
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=You_Pos_R_1" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>deictic=You_Pos_R_1</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-155
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=YouPoint_Ges_L" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>deictic=YouPoint_Ges_L</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-156
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=ReceiveRt01" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>performative=ReceiveRt01</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.200</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-157
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=ReceiveRt012x" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>performative=ReceiveRt012x</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-158
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=SafeLf01" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>performative=SafeLf01</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>0.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-159
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=SafeLf012x" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>performative=SafeLf012x</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-160
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=ScratchChest01" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>iconic=ScratchChest01</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.800</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-161
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=ScratchChest012x" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>iconic=ScratchChest012x</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-162
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=ScratchHeadLf01" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>iconic=ScratchHeadLf01</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.960</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-163
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=ScratchHeadLf012x" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>iconic=ScratchHeadLf012x</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.100</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-164
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=ScratchTempleLf01" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>iconic=ScratchTempleLf01</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>1.000</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.300</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-165
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=ScratchTempleLf012x" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>iconic=ScratchTempleLf012x</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>0.300</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.700</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-166
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=BeatLowBt1" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>beat=BeatLowBt1</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-167
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=BeatLowBt2" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>beat=BeatLowBt2</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.200</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-168
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=BeatLowLf1" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>beat=BeatLowLf1</reference><intensity>0.600</intensity><SPC.value>-1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>1.000</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-169
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=BeatLowLf2" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>beat=BeatLowLf2</reference><intensity>1.000</intensity><SPC.value>0.500</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>-0.500</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-170
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=BeatLowRt1" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>beat=BeatLowRt1</reference><intensity>0.600</intensity><SPC.value>-0.400</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-171
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=BeatMidBt1" ready="0.400" relax="2.400"><description priority="1" type="gretabml"><reference>beat=BeatMidBt1</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-172
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=BeatMidLf1" ready="0.050" relax="2.050"><description priority="1" type="gretabml"><reference>beat=BeatMidLf1</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>0.000</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request sweep-173
+<bml composition="blend">
+<gesture id="g_0" lexeme="beat=BeatPointMidLf1" ready="0.900" relax="2.900"><description priority="1" type="gretabml"><reference>beat=BeatPointMidLf1</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.960</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>

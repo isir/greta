@@ -1,0 +1,12 @@
+<fml-apml>
+<bml>
+<speech id="s1" start="0.0" language="english" voice="marytts" type="SAPI4" text="">
+<tm id="tm1"/>Goodbye,
+<tm id="tm2"/>see you tomorrow.
+<tm id="tm3"/>
+</speech>
+</bml>
+<fml>
+<iconic id="i1" type="byebye" start="s1:tm1" end="s1:tm3" importance="1.0"/>
+</fml>
+</fml-apml>

@@ -1,0 +1,19 @@
+{
+ "fml": "14-chiffres-sigles",
+ "fml_sha256": "2bd0c1f5abebfa33ba0ba0962d80d36e837a27123a016d70ab95e8262bfb2973",
+ "pass": 1,
+ "request_id": "jt9828509373b1",
+ "bml": [
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<bml xmlns=\"http://www.mindmakers.org/projects/BML\" character=\"Greta\"\n    composition=\"blend\" reaction_duration=\"NONE\" reaction_type=\"NONE\" social_attitude=\"neutral\">\n    <speech xmlns=\"\" id=\"s1\" language=\"english\" start=\"0.0\" text=\"\"\n        type=\"SAPI4\" voice=\"marytts\">\n        <description level=\"1\" type=\"gretabml\">\n            <reference>tmp/from-fml-apml.pho</reference>\n        </description>\n        <tm id=\"tm1\"/>On 12/03/2025, at 9:45,\n\t\t\t<tm\n            id=\"tm2\"/>the CNRS and the NASA signed 3 contracts\n\t\t\t<tm\n            id=\"tm3\"/>worth 1,250,000 dollars; really?\n\t\t\t<tm id=\"tm4\"/>\n        <boundary end=\"s1:tm4+0.5\" id=\"s1b\" start=\"s1:tm4\" type=\"LL\"/>\n    </speech>\n    <face amount=\"1.000\" end=\"11.801\" id=\"s1b_0\" start=\"11.301\">\n        <lexeme lexeme=\"frown\"/>\n    </face>\n</bml>\n"
+ ],
+ "feedback": [
+  "start",
+  "end"
+ ],
+ "start_ms": 92360,
+ "end_ms": 104152,
+ "audio_start_s": 92.351,
+ "audio_bytes": 361646,
+ "audio_sha256": "33774bef7d2add8b6348bb9b73763129bd591e2e6b9604f1a02c72af9818db1a",
+ "end_after_audio_ms": 11801
+}

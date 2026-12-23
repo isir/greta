@@ -1,0 +1,10 @@
+[package]
+name = "greta-tts-azure"
+description = "Optional Azure implementation of the greta-tts trait."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+greta-tts = { path = "../greta-tts" }

@@ -1,0 +1,28 @@
+request ScratchChest01
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=ScratchChest01" ready="0.900" relax="1.200"><description priority="1" type="gretabml"><reference>iconic=ScratchChest01</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request HandWave_Ges_R
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=HandWave_Ges_R" ready="0.900" relax="1.400"><description priority="1" type="gretabml"><reference>iconic=HandWave_Ges_R</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request TouchHands
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=TouchHands" ready="0.900" relax="1.000"><description priority="1" type="gretabml"><reference>iconic=TouchHands</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request SafeLf01
+<bml composition="blend">
+<gesture id="g_0" lexeme="performative=SafeLf01" ready="0.900" relax="1.100"><description priority="1" type="gretabml"><reference>performative=SafeLf01</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>-0.500</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request Move_Ges_R
+<bml composition="blend">
+<gesture id="g_0" lexeme="deictic=Move_Ges_R" ready="0.900" relax="0.950"><description priority="1" type="gretabml"><reference>deictic=Move_Ges_R</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request ScratchTempleLf01
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=ScratchTempleLf01" ready="0.900" relax="0.900"><description priority="1" type="gretabml"><reference>iconic=ScratchTempleLf01</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>
+request at-once
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=TouchHands" ready="0.000" relax="1.500"><description priority="1" type="gretabml"><reference>iconic=TouchHands</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>

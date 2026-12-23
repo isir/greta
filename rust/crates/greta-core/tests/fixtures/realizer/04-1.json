@@ -1,0 +1,178 @@
+{
+ "fml": "04-geste-battement",
+ "pass": 1,
+ "last": 3.338,
+ "signals": [
+  [
+   "GestureSignal",
+   "b1_0",
+   {
+    "start": 0.0,
+    "ready": 0.05,
+    "stroke-start": 0.05,
+    "stroke": 0.05,
+    "relax": 2.838,
+    "end": 2.978925585
+   }
+  ],
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "FaceSignal",
+   "b1_1joy",
+   {
+    "start": 0.05,
+    "attack": 0.65,
+    "decay": 0.95,
+    "sustain": 2.238,
+    "end": 2.838
+   }
+  ],
+  [
+   "HeadSignal",
+   "s1b_0",
+   {
+    "start": 2.838,
+    "attack": 2.838,
+    "sustain": 3.338,
+    "end": 3.338
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-start-left",
+   "useless",
+   0.0,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-start-right",
+   "useless",
+   0.0,
+   null
+  ],
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.04",
+   "null",
+   0.04,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-stroke-left",
+   "stroke_end",
+   0.05,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-stroke-right",
+   "stroke_end",
+   0.05,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.64",
+   "null",
+   0.64,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.92",
+   "null",
+   0.92,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.2",
+   "null",
+   2.2,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.8000000000000003",
+   "null",
+   2.8,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-relax-left",
+   "stroke_end",
+   2.838,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-relax-right",
+   "stroke_end",
+   2.838,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   2.838,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-end-left",
+   "useless",
+   2.978925585,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-end-right",
+   "useless",
+   2.978925585,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.338,
+   null
+  ]
+ ]
+}

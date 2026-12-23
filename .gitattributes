@@ -1,5 +1,7 @@
 # Normalize line endings (reduces LF/CRLF noise on Windows; GitHub Desktop may still warn once)
 * text=auto
+# Messages recorded from Greta: the tests compare their bytes. Before the rules below, which keep LF for sources.
+rust/crates/*/tests/fixtures/** -text
 *.bat text eol=crlf
 *.cmd text eol=crlf
 *.py text eol=lf
@@ -7,6 +9,10 @@
 *.xml text eol=lf
 *.md text eol=lf
 *.sh text eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+justfile text eol=lf
+*.gd text eol=lf
 
 # Binaries: never convert, never diff
 *.jar binary

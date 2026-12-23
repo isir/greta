@@ -1,0 +1,121 @@
+{
+ "fml": "06-emotion-joie",
+ "pass": 2,
+ "last": 3.288,
+ "signals": [
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "FaceSignal",
+   "e1_0smile_big_open",
+   {
+    "start": 0.05,
+    "attack": 0.65,
+    "decay": 0.95,
+    "sustain": 2.188,
+    "end": 2.788
+   }
+  ],
+  [
+   "FaceSignal",
+   "e1_1joy",
+   {
+    "start": 0.05,
+    "attack": 0.65,
+    "decay": 0.95,
+    "sustain": 2.188,
+    "end": 2.788
+   }
+  ],
+  [
+   "HeadSignal",
+   "s1b_0",
+   {
+    "start": 2.788,
+    "attack": 3.038,
+    "sustain": 3.038,
+    "end": 3.288
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.04",
+   "null",
+   0.04,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.64",
+   "null",
+   0.64,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.92",
+   "null",
+   0.92,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.16",
+   "null",
+   2.16,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.7600000000000002",
+   "null",
+   2.76,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   2.788,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.038,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.288,
+   null
+  ]
+ ]
+}

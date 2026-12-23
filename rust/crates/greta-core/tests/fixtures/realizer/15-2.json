@@ -1,0 +1,149 @@
+{
+ "fml": "15-regard",
+ "pass": 2,
+ "last": 3.263,
+ "signals": [
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "GazeSignal",
+   "p1_0",
+   {
+    "start": 0.025,
+    "ready": 0.691666667,
+    "relax": 1.358333333,
+    "end": 2.025
+   }
+  ],
+  [
+   "HeadSignal",
+   "s1b_0",
+   {
+    "start": 2.763,
+    "attack": 3.013,
+    "sustain": 3.013,
+    "end": 3.263
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "rest",
+   "null",
+   0.075,
+   null
+  ],
+  [
+   "TorsoKeyframe",
+   "torso",
+   "rest",
+   "null",
+   0.1725,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "gazegenerator_106",
+   "null",
+   0.640486435,
+   null
+  ],
+  [
+   "TorsoKeyframe",
+   "torso",
+   "gazegenerator_104",
+   "null",
+   1.0725,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "gazegenerator_106",
+   "null",
+   1.358333333,
+   null
+  ],
+  [
+   "TorsoKeyframe",
+   "torso",
+   "rest",
+   "null",
+   1.405833333,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "gazegenerator_107",
+   "null",
+   1.923819769,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "p1_0_back",
+   "null",
+   2.025,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "p1_0_back",
+   "null",
+   2.025,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   2.763,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.013,
+   null
+  ],
+  [
+   "TorsoKeyframe",
+   "torso",
+   "restgenerator_105",
+   "null",
+   3.183333333,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.263,
+   null
+  ]
+ ]
+}

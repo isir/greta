@@ -79,8 +79,11 @@ public class CallbackSender implements CallbackEmitter {
         double currentTime = greta.core.util.time.Timer.getTime();
         Callback callback = new Callback("", currentTime, id);
         if (currentTime > absoluteStartTime) {
-            if (currentTime > absoluteEndTime) {
-                
+            // A zero-length request (end not after start, e.g. a laugh without audio or animation) is registered after
+            // its keyframes were sent, so the clock has often passed its end already: treat it as started (start now,
+            // end from the thread) as when the clock did not move, never as dead.
+            if (currentTime > absoluteEndTime && absoluteEndTime > absoluteStartTime) {
+
                 if (!id.toString().contains("backchannel") 
                     && !id.toString().contains("rest") 
                     && !id.toString().contains("idle") 

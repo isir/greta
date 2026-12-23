@@ -1,0 +1,3 @@
+open	load cerevoice_Sarah_48k_standard.voice there=true as_java=true
+open	load cerevoice_Sarah_48k_standard.voice there=true as_java=true
+broken	java.lang.NullPointerException

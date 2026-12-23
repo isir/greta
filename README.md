@@ -1,5 +1,7 @@
 # Greta
 
+## About Greta
+
 Welcome to the public repository of the Greta project.
 
 Greta is a virtual character engine that generates real-time socio-emotional behaviors to support natural interactions with human users. It is the result of research projects conducted by Catherine Pelachaud and her research group.
@@ -12,7 +14,59 @@ Greta is a virtual character engine that generates real-time socio-emotional beh
 
 ## Updates
 
-### Latest: Greta 2.1 --- Sam VAP turn-taking and MODIFF VQ-VAE real-time facial pipeline
+### Latest: Greta in Rust, with a window in Godot
+
+Greta can now run **without Java and without Unity**. A core written in Rust plans and animates her behavior, and a window in [Godot](https://godotengine.org) shows her moving and speaking:
+
+```mermaid
+flowchart LR
+    client["Your program"] -- FML --> core["greta-core"]
+    core -- "voice, face, body" --> avatar["greta-avatar"]
+    avatar -- bones --> window["Godot window"]
+```
+
+This is an alternative, not a replacement: the Java Greta is still here and starts as before.
+
+#### Why
+
+- **Java 8 and a long setup.** The Java Greta only builds with JDK 8 and Ant, and is made for Windows first. The Rust core is one program that builds with one command, and it is tested on Windows, Linux and macOS on every change.
+- **Seeing the agent was the hardest part.** It took Unity 2020.3.5f1, exactly that version, with a license and a project from a second repository; or the Ogre player, whose libraries exist for Windows and Linux only, so there was no Ogre picture of her on a Mac.
+- **Godot removes that step.** It is free and open source, a single program to download. The window is part of this repository and opens without an installation, an import or the editor. It shows nine of Greta's own characters, Camille and Lena among them, converted from the Ogre files, with face, body, lips and voice in time with each other.
+- **The behavior stays Greta's.** The code was ported method by method and compared with what the Java classes compute, and it passes the same 16 reference tests as the Java Greta. The Python client works with both.
+
+| | Java Greta | Rust and Godot |
+|---|---|---|
+| To build | JDK 8, Ant | Rust |
+| To see the agent | Unity 2020.3.5f1 and a second repository, or Ogre | Godot 4.8 |
+| Tested in the CI on | Windows, Linux | Windows, Linux, macOS (the window: Linux) |
+| Speech | Azure, CereProc, MaryTTS | Azure, CereProc |
+| Modules and their windows (Modular) | yes | no: options on the command line |
+
+#### Try it
+
+You need [Rust](https://rustup.rs), [uv](https://docs.astral.sh/uv/) and [Godot 4.8](https://godotengine.org/download) (standard, not .NET). From the root of the repository, build everything and convert a character once:
+
+```bash
+cargo build --release --manifest-path rust/Cargo.toml -p greta-core -p greta-avatar
+rust/target/release/greta-avatar convert camille
+```
+
+Then start each of these in its own terminal; `godot` stands for the program you downloaded:
+
+```bash
+# the core, with the recorded test sentences: no key needed
+GRETA_TTS_REPLAY=tests/tts rust/target/release/greta-core
+# the bridge to the window, for Camille
+rust/target/release/greta-avatar
+# the window; the key B shows the whole body
+godot --path renderer/godot
+# something for her to say
+uv run python tests/play.py
+```
+
+Run only one Greta at a time, Java or Rust. Real speech, Windows commands, all options, the differences from Java and what has not been tried yet (such as the window on Windows, and CereProc with its real library) are in **[rust/README.md](rust/README.md)**.
+
+### Greta 2.1 --- Sam VAP turn-taking and MODIFF VQ-VAE real-time facial pipeline
 
 This update integrates two complementary real-time systems: **Sam VAP** for reactive turn-taking and backchannel behaviors, and **MODIFF VQ-VAE** for continuous, context-dependent facial behavior generation. Both are integrated with Greta's OpenFace feature stream.
 

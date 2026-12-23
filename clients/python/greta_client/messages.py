@@ -52,7 +52,7 @@ class Audio:
 @dataclass(frozen=True)
 class SpeechEvent:
     request_id: str
-    type: str  # "start", "end" or "stopped"
+    type: str  # "start", "end", "stopped" or "dead" (stopped before it started)
     t: float  # Greta clock, seconds
 
 

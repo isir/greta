@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fml-apml>
+	<bml>
+		<speech id="marks" start="0.0"><tm id="tm1"/>One <tm id="tm2"/>two <boundary type="LL" id="b1" start="marks:tm2" end="marks:tm3"/><tm id="tm3"/>three.<tm id="tm4"/></speech>
+		<speech id="phones" start="0.0"><tm id="tm1"/>phones <tm id="tm2"/></speech>
+		<speech id="accents" start="0.0"><tm id="tm1"/>I <tm id="tm2"/>really <tm id="tm3"/>mean it. <tm id="tm4"/>
+			<pitchaccent id="a1" type="Hstar" level="strong" start="accents:tm2" end="accents:tm3" importance="0.8"/>
+		</speech>
+		<speech id="special" start="0.0"><tm id="tm1"/>Tom &amp; "Jerry" 'said' &lt;break time="30ms"/&gt; à l'été &#13; ok<tm id="tm2"/></speech>
+		<speech id="injected" start="0.0"><tm id="tm1"/>one &lt;mark name="cprc_x"/&gt; two &lt;mark name="extra"/&gt; three <tm id="tm2"/></speech>
+		<speech id="emoji" start="0.0"><tm id="tm1"/>Bravo 😀 <tm id="tm2"/>encore 🎉 <tm id="tm3"/></speech>
+		<speech id="short" start="0.0"><tm id="tm1"/>a<tm id="tm2"/></speech>
+		<speech id="silent" start="0.0"><tm id="tm1"/><tm id="tm2"/></speech>
+		<speech id="unspeakable" start="0.0"><tm id="tm1"/>quite unspeakable things <tm id="tm2"/></speech>
+		<speech id="exception" start="0.0"><tm id="tm1"/>an exception <tm id="tm2"/></speech>
+		<speech id="refused" start="0.0"><tm id="tm1"/>a refused one <tm id="tm2"/></speech>
+	</bml>
+</fml-apml>

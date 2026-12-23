@@ -1,0 +1,203 @@
+{
+ "fml": "11-phrase-longue",
+ "pass": 1,
+ "last": 8.52,
+ "signals": [
+  [
+   "GestureSignal",
+   "b1_0",
+   {
+    "start": 0.0,
+    "ready": 0.025,
+    "stroke-start": 0.025,
+    "stroke": 0.025,
+    "relax": 8.026,
+    "end": 8.166925585
+   }
+  ],
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "FaceSignal",
+   "b1_1joy",
+   {
+    "start": 0.025,
+    "attack": 0.625,
+    "decay": 0.925,
+    "sustain": 7.426,
+    "end": 8.026
+   }
+  ],
+  [
+   "FaceSignal",
+   "s1b_0frown",
+   {
+    "start": 8.026,
+    "attack": 8.226,
+    "decay": 8.326,
+    "sustain": 8.326,
+    "end": 8.526
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-start-left",
+   "useless",
+   0.0,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-start-right",
+   "useless",
+   0.0,
+   null
+  ],
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.0",
+   "null",
+   0.0,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-ready-left",
+   "stroke_end",
+   0.025,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-ready-right",
+   "stroke_end",
+   0.025,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-stroke-left",
+   "stroke_end",
+   0.025,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-stroke-right",
+   "stroke_end",
+   0.025,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.6",
+   "null",
+   0.6,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.92",
+   "null",
+   0.92,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_7.4",
+   "null",
+   7.4,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_8.0",
+   "null",
+   8.0,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-relax-left",
+   "stroke_end",
+   8.026,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-relax-right",
+   "stroke_end",
+   8.026,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-end-left",
+   "useless",
+   8.166925585,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "b1_0-end-right",
+   "useless",
+   8.166925585,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_8.2",
+   "null",
+   8.2,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_8.32",
+   "null",
+   8.32,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_8.52",
+   "null",
+   8.52,
+   null
+  ]
+ ]
+}

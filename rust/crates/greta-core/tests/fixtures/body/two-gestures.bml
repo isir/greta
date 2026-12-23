@@ -1,0 +1,29 @@
+request two-gestures
+<bml composition="blend">
+<gesture id="b1_0" lexeme="Beat_Pos_B_Social" ready="0.050" relax="2.838">
+        <description priority="1" type="gretabml">
+            <reference>beat=Beat_Pos_B_Social</reference>
+            <intensity>1.000</intensity>
+            <SPC.value>0.000</SPC.value>
+            <TMP.value>0.020</TMP.value>
+            <FLD.value>1.000</FLD.value>
+            <PWR.value>0.600</PWR.value>
+            <REP.value>-0.100</REP.value>
+            <OPN.value>0.000</OPN.value>
+            <TEN.value>0.000</TEN.value>
+        </description>
+    </gesture>
+<gesture id="i1_0" lexeme="HandWave_Ges_R" ready="4.150" relax="6.876">
+        <description priority="1" type="gretabml">
+            <reference>iconic=HandWave_Ges_R</reference>
+            <intensity>1.000</intensity>
+            <SPC.value>0.000</SPC.value>
+            <TMP.value>0.020</TMP.value>
+            <FLD.value>1.000</FLD.value>
+            <PWR.value>0.600</PWR.value>
+            <REP.value>-0.100</REP.value>
+            <OPN.value>0.000</OPN.value>
+            <TEN.value>0.000</TEN.value>
+        </description>
+    </gesture>
+</bml>

@@ -1,0 +1,37 @@
+request woz_nod_short 102.013 102.013
+extent	0.0	1.0
+head	0.0	woz_nod_short_1	0.0:-	0.0:-	0.0:-	0.0
+head	0.15000000000000568	woz_nod_short_1	0.02700000026181661:FORWARD	0.0:-	0.0:-	0.0
+head	0.29999999999999716	woz_nod_short_2	0.0:-	0.0:-	0.0:-	0.0
+head	0.45000000000000284	woz_nod_short_2	0.02700000026181661:FORWARD	0.0:-	0.0:-	0.0
+head	0.5999999999999943	woz_nod_short_3	0.0:-	0.0:-	0.0:-	0.0
+head	0.7999999999999972	woz_nod_short_3	0.03600000034908882:FORWARD	0.0:-	0.0:-	0.0
+head	1.0	woz_nod_short_3	0.0:-	0.0:-	0.0:-	0.0
+request woz_nod_long 105.013 105.013
+extent	0.0	1.5
+head	0.0	woz_nod_long	0.0:-	0.0:-	0.0:-	0.0
+head	0.5555555501683784	woz_nod_long	0.1:FORWARD	0.0:-	0.0:-	0.0
+head	0.9444444498316216	woz_nod_long	0.1:FORWARD	0.0:-	0.0:-	0.0
+head	1.5	woz_nod_long	0.0:-	0.0:-	0.0:-	0.0
+request woz_nod_long_twice 108.013 108.013
+extent	0.0	2.0
+head	0.0	woz_nod_long_1	0.0:-	0.0:-	0.0:-	0.0
+head	0.5	woz_nod_long_1	0.09000000087272204:FORWARD	0.0:-	0.0:-	0.0
+head	1.0	woz_nod_long_2	0.0:-	0.0:-	0.0:-	0.0
+head	1.5	woz_nod_long_2	0.09000000087272204:FORWARD	0.0:-	0.0:-	0.0
+head	2.0	woz_nod_long_2	0.0:-	0.0:-	0.0:-	0.0
+request woz_nod_long 112.013 112.013
+extent	0.0	1.5
+head	0.0	woz_nod_long	0.0:-	0.0:-	0.0:-	0.0
+head	0.5555555501683784	woz_nod_long	0.1:FORWARD	0.0:-	0.0:-	0.0
+head	0.9444444498316216	woz_nod_long	0.1:FORWARD	0.0:-	0.0:-	0.0
+head	1.5	woz_nod_long	0.0:-	0.0:-	0.0:-	0.0
+request woz_nod_short 112.613 112.613
+extent	0.0	1.0
+head	0.0	woz_nod_short_1	0.0:-	0.0:-	0.0:-	0.0
+head	0.15000000000000568	woz_nod_short_1	0.02700000026181661:FORWARD	0.0:-	0.0:-	0.0
+head	0.29999999999999716	woz_nod_short_2	0.0:-	0.0:-	0.0:-	0.0
+head	0.45000000000000284	woz_nod_short_2	0.02700000026181661:FORWARD	0.0:-	0.0:-	0.0
+head	0.5999999999999943	woz_nod_short_3	0.0:-	0.0:-	0.0:-	0.0
+head	0.7999999999999972	woz_nod_short_3	0.03600000034908882:FORWARD	0.0:-	0.0:-	0.0
+head	1.0	woz_nod_short_3	0.0:-	0.0:-	0.0:-	0.0

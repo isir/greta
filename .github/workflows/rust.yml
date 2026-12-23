@@ -1,0 +1,170 @@
+# Checks the Rust port (rust/) on Windows, Linux and macOS: format, lints as errors, tests; then the reference tests on
+# greta-core alone, without Java; and the agent's window in Godot, on Linux. TTS is replayed from tests/tts: no Azure
+# key, no secret.
+# Separate from tests.yml (Greta's Java build and reference tests), which it does not touch.
+name: rust
+
+on:
+  push:
+    # rust-port: the branch of the port, checked before it reaches master.
+    branches: ["master", "rust-port"]
+  pull_request:
+    branches: ["master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rust-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  rust:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+        working-directory: rust
+
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      # rustup is preinstalled on the GitHub runners: no third-party action needed.
+      - name: Rust toolchain (stable, rustfmt, clippy)
+        run: |
+          rustup toolchain install stable --profile minimal --component rustfmt,clippy
+          rustup default stable
+          rustc --version && cargo --version
+
+      - name: Format
+        run: cargo fmt --check
+
+      - name: Lints
+        run: cargo clippy --all-targets --locked -- -D warnings
+
+      - name: Tests
+        run: cargo test --locked --no-fail-fast
+
+      # What somebody gets who wants nothing of CereProc, not even the crate that would load it.
+      - name: Without the feature cereproc
+        if: runner.os == 'Linux'
+        run: |
+          cargo clippy -p greta-core --no-default-features --all-targets --locked -- -D warnings
+          cargo test -p greta-core --no-default-features --locked --test voice
+
+  # The agent's window (renderer/godot) without a screen: its own tests, the bones it holds, lips and voice.
+  godot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    env:
+      GODOT: Godot_v4.8-stable_linux.x86_64
+
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - name: Rust toolchain (stable)
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          rustc --version && cargo --version
+
+      # The sum is the one of the release's own SHA512-SUMS.txt.
+      - name: Godot 4.8
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSLO "https://github.com/godotengine/godot/releases/download/4.8-stable/$GODOT.zip"
+          sha512sum --check <<< "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $GODOT.zip"
+          unzip -q "$GODOT.zip" -d godot
+          "godot/$GODOT" --version
+          echo "GRETA_GODOT=$PWD/godot/$GODOT" >> "$GITHUB_ENV"
+
+      - name: Tests with Godot
+        run: cargo test --locked --manifest-path rust/Cargo.toml -p greta-avatar --test godot -- --ignored --nocapture
+
+  # The 16 reference tests (tests/test_reference.py) on greta-core, with no Java installed by this job or started.
+  reference:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env:
+      GRETA_TTS_REPLAY: tests/tts
+      GRETA_REQUIRED: "1"
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - name: Rust toolchain (stable)
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          rustc --version && cargo --version
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Python packages
+        run: uv sync --locked
+
+      - name: Build greta-core
+        run: cargo build --release --locked --manifest-path rust/Cargo.toml -p greta-core
+
+      - name: Start greta-core (Linux, macOS)
+        if: runner.os != 'Windows'
+        run: nohup rust/target/release/greta-core > greta-core.log 2>&1 &
+
+      - name: Start greta-core (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        # Through cmd.exe, as tests.yml does: started with -RedirectStandardOutput, it is gone when this step ends.
+        run: |
+          Start-Process -FilePath cmd.exe -WorkingDirectory $PWD -WindowStyle Hidden `
+            -ArgumentList '/c', 'rust\target\release\greta-core.exe > greta-core.log 2>&1'
+
+      - name: Wait for greta-core
+        run: uv run python tests/wait_greta.py --timeout 60
+
+      - name: Reference tests
+        run: uv run pytest tests/test_reference.py
+
+      - name: Stop greta-core
+        if: always()
+        shell: pwsh
+        run: |
+          $core = Get-Process greta-core -ErrorAction SilentlyContinue
+          if ($core) { $core | Stop-Process -Force } else { "greta-core ran no more" }
+          exit 0
+
+      - name: Keep the captures and the core's log
+        if: failure()
+        uses: actions/upload-artifact@v5
+        with:
+          name: failure-reference-${{ matrix.os }}
+          path: |
+            tests/output/
+            greta-core.log
+          if-no-files-found: ignore

@@ -1,0 +1,110 @@
+{
+ "fml": "09-emotion-colere",
+ "pass": 3,
+ "last": 4.063,
+ "signals": [
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "FaceSignal",
+   "e1_0small_anger",
+   {
+    "start": 0.05,
+    "attack": 0.65,
+    "decay": 0.95,
+    "sustain": 2.963,
+    "end": 3.563
+   }
+  ],
+  [
+   "HeadSignal",
+   "s1b_0",
+   {
+    "start": 3.563,
+    "attack": 3.813,
+    "sustain": 3.813,
+    "end": 4.063
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.04",
+   "null",
+   0.04,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.64",
+   "null",
+   0.64,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.92",
+   "null",
+   0.92,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.96",
+   "null",
+   2.96,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_3.56",
+   "null",
+   3.56,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.563,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.813,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   4.063,
+   null
+  ]
+ ]
+}

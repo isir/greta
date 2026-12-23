@@ -1,0 +1,49 @@
+request above-one
+<bml composition="blend">
+<head id="h_0" lexeme="RightTurn" start="0.500" end="2.500"><description priority="1" type="gretabml"><reference>RightTurn</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<head id="h_1" lexeme="RightTurn" start="0.500" end="2.500"><description priority="1" type="gretabml"><reference>RightTurn</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request crossing
+<bml composition="blend">
+<head id="h_0" lexeme="LeftTurnUpward" start="1.000" end="3.200"><description priority="1" type="gretabml"><reference>LeftTurnUpward</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<head id="h_1" lexeme="RightTurnDownwardLeftTilt" start="0.300" end="2.000"><description priority="1" type="gretabml"><reference>RightTurnDownwardLeftTilt</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request repeated
+<bml composition="blend">
+<head id="h_0" lexeme="Nod_Big" start="0.200" end="6.200"><description priority="1" type="gretabml"><reference>Nod_Big</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<head id="h_1" lexeme="LeftTilt" start="1.000" end="2.000"><description priority="1" type="gretabml"><reference>LeftTilt</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request by-lexeme
+<bml composition="blend">
+<head id="h_0" lexeme="TILT" start="0.100" end="5.100"><description priority="1" type="gretabml"><reference>TILT</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<head id="h_1" lexeme="SHAKE" start="0.100" end="5.100"><description priority="1" type="gretabml"><reference>SHAKE</reference><intensity>0.600</intensity><SPC.value>0.500</SPC.value><TMP.value>0.300</TMP.value><FLD.value>-0.600</FLD.value><PWR.value>-0.500</PWR.value><REP.value>1.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request same-end
+<bml composition="blend">
+<head id="h_0" lexeme="LeftTilt" start="1.000" end="3.000"><description priority="1" type="gretabml"><reference>LeftTilt</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>0.600</TMP.value><FLD.value>0.400</FLD.value><PWR.value>0.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<head id="h_1" lexeme="Nod_Big" start="0.200" end="3.000"><description priority="1" type="gretabml"><reference>Nod_Big</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request no-time
+<bml composition="blend">
+<head id="h_0" lexeme="Nod_Big" start="1.000" end="1.000"><description priority="1" type="gretabml"><reference>Nod_Big</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request in-a-row
+<bml composition="blend">
+<head id="h_0" lexeme="ShakeLeftUpRight" start="0.200" end="1.000"><description priority="1" type="gretabml"><reference>ShakeLeftUpRight</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+<head id="h_1" lexeme="shakerightdownleft" start="1.000" end="4.000"><description priority="1" type="gretabml"><reference>shakerightdownleft</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request torso-angles
+<bml composition="blend">
+<torso id="t_0" lexeme="LinearForwardBackwardSwing" start="0.200" end="1.200"><description priority="1" type="gretabml"><reference>LinearForwardBackwardSwing</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+<torso id="t_1" lexeme="You" start="1.500" end="2.000"><description priority="1" type="gretabml"><reference>You</reference><intensity>0.600</intensity><SPC.value>1.000</SPC.value><TMP.value>-0.700</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.200</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request torso-carried
+<bml composition="blend">
+<torso id="t_0" lexeme="LinearRLLateralSwing" start="0.200" end="1.000"><description priority="1" type="gretabml"><reference>LinearRLLateralSwing</reference><intensity>1.000</intensity><SPC.value>-1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>0.400</FLD.value><PWR.value>1.000</PWR.value><REP.value>0.500</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+<torso id="t_1" lexeme="LinearRLVerticalSwing" start="1.000" end="2.000"><description priority="1" type="gretabml"><reference>LinearRLVerticalSwing</reference><intensity>0.600</intensity><SPC.value>0.000</SPC.value><TMP.value>0.000</TMP.value><FLD.value>0.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>-0.100</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+<torso id="t_2" lexeme="LeftVRightLForward" start="2.200" end="3.000"><description priority="1" type="gretabml"><reference>LeftVRightLForward</reference><intensity>1.000</intensity><SPC.value>-0.400</SPC.value><TMP.value>-1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.450</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>
+request torso-after
+<bml composition="blend">
+<torso id="t_0" lexeme="NeutralPosition" start="0.200" end="1.200"><description priority="1" type="gretabml"><reference>NeutralPosition</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></torso>
+</bml>

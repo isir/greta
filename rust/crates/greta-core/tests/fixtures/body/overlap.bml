@@ -1,0 +1,4 @@
+request brief
+<bml composition="blend">
+<gesture id="g_0" lexeme="iconic=TouchHands" ready="0.050" relax="0.350"><description priority="1" type="gretabml"><reference>iconic=TouchHands</reference><intensity>1.000</intensity><SPC.value>0.000</SPC.value><TMP.value>0.020</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.600</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></gesture>
+</bml>

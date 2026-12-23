@@ -1,0 +1,61 @@
+request unknown-head
+<?xml version="1.0" encoding="UTF-8"?>
+<bml xmlns="http://www.mindmakers.org/projects/BML" character="Greta"
+    composition="blend" reaction_duration="NONE" reaction_type="NONE" social_attitude="neutral">
+    <gesture id="d1_0" lexeme="YouPoint_Ges_L" ready="0.050" relax="2.038">
+        <description priority="1" type="gretabml">
+            <reference>deictic=YouPoint_Ges_L</reference>
+            <intensity>1.000</intensity>
+            <SPC.value>0.000</SPC.value>
+            <TMP.value>0.020</TMP.value>
+            <FLD.value>1.000</FLD.value>
+            <PWR.value>0.600</PWR.value>
+            <REP.value>-0.100</REP.value>
+            <OPN.value>0.000</OPN.value>
+            <TEN.value>0.000</TEN.value>
+        </description>
+    </gesture>
+    <speech xmlns="" id="s1" language="english" start="0.0" text=""
+        type="SAPI4" voice="marytts">
+        <description level="1" type="gretabml">
+            <reference>tmp/from-fml-apml.pho</reference>
+        </description>
+        <tm id="tm1"/>I am talking
+			<tm id="tm2"/>to you.
+			<tm id="tm3"/>
+        <boundary end="s1:tm3+0.5" id="s1b" start="s1:tm3" type="LL"/>
+    </speech>
+    <head end="2.038" id="d1_1" lexeme="no_such_head" start="0.050">
+        <description priority="1" type="gretabml">
+            <reference>no_such_head</reference>
+            <intensity>1.000</intensity>
+            <SPC.value>0.400</SPC.value>
+            <TMP.value>-0.700</TMP.value>
+            <FLD.value>0.000</FLD.value>
+            <PWR.value>-0.500</PWR.value>
+            <REP.value>0.000</REP.value>
+            <OPN.value>0.000</OPN.value>
+            <TEN.value>0.000</TEN.value>
+        </description>
+    </head>
+    <greta:torso xmlns:greta="GretaNameSpace" end="2.038" id="d1_2"
+        lexeme="You" start="0.050">
+        <greta:description priority="1" type="gretabml">
+            <greta:reference>You</greta:reference>
+            <greta:intensity>1.000</greta:intensity>
+            <greta:SPC.value>1.000</greta:SPC.value>
+            <greta:TMP.value>-0.200</greta:TMP.value>
+            <greta:FLD.value>0.000</greta:FLD.value>
+            <greta:PWR.value>0.000</greta:PWR.value>
+            <greta:REP.value>0.000</greta:REP.value>
+            <greta:OPN.value>0.000</greta:OPN.value>
+            <greta:TEN.value>0.000</greta:TEN.value>
+        </greta:description>
+    </greta:torso>
+    <face amount="1.000" end="2.038" id="d1_3" start="0.050">
+        <lexeme lexeme="neutral"/>
+    </face>
+    <face amount="1.000" end="2.538" id="s1b_0" start="2.038">
+        <lexeme lexeme="neutral"/>
+    </face>
+</bml>

@@ -1,0 +1,111 @@
+{
+ "fml": "09-emotion-colere",
+ "pass": 2,
+ "last": 4.04,
+ "signals": [
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "FaceSignal",
+   "e1_0small_anger",
+   {
+    "start": 0.05,
+    "attack": 0.65,
+    "decay": 0.95,
+    "sustain": 2.963,
+    "end": 3.563
+   }
+  ],
+  [
+   "FaceSignal",
+   "s1b_0neutral",
+   {
+    "start": 3.563,
+    "attack": 3.763,
+    "decay": 3.863,
+    "sustain": 3.863,
+    "end": 4.063
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.04",
+   "null",
+   0.04,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.64",
+   "null",
+   0.64,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.92",
+   "null",
+   0.92,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.96",
+   "null",
+   2.96,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_3.56",
+   "null",
+   3.56,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_3.7600000000000002",
+   "null",
+   3.76,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_3.84",
+   "null",
+   3.84,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_4.04",
+   "null",
+   4.04,
+   null
+  ]
+ ]
+}

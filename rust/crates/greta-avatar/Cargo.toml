@@ -1,0 +1,18 @@
+[package]
+name = "greta-avatar"
+description = "The agent's picture: Ogre's characters to glTF, FAP and BAP to bones, both to Godot."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+greta-bus = { path = "../greta-bus" }
+greta-core = { path = "../greta-core" }
+bytes.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+# The recorded voice, for the core that the tests listen to.
+greta-tts = { path = "../greta-tts" }

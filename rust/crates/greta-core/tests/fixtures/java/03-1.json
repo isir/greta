@@ -1,0 +1,19 @@
+{
+ "fml": "03-geste-pointage",
+ "fml_sha256": "d97db506b32d1d64d38267b7ce06d82382b0b05177c9bfb77b5cb0133abdfa58",
+ "pass": 1,
+ "request_id": "jt5ca9c469cded",
+ "bml": [
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<bml xmlns=\"http://www.mindmakers.org/projects/BML\" character=\"Greta\"\n    composition=\"blend\" reaction_duration=\"NONE\" reaction_type=\"NONE\" social_attitude=\"neutral\">\n    <gesture id=\"d1_0\" lexeme=\"YouPoint_Ges_L\" ready=\"0.050\" relax=\"2.038\">\n        <description priority=\"1\" type=\"gretabml\">\n            <reference>deictic=YouPoint_Ges_L</reference>\n            <intensity>1.000</intensity>\n            <SPC.value>0.000</SPC.value>\n            <TMP.value>0.020</TMP.value>\n            <FLD.value>1.000</FLD.value>\n            <PWR.value>0.600</PWR.value>\n            <REP.value>-0.100</REP.value>\n            <OPN.value>0.000</OPN.value>\n            <TEN.value>0.000</TEN.value>\n        </description>\n    </gesture>\n    <speech xmlns=\"\" id=\"s1\" language=\"english\" start=\"0.0\" text=\"\"\n        type=\"SAPI4\" voice=\"marytts\">\n        <description level=\"1\" type=\"gretabml\">\n            <reference>tmp/from-fml-apml.pho</reference>\n        </description>\n        <tm id=\"tm1\"/>I am talking\n\t\t\t<tm id=\"tm2\"/>to you.\n\t\t\t<tm id=\"tm3\"/>\n        <boundary end=\"s1:tm3+0.5\" id=\"s1b\" start=\"s1:tm3\" type=\"LL\"/>\n    </speech>\n    <head end=\"2.038\" id=\"d1_1\" lexeme=\"NOD\" start=\"0.050\">\n        <description priority=\"1\" type=\"gretabml\">\n            <reference>Nod_Big</reference>\n            <intensity>1.000</intensity>\n            <SPC.value>0.400</SPC.value>\n            <TMP.value>-0.700</TMP.value>\n            <FLD.value>0.000</FLD.value>\n            <PWR.value>-0.500</PWR.value>\n            <REP.value>0.000</REP.value>\n            <OPN.value>0.000</OPN.value>\n            <TEN.value>0.000</TEN.value>\n        </description>\n    </head>\n    <greta:torso xmlns:greta=\"GretaNameSpace\" end=\"2.038\" id=\"d1_2\"\n        lexeme=\"You\" start=\"0.050\">\n        <greta:description priority=\"1\" type=\"gretabml\">\n            <greta:reference>You</greta:reference>\n            <greta:intensity>1.000</greta:intensity>\n            <greta:SPC.value>1.000</greta:SPC.value>\n            <greta:TMP.value>-0.200</greta:TMP.value>\n            <greta:FLD.value>0.000</greta:FLD.value>\n            <greta:PWR.value>0.000</greta:PWR.value>\n            <greta:REP.value>0.000</greta:REP.value>\n            <greta:OPN.value>0.000</greta:OPN.value>\n            <greta:TEN.value>0.000</greta:TEN.value>\n        </greta:description>\n    </greta:torso>\n    <face amount=\"1.000\" end=\"2.038\" id=\"d1_3\" start=\"0.050\">\n        <lexeme lexeme=\"neutral\"/>\n    </face>\n    <head end=\"2.538\" id=\"s1b_0\" lexeme=\"Down_Right\" start=\"2.038\">\n        <description priority=\"1\" type=\"gretabml\">\n            <reference>DOWN_RIGHT</reference>\n            <intensity>1.000</intensity>\n            <SPC.value>0.400</SPC.value>\n            <TMP.value>-0.700</TMP.value>\n            <FLD.value>0.000</FLD.value>\n            <PWR.value>-0.500</PWR.value>\n            <REP.value>0.000</REP.value>\n            <OPN.value>0.000</OPN.value>\n            <TEN.value>0.000</TEN.value>\n        </description>\n    </head>\n</bml>\n"
+ ],
+ "feedback": [
+  "start",
+  "end"
+ ],
+ "start_ms": 21864,
+ "end_ms": 24392,
+ "audio_start_s": 21.852,
+ "audio_bytes": 65246,
+ "audio_sha256": "bcfc7704ca6eb2062500e064e28b117e943ae361b729f27a5ec2262c8f47f28b",
+ "end_after_audio_ms": 2540
+}

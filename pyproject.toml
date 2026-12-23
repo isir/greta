@@ -17,4 +17,6 @@ greta-client = { workspace = true }
 members = ["clients/python"]
 
 [tool.pytest.ini_options]
-testpaths = ["clients/python/tests"]
+testpaths = ["clients/python/tests", "tests/test_check_stage1.py", "tests/test_check_stage2.py",
+             "tests/test_check_stage3.py", "tests/test_check_stage4.py", "tests/test_measure_timing.py",
+             "tests/test_probe_broker.py"]

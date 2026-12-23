@@ -1,0 +1,18 @@
+{
+ "fml": "10-rire",
+ "fml_sha256": "a2f2a388d87ccd30455e598907dc794c73a8d6feb2314218e015a9d5af76a364",
+ "pass": 1,
+ "request_id": "jt896d21aeb838",
+ "bml": [
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<bml xmlns=\"http://www.mindmakers.org/projects/BML\" character=\"Greta\"\n    composition=\"blend\" reaction_duration=\"NONE\" reaction_type=\"NONE\" social_attitude=\"neutral\"/>\n"
+ ],
+ "feedback": [
+  "start",
+  "end"
+ ],
+ "start_ms": 61526,
+ "end_ms": 61526,
+ "audio_start_s": null,
+ "audio_bytes": 0,
+ "audio_sha256": null
+}

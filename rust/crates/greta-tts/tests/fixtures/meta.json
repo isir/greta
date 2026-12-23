@@ -1,0 +1,11 @@
+{
+  "recorded": "2026-12-20T15:56:11",
+  "greta_commit": "a6f70ce412da62733030ae4b703651a8a93de9a9",
+  "config": "minimal-headless-activemq",
+  "tts": "Python worker replaying tests/tts (GRETA_TTS_REPLAY)",
+  "played": "the readiness check (01-salutation) then tests/fml/*.xml in name order, by greta-capture",
+  "os": "Darwin 27.3.0 arm64",
+  "java": "openjdk version \"1.8.0_514\"",
+  "requests.bin": "8344 bytes",
+  "responses.txt": "688 lines"
+}

@@ -1,0 +1,30 @@
+# Rust port of Greta's headless core (FML in, FAP/BAP frames and audio out).
+# What it does and how to run it: README.md.
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.0.0"
+edition = "2024"
+publish = false
+license = "GPL-3.0-or-later"
+
+# Versions checked with `cargo search`, crates.io and docs.rs on 2026-12-20 (the newest release of each).
+[workspace.dependencies]
+async-stomp = "0.7.0"
+bytes = "1.12.2"
+futures = "0.3.34"
+jni-sys = "0.4.1"  # checked 2026-12-23: released 2026-01-09, MIT OR Apache-2.0, Rust 1.76
+libc = "0.2.192"  # newest stable; cargo search shows the 1.0.0-alpha pre-release
+libloading = "0.9.1"  # checked 2026-12-23: released 2026-11-13, ISC, Rust 1.88
+roxmltree = "0.21.3"  # checked 2026-12-21: released 2026-12-11, MIT OR Apache-2.0
+serde_json = "1.0.157"  # checked 2026-12-21: released 2026-12-07, MIT OR Apache-2.0
+sha2 = "0.11.3"
+tokio = { version = "1.54.2", features = [
+    "io-util", "macros", "net", "process", "rt-multi-thread", "signal", "sync", "time",
+] }
+tokio-util = { version = "0.7.20", features = ["codec"] }
+# Checked 2026-12-23: released 2026-10-27, MIT, Rust 1.89. No faults of SUB are open that matter here (issues 159 and
+# 201 are old, and tried). Without default features: neither IPC nor async-io.
+zeromq = { version = "0.7.0", default-features = false, features = ["tcp-transport", "tokio-runtime"] }

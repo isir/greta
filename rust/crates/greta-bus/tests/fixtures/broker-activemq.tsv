@@ -1,0 +1,156 @@
+scenario	case	answer
+version	CONNECT without accept-version	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.0 | ''
+version	CONNECT 1.0	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.0 | ''
+version	STOMP 1.1 as stomp.py	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.1 | ''
+version	CONNECT 1.1 with host	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.1 | ''
+version	CONNECT 1.2	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.2 | ''
+version	CONNECT 1.2 without host	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.2 | ''
+version	CONNECT 1.0,1.1,1.2	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.2 | ''
+version	CONNECT 1.3	ERROR | content-type:text/plain | message:Invalid Protocol version[1.3], supported versions are: [1.2, 1.1, 1.0] | '<text>' ## CLOSED
+version	CONNECT any login	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.2 | ''
+version	CONNECT with CR LF	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.2 | ''
+version	CONNECT twice	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.2 | '' ## ERROR | content-type:text/plain | message:Already connected. | '<text>'
+heart-beat	asked 0,0, client silent	CONNECTED | heart-beat:0,0 | server:ActiveMQ/${project.version} | session:* | version:1.2 | ''
+heart-beat	asked 0,0, client silent, beats	no
+heart-beat	asked 0,0, client silent, closed	no
+~heart-beat	asked 0,0, client silent	1 beats in 12 s
+heart-beat	asked 0,1000, client silent	CONNECTED | heart-beat:1000,0 | server:ActiveMQ/${project.version} | session:* | version:1.2 | ''
+heart-beat	asked 0,1000, client silent, beats	yes
+heart-beat	asked 0,1000, client silent, closed	no
+~heart-beat	asked 0,1000, client silent	12 beats in 12 s, gaps 1000 to 1004 ms
+heart-beat	asked 1000,1000, client beats	CONNECTED | heart-beat:1000,1000 | server:ActiveMQ/${project.version} | session:* | version:1.2 | ''
+heart-beat	asked 1000,1000, client beats, beats	yes
+heart-beat	asked 1000,1000, client beats, closed	no
+~heart-beat	asked 1000,1000, client beats	11 beats in 12 s, gaps 1001 to 2008 ms
+heart-beat	asked 1000,0, client silent	CONNECTED | heart-beat:0,1000 | server:ActiveMQ/${project.version} | session:* | version:1.2 | ''
+heart-beat	asked 1000,0, client silent, beats	no
+heart-beat	asked 1000,0, client silent, closed	yes
+~heart-beat	asked 1000,0, client silent	1 beats in 12 s; CLOSED after 2.0 s
+heart-beat	asked 500,0, client beats	CONNECTED | heart-beat:0,500 | server:ActiveMQ/${project.version} | session:* | version:1.2 | ''
+heart-beat	asked 500,0, client beats, beats	no
+heart-beat	asked 500,0, client beats, closed	no
+~heart-beat	asked 500,0, client beats	1 beats in 12 s
+message	text, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | priority:4 | subscription:s | timestamp:* | 'hello'
+message	text with content-length, every version	MESSAGE | content-length:5 | destination:/topic/probe.messages | expires:0 | message-id:* | priority:4 | subscription:s | timestamp:* | 'hello'
+message	empty, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | priority:4 | subscription:s | timestamp:* | ''
+message	UTF-8, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | priority:4 | subscription:s | timestamp:* | '\xc3\xa9t\xc3\xa9 \xe4\xbd\xa0\xe5\xa5\xbd'
+message	NUL inside, content-length, every version	MESSAGE | content-length:5 | destination:/topic/probe.messages | expires:0 | message-id:* | priority:4 | subscription:s | timestamp:* | 'he\x00lo'
+message	3000 bytes, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | priority:4 | subscription:s | timestamp:* | 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx... 3000 bytes'
+message	headers of its own, every version	MESSAGE | content-id:a_1 | content-type:utterance | destination:/topic/probe.messages | expires:0 | message-id:* | priority:4 | start at:1.5 | subscription:s | timestamp:* | 'x'
+message	header escaped, 1.1 to 1.0	MESSAGE | d: | destination:/topic/probe.messages | expires:0 | message-id:* | note:a:b\c | priority:4 | subscription:s | timestamp:* | 'x'
+message	header escaped, 1.1 to 1.1	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:a\cb\\c\nd | priority:4 | subscription:s | timestamp:* | 'x'
+message	header escaped, 1.1 to 1.2	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:a\cb\\c\nd | priority:4 | subscription:s | timestamp:* | 'x'
+message	header escaped, 1.2 to 1.0	MESSAGE | d: | destination:/topic/probe.messages | expires:0 | message-id:* | note:a:b\c | priority:4 | subscription:s | timestamp:* | 'x'
+message	header escaped, 1.2 to 1.1	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:a\cb\\c\nd | priority:4 | subscription:s | timestamp:* | 'x'
+message	header escaped, 1.2 to 1.2	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:a\cb\\c\nd | priority:4 | subscription:s | timestamp:* | 'x'
+message	header with a bare colon, 1.1 to 1.0	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:a:b | priority:4 | subscription:s | timestamp:* | 'x'
+message	header with a bare colon, 1.1 to 1.1	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:a\cb | priority:4 | subscription:s | timestamp:* | 'x'
+message	header with a bare colon, 1.1 to 1.2	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:a\cb | priority:4 | subscription:s | timestamp:* | 'x'
+message	header with a bare colon, 1.2 to 1.0	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:a:b | priority:4 | subscription:s | timestamp:* | 'x'
+message	header with a bare colon, 1.2 to 1.1	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:a\cb | priority:4 | subscription:s | timestamp:* | 'x'
+message	header with a bare colon, 1.2 to 1.2	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:a\cb | priority:4 | subscription:s | timestamp:* | 'x'
+message	header with spaces around, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note: a  | priority:4 | subscription:s | timestamp:* | 'x'
+message	header empty, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note: | priority:4 | subscription:s | timestamp:* | 'x'
+message	header not ASCII, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:é | priority:4 | subscription:s | timestamp:* | 'x'
+message	priority and expires, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | priority:7 | subscription:s | timestamp:* | 'x'
+message	persistent, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | persistent:true | priority:4 | subscription:s | timestamp:* | 'x'
+message	receipt, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | priority:4 | subscription:s | timestamp:* | 'x'
+message	receipt, for the sender, every version	RECEIPT | receipt-id:77 | ''
+message	message-id and timestamp given, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | priority:4 | subscription:s | timestamp:* | 'x'
+message	header twice, every version	MESSAGE | destination:/topic/probe.messages | expires:0 | message-id:* | note:first | priority:4 | subscription:s | timestamp:* | 'x'
+message	left for the sender, every version	nothing
+subscription	id and ack	nothing
+subscription	id and ack, then a message	MESSAGE | destination:/topic/probe.s0 | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	receipt	RECEIPT | receipt-id:9 | ''
+subscription	receipt, then a message	MESSAGE | destination:/topic/probe.s1 | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	no id, 1.0	nothing
+subscription	no id, 1.0, then a message	MESSAGE | destination:/topic/probe.s2 | expires:0 | message-id:* | priority:4 | timestamp:* | 'm0'
+subscription	no id, 1.1	ERROR | content-type:text/plain | message:SUBSCRIBE received without a subscription id! | '<text>'
+subscription	no id, 1.1, then a message	nothing
+subscription	no id, 1.2	ERROR | content-type:text/plain | message:SUBSCRIBE received without a subscription id! | '<text>'
+subscription	no id, 1.2, then a message	nothing
+subscription	two ids on one topic	nothing
+subscription	two ids on one topic, then a message	MESSAGE | destination:/topic/probe.s5 | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0' ## MESSAGE | destination:/topic/probe.s5 | expires:0 | message-id:* | priority:4 | subscription:b | timestamp:* | 'm0'
+subscription	one id twice	nothing
+subscription	one id twice, then a message	MESSAGE | destination:/topic/probe.s6 | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0' ## MESSAGE | destination:/topic/probe.s6 | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	one id on two topics, the first	nothing
+subscription	one id on two topics, the first, then a message	MESSAGE | destination:/topic/probe.s7 | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	one id on two topics, the second	nothing
+subscription	one id on two topics, the second, then a message	MESSAGE | destination:/topic/probe.s8b | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	no destination	ERROR | content-type:text/plain | message:Invalid 'null' Destination. | '<text>'
+subscription	no destination, then a message	nothing
+subscription	ack:client, never acknowledged	nothing
+subscription	ack:client, never acknowledged, then a message	MESSAGE | ack:* | destination:/topic/probe.s10 | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0' ## MESSAGE | ack:* | destination:/topic/probe.s10 | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm1' ## MESSAGE | ack:* | destination:/topic/probe.s10 | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm2'
+subscription	ack unknown	nothing
+subscription	ack unknown, then a message	MESSAGE | destination:/topic/probe.s11 | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	unsubscribed	RECEIPT | receipt-id:u | ''
+subscription	unsubscribed, then a message	nothing
+subscription	unsubscribed by destination, 1.0	nothing
+subscription	unsubscribed by destination, 1.0, then a message	nothing
+subscription	unsubscribe unknown	ERROR | content-type:text/plain | message:No subscription matched. | receipt-id:u | '<text>'
+subscription	unsubscribe unknown, then a message	nothing
+subscription	name without /topic/	nothing
+subscription	name without /topic/, then a message	MESSAGE | destination:/queue/probe.bare | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	queue	nothing
+subscription	queue, then a message	MESSAGE | destination:/queue/probe.q | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	other case	nothing
+subscription	other case, then a message	nothing
+subscription	wildcard >	nothing
+subscription	wildcard >, then a message	MESSAGE | destination:/topic/probe.many.x.y | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	wildcard *	nothing
+subscription	wildcard *, then a message	MESSAGE | destination:/topic/probe.w.z | expires:0 | message-id:* | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	two topics with a comma	nothing
+subscription	two topics with a comma, then a message	MESSAGE | destination:/topic/probe.s15 | expires:0 | message-id:* | original-destination:/topic/probe.s15,topic\c//probe.s15b | priority:4 | subscription:a | timestamp:* | 'm0'
+subscription	message sent before	nothing
+subscription	own message	MESSAGE | destination:/topic/probe.own | expires:0 | message-id:* | priority:4 | subscription:s | timestamp:* | 'mine'
+error	SEND without destination	ERROR | content-type:text/plain | message:SEND received without a Destination specified! | '<text>'
+error	SEND without destination, then a SEND	RECEIPT | receipt-id:alive | ''
+error	SEND without destination, receipt	ERROR | content-type:text/plain | message:SEND received without a Destination specified! | receipt-id:1 | '<text>'
+error	SEND without destination, receipt, then a SEND	RECEIPT | receipt-id:alive | ''
+error	SEND before CONNECT	ERROR | content-type:text/plain | message:Not connected. | '<text>'
+error	SEND before CONNECT, then a SEND	ERROR | content-type:text/plain | message:Not connected. | receipt-id:alive | '<text>'
+error	unknown command	ERROR | content-type:text/plain | message:Unknown STOMP action\c HELLO | '<text>' ## CLOSED
+error	unknown command, then a SEND	CLOSED
+error	header without colon	nothing
+error	header without colon, then a SEND	RECEIPT | receipt-id:alive | ''
+error	content-length not a number	ERROR | content-type:text/plain | message:Specified content-length is not a valid integer | '<text>' ## CLOSED
+error	content-length not a number, then a SEND	CLOSED
+error	content-length too short	ERROR | content-type:text/plain | message:content-length bytes were read and there was no trailing null byte | '<text>' ## CLOSED
+error	content-length too short, then a SEND	CLOSED
+error	ACK of nothing	ERROR | content-type:text/plain | message:Unexpected ACK received for message-id [null] | '<text>'
+error	ACK of nothing, then a SEND	RECEIPT | receipt-id:alive | ''
+error	undefined escape	nothing
+error	undefined escape, then a SEND	RECEIPT | receipt-id:alive | ''
+error	line breaks between frames	nothing
+error	line breaks between frames, then a SEND	RECEIPT | receipt-id:alive | ''
+error	DISCONNECT with receipt	RECEIPT | receipt-id:bye | '' ## CLOSED
+error	DISCONNECT with receipt, then a SEND	CLOSED
+error	DISCONNECT without receipt	CLOSED
+error	DISCONNECT without receipt, then a SEND	CLOSED
+error	transaction	RECEIPT | receipt-id:c | ''
+error	transaction, then a SEND	RECEIPT | receipt-id:alive | ''
+error	not STOMP	nothing
+error	not STOMP, then a SEND	ERROR | content-type:text/plain | message:Unknown STOMP action: GET / HTTP/1.1 | '<text>' ## CLOSED
+gone	the other reader	50 of 50
+gone	the writer	nothing
+~latency	600 face frames, ms	p50 0.52, p99 1.53, max 3.21
+fan-out	reader 0	4000 of 4000, each writer's in order: True
+fan-out	reader 1	4000 of 4000, each writer's in order: True
+fan-out	reader 2	4000 of 4000, each writer's in order: True
+fan-out	readers agree on the order between writers	True
+size	1 MiB	arrived whole: True
+~size	1 MiB	2 ms
+size	16 MiB	arrived whole: True
+~size	16 MiB	26 ms
+size	64 MiB	arrived whole: True
+~size	64 MiB	146 ms
+stalled reader	2000 messages of 1 kB, written	2000
+stalled reader	2000 messages of 1 kB, the other reader	2000, in order: True
+~stalled reader	2000 messages of 1 kB, the stalled one afterwards	2000, in order: True
+~stalled reader	2000 messages of 1 kB, time	0.2 s, longest wait of the writer 3 ms
+stalled reader	40000 messages of 1 kB, written	40000
+stalled reader	40000 messages of 1 kB, the other reader	40000, in order: True
+~stalled reader	40000 messages of 1 kB, the stalled one afterwards	40000, in order: True
+~stalled reader	40000 messages of 1 kB, time	2.8 s, longest wait of the writer 25 ms
+greta	FML with content-length	no feedback
+greta	FML without content-length	start end

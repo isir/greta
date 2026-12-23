@@ -63,7 +63,7 @@ asyncio.run(main())
 |---|---|
 | `await greta.speak(fml, request_id=None)` | Sends the FML (string), returns the request id (`gc-…`, or the one given). The id is written into the root element. |
 | `await greta.stop(request_id=None)` | Stops one request, or every request still running. Face, body and audio stop; Camille goes back to rest. Returns the ids cancelled. |
-| `await greta.wait(request_id, timeout=30)` | Waits for `end` or `stopped`, returns a `SpeechEvent(request_id, type, t)`. |
+| `await greta.wait(request_id, timeout=30)` | Waits for `end`, `stopped` or `dead` (stopped before it started), returns a `SpeechEvent(request_id, type, t)`. |
 | `on_speech_start(cb)`, `on_speech_end(cb)` | Callbacks (plain or `async` functions) with a `SpeechEvent`. |
 | `greta.frames()` | Async iterator of `Frame`. `mask` and `values` are numpy arrays indexed by the MPEG-4 parameter number (index 0 unused). `t` is on the Greta clock, 25 frames per second. |
 | `greta.audio()` | Async iterator of `Audio(request_id, pcm, sample_rate, channels, sample_width, big_endian, start)`. One per speech; `start` is when Greta plays it. |

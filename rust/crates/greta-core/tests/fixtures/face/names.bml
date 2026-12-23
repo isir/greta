@@ -1,0 +1,512 @@
+request name-001
+<bml composition="blend">
+<face id="n_0" start="0.050" end="2.050" amount="1.000"><lexeme lexeme="panic_fear_signal_1"/></face>
+</bml>
+request name-002
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.500" amount="0.600"><lexeme lexeme="anxiety_signal_4"/></face>
+</bml>
+request name-003
+<bml composition="blend">
+<gaze id="n_0" start="0.400" end="1.600" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-004
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.350" amount="0.250"><lexeme lexeme="sadness"/></face>
+</bml>
+request name-005
+<bml composition="blend">
+<face id="n_0" start="0.900" end="3.900" amount="0.900"><lexeme lexeme="envy"/></face>
+</bml>
+request name-006
+<bml composition="blend">
+<gaze id="n_0" start="0.400" end="1.300" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-007
+<bml composition="blend">
+<face id="n_0" start="0.050" end="2.450" amount="0.000"><lexeme lexeme="anger"/></face>
+</bml>
+request name-008
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.900" amount="0.500"><lexeme lexeme="smile_big_open"/></face>
+</bml>
+request name-009
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.000" amount="2.000"><lexeme lexeme="joy"/></face>
+</bml>
+request name-010
+<bml composition="blend">
+<face id="n_0" start="0.050" end="1.250" amount="0.750"><lexeme lexeme="despair"/></face>
+</bml>
+request name-011
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.200" amount="0.100"><lexeme lexeme="disgust"/></face>
+</bml>
+request name-012
+<bml composition="blend">
+<face id="n_0" start="0.400" end="3.400" amount="1.000"><lexeme lexeme="hate"/></face>
+</bml>
+request name-013
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.950" amount="0.600"><lexeme lexeme="worry"/></face>
+</bml>
+request name-014
+<bml composition="blend">
+<face id="n_0" start="0.900" end="3.300" amount="1.300"><lexeme lexeme="disappointment"/></face>
+</bml>
+request name-015
+<bml composition="blend">
+<face id="n_0" start="0.400" end="2.400" amount="0.250"><lexeme lexeme="neutral"/></face>
+</bml>
+request name-016
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.650" amount="0.900"><lexeme lexeme="Pride_Signal_10"/></face>
+</bml>
+request name-017
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.100" amount="1.000"><lexeme lexeme="Tension_Signal_1"/></face>
+</bml>
+request name-018
+<bml composition="blend">
+<face id="n_0" start="0.400" end="0.700" amount="0.000"><lexeme lexeme="Relief_Signal_2"/></face>
+</bml>
+request name-019
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="3.050" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-020
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.800" amount="2.000"><lexeme lexeme="embarrassment_signal_8"/></face>
+</bml>
+request name-021
+<bml composition="blend">
+<face id="n_0" start="0.400" end="2.800" amount="0.750"><lexeme lexeme="surprise"/></face>
+</bml>
+request name-022
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="2.050" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-023
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.500" amount="1.000"><lexeme lexeme="frown"/></face>
+</bml>
+request name-024
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.600" amount="0.600"><lexeme lexeme="greet"/></face>
+</bml>
+request name-025
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.350" amount="1.300"><lexeme lexeme="disagree"/></face>
+</bml>
+request name-026
+<bml composition="blend">
+<gaze id="n_0" start="0.900" end="3.900" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-027
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.300" amount="0.900"><lexeme lexeme="propose"/></face>
+</bml>
+request name-028
+<bml composition="blend">
+<face id="n_0" start="0.050" end="2.450" amount="1.000"><lexeme lexeme="suggest"/></face>
+</bml>
+request name-029
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.900" amount="0.000"><lexeme lexeme="suggest1"/></face>
+</bml>
+request name-030
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.000" amount="0.500"><lexeme lexeme="warn"/></face>
+</bml>
+request name-031
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="1.250" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-032
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.200" amount="0.750"><lexeme lexeme="certain"/></face>
+</bml>
+request name-033
+<bml composition="blend">
+<face id="n_0" start="0.400" end="3.400" amount="0.100"><lexeme lexeme="uncertain"/></face>
+</bml>
+request name-034
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="0.950" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-035
+<bml composition="blend">
+<gaze id="n_0" start="0.900" end="3.300" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-036
+<bml composition="blend">
+<face id="n_0" start="0.400" end="2.400" amount="1.300"><lexeme lexeme="raise_eyebrows"/></face>
+</bml>
+request name-037
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="0.650" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-038
+<bml composition="blend">
+<gaze id="n_0" start="0.900" end="2.100" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-039
+<bml composition="blend">
+<face id="n_0" start="0.400" end="0.700" amount="1.000"><lexeme lexeme="Liking"/></face>
+</bml>
+request name-040
+<bml composition="blend">
+<face id="n_0" start="0.050" end="3.050" amount="0.000"><lexeme lexeme="raise_brows"/></face>
+</bml>
+request name-041
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.800" amount="0.500"><lexeme lexeme="Smile_Small_Closed"/></face>
+</bml>
+request name-042
+<bml composition="blend">
+<face id="n_0" start="0.400" end="2.800" amount="2.000"><lexeme lexeme="Smile_Small_Open"/></face>
+</bml>
+request name-043
+<bml composition="blend">
+<face id="n_0" start="0.050" end="2.050" amount="0.750"><lexeme lexeme="Disliking"/></face>
+</bml>
+request name-044
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.500" amount="0.100"><lexeme lexeme="Eyebrows_Frown"/></face>
+</bml>
+request name-045
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.600" amount="1.000"><lexeme lexeme="tension"/></face>
+</bml>
+request name-046
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="0.350" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-047
+<bml composition="blend">
+<face id="n_0" start="0.900" end="3.900" amount="1.300"><lexeme lexeme="raise_left_brow"/></face>
+</bml>
+request name-048
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.300" amount="0.250"><lexeme lexeme="small_sadness"/></face>
+</bml>
+request name-049
+<bml composition="blend">
+<face id="n_0" start="0.050" end="2.450" amount="0.900"><lexeme lexeme="small_anger"/></face>
+</bml>
+request name-050
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.900" amount="1.000"><lexeme lexeme="small_joy"/></face>
+</bml>
+request name-051
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.000" amount="0.000"><lexeme lexeme="Hstar"/></face>
+</bml>
+request name-052
+<bml composition="blend">
+<face id="n_0" start="0.050" end="1.250" amount="0.500"><lexeme lexeme="panic_fear_signal_5"/></face>
+</bml>
+request name-053
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.200" amount="2.000"><lexeme lexeme="panic_fear_signal_9"/></face>
+</bml>
+request name-054
+<bml composition="blend">
+<face id="n_0" start="0.400" end="3.400" amount="0.750"><lexeme lexeme="panic_fear_signal_10"/></face>
+</bml>
+request name-055
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.950" amount="0.100"><lexeme lexeme="panic_fear_signal_11"/></face>
+</bml>
+request name-056
+<bml composition="blend">
+<face id="n_0" start="0.900" end="3.300" amount="1.000"><lexeme lexeme="Pride_Signal_1"/></face>
+</bml>
+request name-057
+<bml composition="blend">
+<face id="n_0" start="0.400" end="2.400" amount="0.600"><lexeme lexeme="Pride_Signal_6"/></face>
+</bml>
+request name-058
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.650" amount="1.300"><lexeme lexeme="anxiety_signal_1"/></face>
+</bml>
+request name-059
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.100" amount="0.250"><lexeme lexeme="anxiety_signal_2"/></face>
+</bml>
+request name-060
+<bml composition="blend">
+<face id="n_0" start="0.400" end="0.700" amount="0.900"><lexeme lexeme="anxiety_signal_3"/></face>
+</bml>
+request name-061
+<bml composition="blend">
+<face id="n_0" start="0.050" end="3.050" amount="1.000"><lexeme lexeme="blink"/></face>
+</bml>
+request name-062
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.800" amount="0.000"><lexeme lexeme="anxiety_signal_6"/></face>
+</bml>
+request name-063
+<bml composition="blend">
+<face id="n_0" start="0.400" end="2.800" amount="0.500"><lexeme lexeme="Tension_Signal_2"/></face>
+</bml>
+request name-064
+<bml composition="blend">
+<face id="n_0" start="0.050" end="2.050" amount="2.000"><lexeme lexeme="Tension_Signal_3"/></face>
+</bml>
+request name-065
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.500" amount="0.750"><lexeme lexeme="Tension_Signal_4"/></face>
+</bml>
+request name-066
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.600" amount="0.100"><lexeme lexeme="Tension_Signal_5"/></face>
+</bml>
+request name-067
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.350" amount="1.000"><lexeme lexeme="Tension_Signal_6"/></face>
+</bml>
+request name-068
+<bml composition="blend">
+<face id="n_0" start="0.900" end="3.900" amount="0.600"><lexeme lexeme="Tension_Signal_7"/></face>
+</bml>
+request name-069
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.300" amount="1.300"><lexeme lexeme="Relief_Signal_6"/></face>
+</bml>
+request name-070
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="2.450" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-071
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.900" amount="0.900"><lexeme lexeme="Relief_Signal_8"/></face>
+</bml>
+request name-072
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.000" amount="1.000"><lexeme lexeme="Relief_Signal_9"/></face>
+</bml>
+request name-073
+<bml composition="blend">
+<face id="n_0" start="0.050" end="1.250" amount="0.000"><lexeme lexeme="Relief_Signal_12"/></face>
+</bml>
+request name-074
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.200" amount="0.500"><lexeme lexeme="Anger_Signal_1"/></face>
+</bml>
+request name-075
+<bml composition="blend">
+<face id="n_0" start="0.400" end="3.400" amount="2.000"><lexeme lexeme="Anger_Signal_2"/></face>
+</bml>
+request name-076
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.950" amount="0.750"><lexeme lexeme="Anger_Signal_7"/></face>
+</bml>
+request name-077
+<bml composition="blend">
+<gaze id="n_0" start="0.900" end="3.300" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-078
+<bml composition="blend">
+<gaze id="n_0" start="0.400" end="2.400" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-079
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="0.650" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-080
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.100" amount="1.300"><lexeme lexeme="embarrassment_signal_6"/></face>
+</bml>
+request name-081
+<bml composition="blend">
+<face id="n_0" start="0.400" end="0.700" amount="0.250"><lexeme lexeme="embarrassment_signal_7"/></face>
+</bml>
+request name-082
+<bml composition="blend">
+<face id="n_0" start="0.050" end="3.050" amount="0.900"><lexeme lexeme="embarrassment_signal_9"/></face>
+</bml>
+request name-083
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.800" amount="1.000"><lexeme lexeme="Joy_Signal_1"/></face>
+</bml>
+request name-084
+<bml composition="blend">
+<face id="n_0" start="0.400" end="2.800" amount="0.000"><lexeme lexeme="Joy_Signal_3"/></face>
+</bml>
+request name-085
+<bml composition="blend">
+<face id="n_0" start="0.050" end="2.050" amount="0.500"><lexeme lexeme="Joy_Signal_4"/></face>
+</bml>
+request name-086
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.500" amount="2.000"><lexeme lexeme="Joy_Signal_6"/></face>
+</bml>
+request name-087
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.600" amount="0.750"><lexeme lexeme="Joy_Signal_9"/></face>
+</bml>
+request name-088
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.350" amount="0.100"><lexeme lexeme="Joy_Signal_14"/></face>
+</bml>
+request name-089
+<bml composition="blend">
+<face id="n_0" start="0.900" end="3.900" amount="1.000"><lexeme lexeme="Joy_Signal_15"/></face>
+</bml>
+request name-090
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.300" amount="0.600"><lexeme lexeme="regret_signal_1"/></face>
+</bml>
+request name-091
+<bml composition="blend">
+<face id="n_0" start="0.050" end="2.450" amount="1.300"><lexeme lexeme="regret_signal_2"/></face>
+</bml>
+request name-092
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.900" amount="0.250"><lexeme lexeme="regret_signal_3"/></face>
+</bml>
+request name-093
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.000" amount="0.900"><lexeme lexeme="regret_signal_4"/></face>
+</bml>
+request name-094
+<bml composition="blend">
+<face id="n_0" start="0.050" end="1.250" amount="1.000"><lexeme lexeme="regret_signal_5"/></face>
+</bml>
+request name-095
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.200" amount="0.000"><lexeme lexeme="regret_signal_25"/></face>
+</bml>
+request name-096
+<bml composition="blend">
+<face id="n_0" start="0.400" end="3.400" amount="0.500"><lexeme lexeme="regret_signal_7"/></face>
+</bml>
+request name-097
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.950" amount="2.000"><lexeme lexeme="regret_signal_8"/></face>
+</bml>
+request name-098
+<bml composition="blend">
+<face id="n_0" start="0.900" end="3.300" amount="0.750"><lexeme lexeme="regret_signal_9"/></face>
+</bml>
+request name-099
+<bml composition="blend">
+<face id="n_0" start="0.400" end="2.400" amount="0.100"><lexeme lexeme="regret_signal_10"/></face>
+</bml>
+request name-100
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="0.650" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-101
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.100" amount="0.600"><lexeme lexeme="regret_signal_18"/></face>
+</bml>
+request name-102
+<bml composition="blend">
+<face id="n_0" start="0.400" end="0.700" amount="1.300"><lexeme lexeme="regret_signal_19"/></face>
+</bml>
+request name-103
+<bml composition="blend">
+<face id="n_0" start="0.050" end="3.050" amount="0.250"><lexeme lexeme="regret_signal_20"/></face>
+</bml>
+request name-104
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.800" amount="0.900"><lexeme lexeme="regret_signal_21"/></face>
+</bml>
+request name-105
+<bml composition="blend">
+<face id="n_0" start="0.400" end="2.800" amount="1.000"><lexeme lexeme="regret_signal_22"/></face>
+</bml>
+request name-106
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="2.050" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-107
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.500" amount="0.500"><lexeme lexeme="regret_signal_6"/></face>
+</bml>
+request name-108
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.600" amount="2.000"><lexeme lexeme="rejoice_signal_1"/></face>
+</bml>
+request name-109
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.350" amount="0.750"><lexeme lexeme="rejoice_signal_2"/></face>
+</bml>
+request name-110
+<bml composition="blend">
+<face id="n_0" start="0.900" end="3.900" amount="0.100"><lexeme lexeme="rejoice_signal_3"/></face>
+</bml>
+request name-111
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.300" amount="1.000"><lexeme lexeme="rejoice_signal_4"/></face>
+</bml>
+request name-112
+<bml composition="blend">
+<face id="n_0" start="0.050" end="2.450" amount="0.600"><lexeme lexeme="rejoice_signal_5"/></face>
+</bml>
+request name-113
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.900" amount="1.300"><lexeme lexeme="rejoice_signal_6"/></face>
+</bml>
+request name-114
+<bml composition="blend">
+<face id="n_0" start="0.400" end="1.000" amount="0.250"><lexeme lexeme="rejoice_signal_7"/></face>
+</bml>
+request name-115
+<bml composition="blend">
+<face id="n_0" start="0.050" end="1.250" amount="0.900"><lexeme lexeme="rejoice_signal_8"/></face>
+</bml>
+request name-116
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.200" amount="1.000"><lexeme lexeme="rejoice_signal_9"/></face>
+</bml>
+request name-117
+<bml composition="blend">
+<face id="n_0" start="0.400" end="3.400" amount="0.000"><lexeme lexeme="rejoice_signal_10"/></face>
+</bml>
+request name-118
+<bml composition="blend">
+<face id="n_0" start="0.050" end="0.950" amount="0.500"><lexeme lexeme="rejoice_signal_11"/></face>
+</bml>
+request name-119
+<bml composition="blend">
+<face id="n_0" start="0.900" end="3.300" amount="2.000"><lexeme lexeme="rejoice_signal_12"/></face>
+</bml>
+request name-120
+<bml composition="blend">
+<gaze id="n_0" start="0.400" end="2.400" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-121
+<bml composition="blend">
+<gaze id="n_0" start="0.050" end="0.650" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request name-122
+<bml composition="blend">
+<face id="n_0" start="0.900" end="2.100" amount="1.000"><lexeme lexeme="rejoice_signal_18"/></face>
+</bml>
+request name-123
+<bml composition="blend">
+<face id="n_0" start="0.400" end="0.700" amount="0.600"><lexeme lexeme="rejoice_signal_19"/></face>
+</bml>
+request name-124
+<bml composition="blend">
+<face id="n_0" start="0.050" end="3.050" amount="1.300"><lexeme lexeme="test_signal_1"/></face>
+</bml>
+request name-125
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.800" amount="0.250"><lexeme lexeme="test_signal_2"/></face>
+</bml>
+request name-126
+<bml composition="blend">
+<face id="n_0" start="0.400" end="2.800" amount="0.900"><lexeme lexeme="test_signal_3"/></face>
+</bml>
+request name-127
+<bml composition="blend">
+<face id="n_0" start="0.050" end="2.050" amount="1.000"><lexeme lexeme="test_signal_4"/></face>
+</bml>
+request name-128
+<bml composition="blend">
+<face id="n_0" start="0.900" end="1.500" amount="0.000"><lexeme lexeme="test_signal_5"/></face>
+</bml>

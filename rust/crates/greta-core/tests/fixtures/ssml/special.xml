@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fml-apml>
+	<bml>
+		<speech id="s1" start="0.0" language="english">
+			<tm id="tm1"/>Tom &amp; "Jerry" 'said' &lt;b&gt; x#!y!#z &#13; ok
+			<tm id="tm2"/>
+			<boundary type="L" id="s1b" start="s1:tm2"/>
+		</speech>
+	</bml>
+</fml-apml>

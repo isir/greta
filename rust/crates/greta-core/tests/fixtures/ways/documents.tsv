@@ -1,0 +1,30 @@
+Examples/DemoEN/backchannel/woz_nod_short.xml	head	woz_nod_short_1	NOD	0.0	0.3
+Examples/DemoEN/backchannel/woz_nod_short.xml	head	woz_nod_short_2	NOD	0.3	0.6
+Examples/DemoEN/backchannel/woz_nod_short.xml	head	woz_nod_short_3	NOD	0.6	1.0
+Examples/DemoEN/backchannel/woz_nod_long.xml	head	woz_nod_long	NOD	0.0	1.5
+Examples/DemoEN/backchannel/woz_nod_long_twice.xml	head	woz_nod_long_1	NOD	0.0	1.0
+Examples/DemoEN/backchannel/woz_nod_long_twice.xml	head	woz_nod_long_2	NOD	1.0	2.0
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_ah.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_ah.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_cestfou.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_cestfou.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_genial.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_genial.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_incroyable.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_incroyable.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_oh.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_oh.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_super.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/assessment/assessment_super.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_daccord.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_daccord.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_hmm.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_hmm.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_ok.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_ok.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_ouais.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_ouais.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_oui.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_oui.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_tresbien.xml	speech	s1
+Examples/DemoFR/backchannel/verbal_backchannel/continuer/continuer_tresbien.xml	speech	s1

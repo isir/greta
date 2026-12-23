@@ -1,0 +1,19 @@
+{
+ "fml": "08-emotion-surprise",
+ "fml_sha256": "b94fef3ae1c66c5a15d17e00754c3945413167f87f502d1ff317e1a7446c270c",
+ "pass": 2,
+ "request_id": "jt8a0e505ae887",
+ "bml": [
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<bml xmlns=\"http://www.mindmakers.org/projects/BML\" character=\"Greta\"\n    composition=\"blend\" reaction_duration=\"NONE\" reaction_type=\"NONE\" social_attitude=\"neutral\">\n    <speech xmlns=\"\" id=\"s1\" language=\"english\" start=\"0.0\" text=\"\"\n        type=\"SAPI4\" voice=\"marytts\">\n        <description level=\"1\" type=\"gretabml\">\n            <reference>tmp/from-fml-apml.pho</reference>\n        </description>\n        <tm id=\"tm1\"/>Oh!\n\t\t\t<tm id=\"tm2\"/>I did not expect that.\n\t\t\t<tm id=\"tm3\"/>\n        <boundary end=\"s1:tm3+0.5\" id=\"s1b\" start=\"s1:tm3\" type=\"LL\"/>\n    </speech>\n    <face amount=\"1.000\" end=\"3.201\" id=\"e1_0\" start=\"0.025\">\n        <lexeme lexeme=\"surprise\"/>\n    </face>\n    <face amount=\"1.000\" end=\"3.701\" id=\"s1b_0\" start=\"3.201\">\n        <lexeme lexeme=\"frown\"/>\n    </face>\n</bml>\n"
+ ],
+ "feedback": [
+  "start",
+  "end"
+ ],
+ "start_ms": 156590,
+ "end_ms": 160265,
+ "audio_start_s": 156.584,
+ "audio_bytes": 102446,
+ "audio_sha256": "bc09be7ffc7200c922812b6fa8ce1f46cad5485ebf02c9b2de5a536e97cca586",
+ "end_after_audio_ms": 3681
+}

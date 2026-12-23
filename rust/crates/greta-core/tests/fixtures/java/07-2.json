@@ -1,0 +1,19 @@
+{
+ "fml": "07-emotion-tristesse",
+ "fml_sha256": "abe57fd75ed5ce0bf5e4937c18a641249df50279349e1e21771fffcb7263d5cf",
+ "pass": 2,
+ "request_id": "jt0b2f91c411f2",
+ "bml": [
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<bml xmlns=\"http://www.mindmakers.org/projects/BML\" character=\"Greta\"\n    composition=\"blend\" reaction_duration=\"NONE\" reaction_type=\"NONE\" social_attitude=\"neutral\">\n    <speech xmlns=\"\" id=\"s1\" language=\"english\" start=\"0.0\" text=\"\"\n        type=\"SAPI4\" voice=\"marytts\">\n        <description level=\"1\" type=\"gretabml\">\n            <reference>tmp/from-fml-apml.pho</reference>\n        </description>\n        <tm id=\"tm1\"/>I am sorry,\n\t\t\t<tm\n            id=\"tm2\"/>I have some bad news.\n\t\t\t<tm id=\"tm3\"/>\n        <boundary end=\"s1:tm3+0.5\" id=\"s1b\" start=\"s1:tm3\" type=\"LL\"/>\n    </speech>\n    <head end=\"3.213\" id=\"e1_0\" lexeme=\"Down\" start=\"0.050\">\n        <description priority=\"1\" type=\"gretabml\">\n            <reference>DOWN</reference>\n            <intensity>1.000</intensity>\n            <SPC.value>-0.100</SPC.value>\n            <TMP.value>-1.000</TMP.value>\n            <FLD.value>0.800</FLD.value>\n            <PWR.value>-1.000</PWR.value>\n            <REP.value>0.000</REP.value>\n            <OPN.value>0.000</OPN.value>\n            <TEN.value>0.000</TEN.value>\n        </description>\n    </head>\n    <gesture id=\"e1_1\" lexeme=\"dispersed\" ready=\"0.050\" relax=\"3.213\">\n        <description priority=\"1\" type=\"gretabml\">\n            <reference>adjectival=dispersed</reference>\n            <intensity>1.000</intensity>\n            <SPC.value>-0.500</SPC.value>\n            <TMP.value>-1.000</TMP.value>\n            <FLD.value>1.000</FLD.value>\n            <PWR.value>-0.200</PWR.value>\n            <REP.value>-0.100</REP.value>\n            <OPN.value>0.000</OPN.value>\n            <TEN.value>0.000</TEN.value>\n        </description>\n    </gesture>\n    <gaze end=\"3.213\" id=\"e1_2\" offsetAngle=\"0.0\"\n        offsetDirection=\"FRONT\" start=\"0.050\" target=\"\"/>\n    <face amount=\"1.000\" end=\"3.213\" id=\"e1_3\" start=\"0.050\">\n        <lexeme lexeme=\"sadness\"/>\n    </face>\n    <head end=\"3.713\" id=\"s1b_0\" lexeme=\"Down_Right\" start=\"3.213\">\n        <description priority=\"1\" type=\"gretabml\">\n            <reference>DOWN_RIGHT</reference>\n            <intensity>1.000</intensity>\n            <SPC.value>0.400</SPC.value>\n            <TMP.value>-0.700</TMP.value>\n            <FLD.value>0.000</FLD.value>\n            <PWR.value>-0.500</PWR.value>\n            <REP.value>0.000</REP.value>\n            <OPN.value>0.000</OPN.value>\n            <TEN.value>0.000</TEN.value>\n        </description>\n    </head>\n</bml>\n"
+ ],
+ "feedback": [
+  "start",
+  "end"
+ ],
+ "start_ms": 149385,
+ "end_ms": 154551,
+ "audio_start_s": 149.379,
+ "audio_bytes": 102846,
+ "audio_sha256": "6174a36f6deab6c8326b50b5889120f0b4c6839d7d0dbefbbc6c49fe57e77a6b",
+ "end_after_audio_ms": 5172
+}

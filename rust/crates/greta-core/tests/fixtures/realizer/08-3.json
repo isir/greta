@@ -1,0 +1,111 @@
+{
+ "fml": "08-emotion-surprise",
+ "pass": 3,
+ "last": 3.68,
+ "signals": [
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "FaceSignal",
+   "e1_0surprise",
+   {
+    "start": 0.025,
+    "attack": 0.625,
+    "decay": 0.925,
+    "sustain": 2.601,
+    "end": 3.201
+   }
+  ],
+  [
+   "FaceSignal",
+   "s1b_0frown",
+   {
+    "start": 3.201,
+    "attack": 3.401,
+    "decay": 3.501,
+    "sustain": 3.501,
+    "end": 3.701
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.0",
+   "null",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.6",
+   "null",
+   0.6,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.92",
+   "null",
+   0.92,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.6",
+   "null",
+   2.6,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_3.2",
+   "null",
+   3.2,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_3.4",
+   "null",
+   3.4,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_3.48",
+   "null",
+   3.48,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_3.68",
+   "null",
+   3.68,
+   null
+  ]
+ ]
+}

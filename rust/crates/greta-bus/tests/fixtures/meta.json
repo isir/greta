@@ -1,0 +1,15 @@
+{
+  "recorded": "2026-12-20T14:07:51",
+  "greta_commit": "7d65a27ec9d0cd61f5cba1423b2234bb810e5de6",
+  "config": "minimal-headless-activemq",
+  "tts": "replayed from tests/tts (GRETA_TTS_REPLAY)",
+  "os": "Darwin 27.3.0 arm64",
+  "java": "openjdk version \"1.8.0_514\"",
+  "stomp": "1.2, raw (this script)",
+  "requests": {
+    "fx03": "03-geste-pointage",
+    "fx10": "10-rire",
+    "fx11": "11-phrase-longue, cancelled 1 s after its start"
+  },
+  "request-03.stomp": "126 frames, FML to end, command topic excluded"
+}

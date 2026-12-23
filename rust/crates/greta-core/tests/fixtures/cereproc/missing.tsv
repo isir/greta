@@ -1,0 +1,45 @@
+open	load cerevoice_Sarah_48k_standard.voice there=true as_java=true
+speech	sentences.xml	marks
+marks	start=0.0	tm1=none	tm2=none	tm3=none	tm4=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	phones
+marks	start=0.0	tm1=none	tm2=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	accents
+marks	start=0.0	tm1=none	tm2=none	tm3=none	tm4=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	special
+marks	start=0.0	tm1=none	tm2=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	injected
+marks	start=0.0	tm1=none	tm2=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	emoji
+marks	start=0.0	tm1=none	tm2=none	tm3=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	short
+marks	start=0.0	tm1=none	tm2=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	silent
+marks	start=0.0	tm1=none	tm2=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	unspeakable
+marks	start=0.0	tm1=none	tm2=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	exception
+marks	start=0.0	tm1=none	tm2=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	refused
+marks	start=0.0	tm1=none	tm2=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5

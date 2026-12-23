@@ -62,6 +62,10 @@ The `-activemq` configs and `minimal-headless` load Camille with OAC = 1 (`Confi
 
 Send an FML: in the **FML File Reader** window (preloaded with `Examples/DemoEN/1-Welcome.xml`), click **Send**.
 
+## Greta without Java (`rust/`)
+
+The Rust program `greta-core` does what `minimal-headless-activemq` does, broker included, without a JDK: same port, same topics, same messages. `greta-avatar` and `renderer/godot` show the agent in a window, without Unity. Both are an alternative; the Java Greta is as before. How to build, run and test them: [`rust/README.md`](rust/README.md).
+
 ## AzureTTS
 
 Greta runs the Python worker `bin/Common/Data/AzureTTS/azuretts_server.py` with `uv run`, in that folder's own uv project (`pyproject.toml`, `uv.lock`, Python 3.11; separate from the client so the Azure SDK stays out of it). No conda, no `.bat`.
@@ -117,6 +121,8 @@ Status of the Linux problems found in phase 1: `docs/notes-linux.md`.
 - Runs on every push to `master`, on every pull request to `master`, and by hand (Actions tab → tests → Run workflow; the button appears once the workflow is on `master`).
 - On failure: the artifact `failure-<os>` holds `tests/output/` and Greta's log (`greta.log`).
 - Checked on 2026-12-15: green on both systems; a deliberately broken beat gesture makes `04` and `11` fail on both.
+
+`.github/workflows/rust.yml`, on Windows, Linux and macOS, checks the Rust port: format, lints and tests of `rust/`, and, in the job `reference`, the same 16 reference tests on `greta-core` alone, without Java; the job `godot` tests the agent's window on Linux, without a screen (Godot 4.8, downloaded, checksum checked). It runs on every push to `master` and `rust-port`, and on every pull request to `master`; on failure, `failure-reference-<os>` holds the captures and the core's log.
 
 ## Unity (`minimal-visual`)
 

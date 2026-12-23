@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-20",
+ "commit": "8d8afece",
+ "config": "bin/Configurations/RustPort/loopback-bml-headless-activemq.xml",
+ "passes": 3,
+ "tts": "replay (GRETA_TTS_REPLAY=tests/tts)",
+ "platform": "Darwin 27.3.0 arm64",
+ "java": "openjdk version \"1.8.0_514\"",
+ "script": "rust/crates/greta-core/tests/fixtures/record.py"
+}

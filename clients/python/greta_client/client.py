@@ -149,7 +149,7 @@ class GretaClient:
         return cancelled
 
     async def wait(self, request_id: str, timeout: float | None = 30.0) -> SpeechEvent:
-        """Wait for the "end" or "stopped" event. TTS can hang: keep a timeout."""
+        """Wait for the "end", "stopped" or "dead" (stopped before it started) event. TTS can hang: keep a timeout."""
         return await asyncio.wait_for(asyncio.shield(self._requests[request_id].done), timeout)
 
     async def frames(self) -> AsyncIterator[Frame]:
@@ -211,7 +211,7 @@ class GretaClient:
             if not req.cancelled and not req.started:
                 req.started = True
                 self._fire(self._on_start, event)
-        elif event.type in ("end", "stopped"):
+        elif event.type in ("end", "stopped", "dead"):
             req.done.set_result(event)
             if req.started:
                 self._fire(self._on_end, event)

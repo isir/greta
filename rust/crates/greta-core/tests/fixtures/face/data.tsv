@@ -1,0 +1,576 @@
+expression	faceexp=joy_signal_14	12r=0.8 12l=0.8 25r=1.0 25l=1.0 6r=1.0 6l=1.0
+expression	faceexp=joy_signal_15	6r=0.6 6l=0.6
+expression	faceexp=small_anger	4r=0.5 4l=0.5 5r=0.5 5l=0.5 7r=0.5 7l=0.5 23r=0.5 23l=0.5
+expression	faceexp=surprise	1r=1.0 1l=1.0 2r=1.0 2l=1.0 5r=1.0 5l=1.0 26r=1.0 26l=1.0
+expression	faceexp=doubt	1r=0.45 1l=0.45 2r=0.39 2l=0.39
+expression	faceexp=embarrassment	18r=1.0 18l=1.0 39r=0.6 39l=0.6
+expression	gaze=look_up	63r=1.0 63l=1.0
+expression	faceexp=Eyebrows_Raise	2r=0.8 2l=0.8
+expression	faceexp=AU63	63r=1.0 63l=1.0
+expression	faceexp=AU64	64r=1.0 64l=1.0
+expression	faceexp=AU61	61r=1.0 61l=1.0
+expression	faceexp=lower_left_brow	4l=1.0
+expression	faceexp=AU62	62r=1.0 62l=1.0
+expression	faceexp=AU67	67r=1.0 67l=1.0
+expression	faceexp=Contempt	4r=0.5 4l=0.5 10r=0.38 10l=0.38 38r=0.71 38l=0.71
+expression	faceexp=joy_signal_3	14r=0.8 14l=0.8 12r=0.8 12l=0.8
+expression	gaze=eyes_closed	43r=1.0 43l=1.0
+expression	faceexp=AU68	68r=1.0 68l=1.0
+expression	faceexp=joy_signal_4	43r=0.1 43l=0.1 7r=0.3 7l=0.3 14r=0.8 14l=0.8 12r=0.8 12l=0.8
+expression	faceexp=AU65	65r=1.0 65l=1.0
+expression	faceexp=AU66	66r=1.0 66l=1.0
+expression	faceexp=joy_signal_6	43r=0.1 43l=0.1 7r=0.3 7l=0.3 1r=0.6 1l=0.6 2r=0.6 2l=0.6 12r=0.8 12l=0.8
+expression	faceexp=Pride_Small	6r=0.48 6l=0.48 12r=0.28 12l=0.28
+expression	faceexp=joy_signal_1	6r=0.8 6l=0.8 12r=0.8 12l=0.8
+expression	faceexp=happy-for	6r=0.36 6l=0.36 12r=0.38 12l=0.38
+expression	faceexp=anxiety_signal_2	16r=1.0 16l=1.0 20r=0.4 20l=0.4
+expression	faceexp=anxiety_signal_1	1r=0.8 1l=0.8 2r=0.8 2l=0.8 5r=0.3 5l=0.3
+expression	faceexp=anxiety_signal_4	23r=0.8 23l=0.8
+expression	faceexp=anxiety_signal_3	20r=0.2 20l=0.2 16r=0.4 16l=0.4 1r=0.4 1l=0.4 2r=0.4 2l=0.4
+expression	faceexp=anxiety_signal_6	12r=0.8 12l=0.8
+expression	faceexp=Eyebrows_Frown	4r=0.8 4l=0.8
+expression	faceexp=joy_signal_9	12r=0.8 12l=0.8 25r=1.0 25l=1.0
+expression	faceexp=raise_right_mouth_corner	15r=1.0
+expression	faceexp=disagree	4r=0.56 4l=0.56
+expression	faceexp=AU6	6r=1.0 6l=1.0
+expression	faceexp=AU5	5r=1.0 5l=1.0
+expression	faceexp=anger_signal_1	4r=0.5 4l=0.5
+expression	faceexp=AU8	8r=1.0 8l=1.0
+expression	faceexp=AU7	7r=1.0 7l=1.0
+expression	faceexp=AU2	2r=1.0 2l=1.0
+expression	faceexp=suggest	2r=0.6 2l=0.6 55r=0.6 55l=0.6
+expression	faceexp=AU1	1r=1.0 1l=1.0
+expression	faceexp=AU4	4r=1.0 4l=1.0
+expression	faceexp=negative_pout	20r=1.0 20l=1.0 24r=1.0 24l=1.0
+expression	faceexp=AU3	3r=1.0 3l=1.0
+expression	gaze=look_up_right	63r=1.0 63l=1.0 62r=1.0 62l=1.0
+expression	faceexp=Smile_Small_Closed	12r=0.3 12l=0.3
+expression	faceexp=AU9	9r=1.0 9l=1.0
+expression	faceexp=AU50	50r=1.0 50l=1.0
+expression	faceexp=pout	15r=0.5 15l=0.5
+expression	faceexp=Smile_Big_Open	25r=1.0 25l=1.0 12r=0.8 12l=0.8
+expression	faceexp=disgust	9r=0.6 9l=0.6 6r=0.6 6l=0.6 15r=1.0 15l=1.0 16r=1.0 16l=1.0
+expression	faceexp=widen_eyes	5r=1.0 5l=1.0 7r=1.0 7l=1.0
+expression	faceexp=certain	2r=0.8 2l=0.8
+expression	faceexp=anger_signal_7	4r=1.0 4l=1.0 23r=0.8 23l=0.8 20r=0.4 20l=0.4
+expression	faceexp=anger_signal_2	4r=0.5 4l=0.5 15r=0.3 15l=0.3 10r=0.6 10l=0.6 23r=0.3 23l=0.3
+expression	faceexp=raise_left_mouth_corner	15l=1.0
+expression	faceexp=tension_signal_7	4r=0.8 4l=0.8
+expression	faceexp=hate	4r=1.0 4l=1.0 5r=0.6 5l=0.6 7r=0.6 7l=0.6 15r=0.6 15l=0.6
+expression	faceexp=tension_signal_5	18r=1.0 4r=0.2 4l=0.2
+expression	faceexp=tension_signal_6	32r=0.8
+expression	faceexp=panic	1r=1.0 1l=1.0 2r=1.0 2l=1.0 5r=1.0 5l=1.0 26r=0.8 26l=0.8
+expression	faceexp=fear	1r=1.0 1l=1.0 2r=1.0 2l=1.0 4r=1.0 4l=1.0 5r=1.0 5l=1.0 20r=0.3 20l=0.3 26r=1.0 26l=1.0
+expression	faceexp=oblique_brows	1r=1.0 1l=1.0 4r=1.0 4l=1.0
+expression	faceexp=small_joy	6r=0.5 6l=0.5 12r=0.5 12l=0.5
+expression	faceexp=tension_signal_3	14r=0.8 18l=0.8 4r=0.2 4l=0.2
+expression	faceexp=envy	7r=0.33 7l=0.33 15r=0.15 15l=0.15 20r=0.28 20l=0.28
+expression	faceexp=lower_left_mouth_corner	15l=1.0
+expression	faceexp=tension_signal_4	18l=1.0 4r=0.2 4l=0.2
+expression	faceexp=raise_left_brow	1l=1.0 2l=1.0
+expression	faceexp=raise_mouth_corner	12r=1.0 12l=1.0
+expression	faceexp=tension_signal_1	14l=0.8 18r=0.8 4r=0.2 4l=0.2
+expression	faceexp=tension_signal_2	18r=0.8 18l=0.8 4r=0.2 4l=0.2
+expression	faceexp=suggest1	2r=0.6 2l=0.6 56r=0.6 56l=0.6
+expression	faceexp=suggest2	2r=0.8 2l=0.8
+expression	faceexp=joy	6r=1.0 6l=1.0 12r=1.0 12l=1.0
+expression	faceexp=lower_brows	4r=1.0 4l=1.0
+expression	faceexp=small_sadness	1r=0.5 1l=0.5 4r=0.5 4l=0.5 15r=0.5 15l=0.5
+expression	faceexp=open_mouth	25r=1.0 25l=1.0 26r=1.0 26l=1.0
+expression	faceexp=raise_brows	1r=1.0 1l=1.0 2r=1.0 2l=1.0
+expression	faceexp=neutral	
+expression	faceexp=despair	1r=0.5 1l=0.5 4r=0.5 4l=0.5 15r=0.5 15l=0.5
+expression	faceexp=Pout_Eyes_HalfClosed	1r=1.0 1l=1.0 7r=0.45 7l=0.45 20r=0.38 20l=0.38
+expression	faceexp=lower_mouth_corners	15r=1.0 15l=1.0
+expression	faceexp=Hstar	1r=0.3 1l=0.3 2r=0.3 2l=0.3
+expression	faceexp=sadness	1r=1.0 1l=1.0 4r=1.0 4l=1.0 15r=1.0 15l=1.0
+expression	gaze=look_down_left	64r=1.0 64l=1.0 61r=1.0 61l=1.0
+expression	faceexp=incite	12r=0.59 12l=0.59 35r=0.43 35l=0.43
+expression	gaze=look_down	64r=0.5 64l=0.5 43r=0.2 43l=0.2
+expression	faceexp=anger	4r=0.8 4l=0.8 5r=0.3 5l=0.3 7r=0.3 7l=0.3 23r=1.0 23l=1.0
+expression	faceexp=anxiety	24l=1.0 24r=0.5
+expression	faceexp=lower_right_mouth_corner	15r=1.0
+expression	faceexp=politeness	12r=0.7 12l=0.7 24r=0.9 24l=0.9
+expression	faceexp=propose	2r=0.6 2l=0.6
+expression	faceexp=relief_signal_25	43r=1.0 43l=1.0
+expression	faceexp=relief_signal_22	2r=0.8 2l=0.8 1r=0.8 1l=0.8 24r=0.8 24l=0.8
+expression	faceexp=relief_signal_20	
+expression	faceexp=relief_signal_21	1r=0.8 1l=0.8 24r=0.8 24l=0.8
+expression	faceexp=AU20	20r=1.0 20l=1.0
+expression	gaze=look_right	62r=1.0 62l=1.0
+expression	faceexp=Disliking	4r=0.3 4l=0.3 5r=0.5 5l=0.5 7r=0.5 7l=0.5 23r=0.5 23l=0.5
+expression	faceexp=AU23	23r=1.0 23l=1.0
+expression	faceexp=AU24	24r=1.0 24l=1.0
+expression	faceexp=understand	4r=0.42 4l=0.42 12r=0.53 12l=0.53
+expression	faceexp=AU21	21r=1.0 21l=1.0
+expression	gaze=look_down_right	64r=1.0 64l=1.0 62r=1.0 62l=1.0
+expression	faceexp=AU22	22r=1.0 22l=1.0
+expression	faceexp=AU27	27r=1.0 27l=1.0
+expression	faceexp=AU28	28r=1.0 28l=1.0
+expression	faceexp=AU25	25r=1.0 25l=1.0
+expression	faceexp=AU26	26r=1.0 26l=1.0
+expression	faceexp=AU29	29r=1.0 29l=1.0
+expression	faceexp=lower_right_brow	4r=1.0
+expression	faceexp=panic_fear_signal_1	25r=1.0 25l=1.0 26r=1.0 26l=1.0 16r=1.0 16l=1.0 1r=0.8 1l=0.8 2r=0.8 2l=0.8
+expression	faceexp=panic_fear_signal_11	1r=0.8 1l=0.8 2r=0.8 2l=0.8
+expression	faceexp=sorry-for	1r=0.5 1l=0.5
+expression	faceexp=panic_fear_signal_10	1r=0.8 1l=0.8 2r=0.8 2l=0.8
+expression	faceexp=uncertain	1r=0.5 1l=0.5 12r=0.2 12l=0.2 6r=0.2 6l=0.2 17r=0.4 17l=0.4 20r=0.7 20l=0.7
+expression	faceexp=panic_fear_signal_9	1r=0.8 1l=0.8 2r=0.8 2l=0.8
+expression	faceexp=panic_fear_signal_5	1r=0.8 1l=0.8 2r=0.8 2l=0.8 15r=0.4 15l=0.4 18r=1.0 18l=1.0
+expression	faceexp=Pride	6r=0.8 6l=0.8 12r=0.43 12l=0.43
+expression	faceexp=gloating	7r=0.15 7l=0.15 12r=0.59 12l=0.59
+expression	faceexp=AU12	12r=1.0 12l=1.0
+expression	faceexp=AU13	13r=1.0 13l=1.0
+expression	faceexp=AU10	10r=1.0 10l=1.0
+expression	faceexp=boredom	7r=0.52 7l=0.52
+expression	faceexp=AU11	11r=1.0 11l=1.0
+expression	faceexp=AU16	16r=1.0 16l=1.0
+expression	faceexp=AU17	17r=1.0 17l=1.0
+expression	faceexp=AU14	14r=1.0 14l=1.0
+expression	faceexp=pride_signal_10	6r=0.8 6l=0.8 12r=0.8 12l=0.8 23r=0.6 23l=0.6
+expression	faceexp=AU15	15r=1.0 15l=1.0
+expression	faceexp=embarrassment_signal_9	
+expression	faceexp=AU18	18r=1.0 18l=1.0
+expression	faceexp=embarrassment_signal_7	12r=0.8 12l=0.8
+expression	faceexp=AU19	19r=1.0 19l=1.0
+expression	faceexp=embarrassment_signal_8	12r=0.6 12l=0.6 23r=0.8 23l=0.8 20r=0.6 20l=0.6
+expression	faceexp=embarrassment_signal_6	12r=0.8 12l=0.8 6r=0.8 6l=0.8
+expression	faceexp=Eyes_Big_Open	5r=1.0 5l=1.0
+expression	faceexp=Smile_Small_Open	25r=0.8 25l=0.8 12r=0.3 12l=0.3
+expression	faceexp=agree	5r=0.6 5l=0.6
+expression	faceexp=worry	1r=0.6 1l=0.6 4r=0.6 4l=0.6 15r=0.6 15l=0.6
+expression	faceexp=disappointment	15r=0.6 15l=0.6 2r=0.3 2l=0.3
+expression	faceexp=praise	1r=0.3 1l=0.3 12r=0.41 12l=0.41
+expression	faceexp=Eyes_Closed	43r=1.0 43l=1.0
+expression	faceexp=greet	6r=0.8 6l=0.8 12r=0.4 12l=0.4
+expression	faceexp=AU41	41r=1.0 41l=1.0
+expression	faceexp=AU42	42r=1.0 42l=1.0
+expression	faceexp=AU40	40r=1.0 40l=1.0
+expression	faceexp=AU45	45r=1.0 45l=1.0
+expression	gaze=look_up_left	63r=1.0 63l=1.0 61r=1.0 61l=1.0
+expression	faceexp=AU46	46r=1.0 46l=1.0
+expression	faceexp=AU43	43r=1.0 43l=1.0
+expression	faceexp=AU44	44r=1.0 44l=1.0
+expression	faceexp=disbelief	2r=0.5 2l=0.5
+expression	faceexp=AU49	49r=1.0 49l=1.0
+expression	faceexp=AU47	47r=1.0 47l=1.0
+expression	faceexp=AU48	48r=1.0 48l=1.0
+expression	faceexp=surprise-happy	1r=0.64 1l=0.64 2r=1.0 2l=1.0 5r=1.0 5l=1.0 12r=0.41 12l=0.41 25r=1.0 25l=1.0 27r=0.3 27l=0.3
+expression	gaze=look_left	61r=1.0 61l=1.0
+expression	faceexp=relief_signal_19	24r=0.8 24l=0.8 4r=0.8 4l=0.8
+expression	faceexp=Liking	12r=0.8 12l=0.8
+expression	faceexp=relief_signal_1	1r=0.8 1l=0.8
+expression	performative=warn	4r=0.5 4l=0.5 55r=0.5 55l=0.5
+expression	faceexp=relief_signal_18	24r=0.8 24l=0.8
+expression	faceexp=relief_signal_4	10r=0.8 10l=0.8
+expression	faceexp=relief_signal_5	25r=0.8 25l=0.8
+expression	faceexp=relief_signal_2	4r=0.8 4l=0.8
+expression	faceexp=relief_signal_3	7r=0.8 7l=0.8
+expression	faceexp=relief_signal_12	12r=0.8 12l=0.8
+expression	faceexp=AU30	30r=1.0 30l=1.0
+expression	faceexp=AU31	31r=1.0 31l=1.0
+expression	faceexp=joyStrong	12r=1.0 12l=1.0 25r=1.0 25l=1.0
+expression	faceexp=AU34	34r=1.0 34l=1.0
+expression	faceexp=Eyes_RollUp	63r=1.0 63l=1.0
+expression	faceexp=AU35	35r=1.0 35l=1.0
+expression	faceexp=Pout_Eyes_Open	1r=1.0 1l=1.0 20r=0.38 20l=0.38
+expression	faceexp=tension	24r=0.8 24l=0.8
+expression	faceexp=AU32	32r=1.0 32l=1.0
+expression	faceexp=AU33	33r=1.0 33l=1.0
+expression	faceexp=AU38	38r=1.0 38l=1.0
+expression	faceexp=open_lips	25r=1.0 25l=1.0
+expression	faceexp=AU39	39r=1.0 39l=1.0
+expression	faceexp=AU36	36r=1.0 36l=1.0
+expression	faceexp=AU37	37r=1.0 37l=1.0
+expression	faceexp=relief_signal_8	15r=0.8 15l=0.8 10r=0.8 10l=0.8
+expression	faceexp=small_open_joy	6r=0.8 6l=0.8 12r=0.7 12l=0.7 25r=0.8 25l=0.8 26r=0.6 26l=0.6
+expression	faceexp=relief_signal_9	10r=0.8 10l=0.8 18r=0.8 18l=0.8
+expression	faceexp=relief_signal_6	16r=1.0 16l=1.0 23r=0.4 23l=0.4 25r=1.0 25l=1.0 26r=1.0 26l=1.0 7r=0.2 7l=0.2 4r=0.2 4l=0.2
+expression	faceexp=relief	43r=0.25 43l=0.25 25r=0.3 25l=0.3 26r=0.25 26l=0.25 12r=0.4 12l=0.4
+expression	faceexp=relief_signal_7	15r=0.8 15l=0.8
+expression	faceexp=raise_right_brow	1r=1.0 2r=1.0
+unit	1r	1000	32=300 34=160
+unit	1r	333	32=99 34=53
+unit	1r	2500	32=750 34=400
+unit	1l	1000	31=300 33=160
+unit	1l	333	31=99 33=53
+unit	1l	2500	31=750 33=400
+unit	2r	1000	32=100 34=200 36=300
+unit	2r	333	32=33 34=66 36=99
+unit	2r	2500	32=250 34=500 36=750
+unit	2l	1000	31=100 33=200 35=300
+unit	2l	333	31=33 33=66 35=99
+unit	2l	2500	31=250 33=500 35=750
+unit	3r	1000	
+unit	3r	333	
+unit	3r	2500	
+unit	3l	1000	
+unit	3l	333	
+unit	3l	2500	
+unit	4r	1000	32=-250 34=-195 36=-50 38=175
+unit	4r	333	32=-83 34=-64 36=-16 38=58
+unit	4r	2500	32=-625 34=-487 36=-125 38=437
+unit	4l	1000	31=-250 33=-195 35=-50 37=175
+unit	4l	333	31=-83 33=-64 35=-16 37=58
+unit	4l	2500	31=-625 33=-487 35=-125 37=437
+unit	5r	1000	20=-300
+unit	5r	333	20=-99
+unit	5r	2500	20=-750
+unit	5l	1000	19=-300
+unit	5l	333	19=-99
+unit	5l	2500	19=-750
+unit	6r	1000	22=150 40=-100 42=300
+unit	6r	333	22=49 40=-33 42=99
+unit	6r	2500	22=375 40=-250 42=750
+unit	6l	1000	21=150 39=-100 41=300
+unit	6l	333	21=49 39=-33 41=99
+unit	6l	2500	21=375 39=-250 41=750
+unit	7r	1000	20=130 22=600
+unit	7r	333	20=43 22=199
+unit	7r	2500	20=325 22=1500
+unit	7l	1000	19=130 21=600
+unit	7l	333	19=43 21=199
+unit	7l	2500	19=325 21=1500
+unit	8r	1000	
+unit	8r	333	
+unit	8r	2500	
+unit	8l	1000	
+unit	8l	333	
+unit	8l	2500	
+unit	9r	1000	
+unit	9r	333	
+unit	9r	2500	
+unit	9l	1000	
+unit	9l	333	
+unit	9l	2500	
+unit	10r	1000	9=300 56=-300 62=50
+unit	10r	333	9=99 56=-99 62=16
+unit	10r	2500	9=750 56=-750 62=125
+unit	10l	1000	8=300 55=-300 61=50
+unit	10l	333	8=99 55=-99 61=16
+unit	10l	2500	8=750 55=-750 61=125
+unit	11r	1000	
+unit	11r	333	
+unit	11r	2500	
+unit	11l	1000	
+unit	11l	333	
+unit	11l	2500	
+unit	12r	1000	7=-300 9=50 11=50 16=-10 17=-10 42=50 54=150 56=10 58=50 60=350
+unit	12r	333	7=-99 9=16 11=16 16=-3 17=-3 42=16 54=49 56=3 58=16 60=116
+unit	12r	2500	7=-750 9=125 11=125 16=-25 17=-25 42=125 54=375 56=25 58=125 60=875
+unit	12l	1000	6=-300 8=50 10=50 16=-10 17=-10 41=50 53=150 55=10 57=50 59=350
+unit	12l	333	6=-99 8=16 10=16 16=-3 17=-3 41=16 53=49 55=3 57=16 59=116
+unit	12l	2500	6=-750 8=125 10=125 16=-25 17=-25 41=125 53=375 55=25 57=125 59=875
+unit	13r	1000	
+unit	13r	333	
+unit	13r	2500	
+unit	13l	1000	
+unit	13l	333	
+unit	13l	2500	
+unit	14r	1000	7=-1000 54=30
+unit	14r	333	7=-333 54=9
+unit	14r	2500	7=-2500 54=75
+unit	14l	1000	6=-1000 53=30
+unit	14l	333	6=-333 53=9
+unit	14l	2500	6=-2500 53=75
+unit	15r	1000	9=100 11=-150 16=100 54=50 56=100 58=-50 60=-500
+unit	15r	333	9=33 11=-49 16=33 54=16 56=33 58=-16 60=-166
+unit	15r	2500	9=250 11=-375 16=250 54=125 56=250 58=-125 60=-1250
+unit	15l	1000	8=100 10=-150 16=100 53=50 55=100 57=-50 59=-450
+unit	15l	333	8=33 10=-49 16=33 53=16 55=33 57=-16 59=-149
+unit	15l	2500	8=250 10=-375 16=250 53=125 55=250 57=-125 59=-1125
+unit	16r	1000	11=-300 16=50 58=-200
+unit	16r	333	11=-99 16=16 58=-66
+unit	16r	2500	11=-750 16=125 58=-500
+unit	16l	1000	10=-300 16=50 57=-200
+unit	16l	333	10=-99 16=16 57=-66
+unit	16l	2500	10=-750 16=125 57=-500
+unit	17r	1000	11=300 58=100
+unit	17r	333	11=99 58=33
+unit	17r	2500	11=750 58=250
+unit	17l	1000	10=300 57=100
+unit	17l	333	10=99 57=33
+unit	17l	2500	10=750 57=250
+unit	18r	1000	7=-600 9=-200 11=-400 16=250 17=150 54=-200 58=30 60=-50
+unit	18r	333	7=-199 9=-66 11=-133 16=83 17=49 54=-66 58=9 60=-16
+unit	18r	2500	7=-1500 9=-500 11=-1000 16=625 17=375 54=-500 58=75 60=-125
+unit	18l	1000	6=-600 8=-200 10=-400 16=250 17=150 53=-200 57=30 59=-50
+unit	18l	333	6=-199 8=-66 10=-133 16=83 17=49 53=-66 57=9 59=-16
+unit	18l	2500	6=-1500 8=-500 10=-1000 16=625 17=375 53=-500 57=75 59=-125
+unit	19r	1000	
+unit	19r	333	
+unit	19r	2500	
+unit	19l	1000	
+unit	19l	333	
+unit	19l	2500	
+unit	20r	1000	9=300 11=120 16=-50 17=-100 54=100 56=90 58=100 60=-50
+unit	20r	333	9=99 11=39 16=-16 17=-33 54=33 56=29 58=33 60=-16
+unit	20r	2500	9=750 11=300 16=-125 17=-250 54=250 56=225 58=250 60=-125
+unit	20l	1000	8=300 10=120 16=-50 17=-100 53=100 55=90 57=100 59=-50
+unit	20l	333	8=99 10=39 16=-16 17=-33 53=33 55=29 57=33 59=-16
+unit	20l	2500	8=750 10=300 16=-125 17=-250 53=250 55=225 57=250 59=-125
+unit	21r	1000	
+unit	21r	333	
+unit	21r	2500	
+unit	21l	1000	
+unit	21l	333	
+unit	21l	2500	
+unit	22r	1000	7=-600 9=-30 11=-450 16=150 17=100 54=-250 56=-250 58=-175 60=80
+unit	22r	333	7=-199 9=-9 11=-149 16=49 17=33 54=-83 56=-83 58=-58 60=26
+unit	22r	2500	7=-1500 9=-75 11=-1125 16=375 17=250 54=-625 56=-625 58=-437 60=200
+unit	22l	1000	6=-600 8=-30 10=-450 16=150 17=100 53=-250 55=-250 57=-175 59=80
+unit	22l	333	6=-199 8=-9 10=-149 16=49 17=33 53=-83 55=-83 57=-58 59=26
+unit	22l	2500	6=-1500 8=-75 10=-1125 16=375 17=250 53=-625 55=-625 57=-437 59=200
+unit	23r	1000	7=-80 9=150 11=250 16=-60 17=-80 54=-125 56=50 58=100
+unit	23r	333	7=-26 9=49 11=83 16=-19 17=-26 54=-41 56=16 58=33
+unit	23r	2500	7=-200 9=375 11=625 16=-150 17=-200 54=-312 56=125 58=250
+unit	23l	1000	6=-80 8=150 10=250 16=-60 17=-80 53=-125 55=50 57=100
+unit	23l	333	6=-26 8=49 10=83 16=-19 17=-26 53=-41 55=16 57=33
+unit	23l	2500	6=-200 8=375 10=625 16=-150 17=-200 53=-312 55=125 57=250
+unit	24r	1000	7=-303 9=600 11=220 13=-15 16=-20 17=-30 54=-90 56=125 58=125 60=-175
+unit	24r	333	7=-100 9=199 11=73 13=-4 16=-6 17=-9 54=-29 56=41 58=41 60=-58
+unit	24r	2500	7=-757 9=1500 11=550 13=-37 16=-50 17=-75 54=-225 56=312 58=312 60=-437
+unit	24l	1000	6=-313 8=600 10=220 12=-17 16=-20 17=-30 53=-90 55=125 57=125 59=-175
+unit	24l	333	6=-104 8=199 10=73 12=-5 16=-6 17=-9 53=-29 55=41 57=41 59=-58
+unit	24l	2500	6=-782 8=1500 10=550 12=-42 16=-50 17=-75 53=-225 55=312 57=312 59=-437
+unit	25r	1000	3=50 18=59 42=59 56=-10 58=-150
+unit	25r	333	3=16 18=19 42=19 56=-3 58=-49
+unit	25r	2500	3=125 18=147 42=147 56=-25 58=-375
+unit	25l	1000	3=50 18=59 41=59 55=-10 57=-150
+unit	25l	333	3=16 18=19 41=19 55=-3 57=-49
+unit	25l	2500	3=125 18=147 41=147 55=-25 57=-375
+unit	26r	1000	3=300 54=-50 56=30 58=30 60=-200
+unit	26r	333	3=99 54=-16 56=9 58=9 60=-66
+unit	26r	2500	3=750 54=-125 56=75 58=75 60=-500
+unit	26l	1000	3=300 53=-50 55=30 57=30 59=-200
+unit	26l	333	3=99 53=-16 55=9 57=9 59=-66
+unit	26l	2500	3=750 53=-125 55=75 57=75 59=-500
+unit	27r	1000	3=500 7=250 9=180 11=150 54=-200 56=-70 60=-100
+unit	27r	333	3=166 7=83 9=59 11=49 54=-66 56=-23 60=-33
+unit	27r	2500	3=1250 7=625 9=450 11=375 54=-500 56=-175 60=-250
+unit	27l	1000	3=500 6=250 8=180 10=150 53=-200 55=-70 59=-100
+unit	27l	333	3=166 6=83 8=59 10=49 53=-66 55=-23 59=-33
+unit	27l	2500	3=1250 6=625 8=450 10=375 53=-500 55=-175 59=-250
+unit	28r	1000	
+unit	28r	333	
+unit	28r	2500	
+unit	28l	1000	
+unit	28l	333	
+unit	28l	2500	
+unit	29r	1000	14=180
+unit	29r	333	14=59
+unit	29r	2500	14=450
+unit	29l	1000	14=180
+unit	29l	333	14=59
+unit	29l	2500	14=450
+unit	30r	1000	15=150
+unit	30r	333	15=49
+unit	30r	2500	15=375
+unit	30l	1000	15=150
+unit	30l	333	15=49
+unit	30l	2500	15=375
+unit	31r	1000	
+unit	31r	333	
+unit	31r	2500	
+unit	31l	1000	
+unit	31l	333	
+unit	31l	2500	
+unit	32r	1000	7=-600 9=300 11=700 16=-180 17=-50 54=-50 56=20 58=-50
+unit	32r	333	7=-199 9=99 11=233 16=-59 17=-16 54=-16 56=6 58=-16
+unit	32r	2500	7=-1500 9=750 11=1750 16=-450 17=-125 54=-125 56=50 58=-125
+unit	32l	1000	16=-180 17=-50
+unit	32l	333	16=-59 17=-16
+unit	32l	2500	16=-450 17=-125
+unit	33r	1000	
+unit	33r	333	
+unit	33r	2500	
+unit	33l	1000	
+unit	33l	333	
+unit	33l	2500	
+unit	34r	1000	
+unit	34r	333	
+unit	34r	2500	
+unit	34l	1000	
+unit	34l	333	
+unit	34l	2500	
+unit	35r	1000	
+unit	35r	333	
+unit	35r	2500	
+unit	35l	1000	
+unit	35l	333	
+unit	35l	2500	
+unit	36r	1000	
+unit	36r	333	
+unit	36r	2500	
+unit	36l	1000	
+unit	36l	333	
+unit	36l	2500	
+unit	37r	1000	
+unit	37r	333	
+unit	37r	2500	
+unit	37l	1000	
+unit	37l	333	
+unit	37l	2500	
+unit	38r	1000	62=150
+unit	38r	333	62=49
+unit	38r	2500	62=375
+unit	38l	1000	61=150
+unit	38l	333	61=49
+unit	38l	2500	61=375
+unit	39r	1000	62=-200
+unit	39r	333	62=-66
+unit	39r	2500	62=-500
+unit	39l	1000	61=-200
+unit	39l	333	61=-66
+unit	39l	2500	61=-500
+unit	40r	1000	
+unit	40r	333	
+unit	40r	2500	
+unit	40l	1000	
+unit	40l	333	
+unit	40l	2500	
+unit	41r	1000	
+unit	41r	333	
+unit	41r	2500	
+unit	41l	1000	
+unit	41l	333	
+unit	41l	2500	
+unit	42r	1000	
+unit	42r	333	
+unit	42r	2500	
+unit	42l	1000	
+unit	42l	333	
+unit	42l	2500	
+unit	43r	1000	20=940 22=200
+unit	43r	333	20=313 22=66
+unit	43r	2500	20=2350 22=500
+unit	43l	1000	19=940 21=200
+unit	43l	333	19=313 21=66
+unit	43l	2500	19=2350 21=500
+unit	44r	1000	
+unit	44r	333	
+unit	44r	2500	
+unit	44l	1000	
+unit	44l	333	
+unit	44l	2500	
+unit	45r	1000	
+unit	45r	333	
+unit	45r	2500	
+unit	45l	1000	
+unit	45l	333	
+unit	45l	2500	
+unit	46r	1000	
+unit	46r	333	
+unit	46r	2500	
+unit	46l	1000	
+unit	46l	333	
+unit	46l	2500	
+unit	47r	1000	
+unit	47r	333	
+unit	47r	2500	
+unit	47l	1000	
+unit	47l	333	
+unit	47l	2500	
+unit	48r	1000	
+unit	48r	333	
+unit	48r	2500	
+unit	48l	1000	
+unit	48l	333	
+unit	48l	2500	
+unit	49r	1000	
+unit	49r	333	
+unit	49r	2500	
+unit	49l	1000	
+unit	49l	333	
+unit	49l	2500	
+unit	50r	1000	
+unit	50r	333	
+unit	50r	2500	
+unit	50l	1000	
+unit	50l	333	
+unit	50l	2500	
+unit	51r	1000	49=60000
+unit	51r	333	49=19980
+unit	51r	2500	49=150000
+unit	51l	1000	49=60000
+unit	51l	333	49=19980
+unit	51l	2500	49=150000
+unit	52r	1000	49=-60000
+unit	52r	333	49=-19980
+unit	52r	2500	49=-150000
+unit	52l	1000	49=-60000
+unit	52l	333	49=-19980
+unit	52l	2500	49=-150000
+unit	53r	1000	48=-25090
+unit	53r	333	48=-8354
+unit	53r	2500	48=-62725
+unit	53l	1000	48=-25090
+unit	53l	333	48=-8354
+unit	53l	2500	48=-62725
+unit	54r	1000	48=36000
+unit	54r	333	48=11988
+unit	54r	2500	48=90000
+unit	54l	1000	48=36000
+unit	54l	333	48=11988
+unit	54l	2500	48=90000
+unit	55r	1000	50=-60000
+unit	55r	333	50=-19980
+unit	55r	2500	50=-150000
+unit	55l	1000	50=-60000
+unit	55l	333	50=-19980
+unit	55l	2500	50=-150000
+unit	56r	1000	50=60000
+unit	56r	333	50=19980
+unit	56r	2500	50=150000
+unit	56l	1000	50=60000
+unit	56l	333	50=19980
+unit	56l	2500	50=150000
+unit	57r	1000	48=36000
+unit	57r	333	48=11988
+unit	57r	2500	48=90000
+unit	57l	1000	48=36000
+unit	57l	333	48=11988
+unit	57l	2500	48=90000
+unit	58r	1000	48=-25090
+unit	58r	333	48=-8354
+unit	58r	2500	48=-62725
+unit	58l	1000	48=-25090
+unit	58l	333	48=-8354
+unit	58l	2500	48=-62725
+unit	59r	1000	
+unit	59r	333	
+unit	59r	2500	
+unit	59l	1000	
+unit	59l	333	
+unit	59l	2500	
+unit	60r	1000	
+unit	60r	333	
+unit	60r	2500	
+unit	60l	1000	
+unit	60l	333	
+unit	60l	2500	
+unit	61r	1000	24=60000
+unit	61r	333	24=19980
+unit	61r	2500	24=150000
+unit	61l	1000	23=60000
+unit	61l	333	23=19980
+unit	61l	2500	23=150000
+unit	62r	1000	24=-60000
+unit	62r	333	24=-19980
+unit	62r	2500	24=-150000
+unit	62l	1000	23=-60000
+unit	62l	333	23=-19980
+unit	62l	2500	23=-150000
+unit	63r	1000	20=-300 22=230 26=-40000
+unit	63r	333	20=-99 22=76 26=-13320
+unit	63r	2500	20=-750 22=575 26=-100000
+unit	63l	1000	19=-300 21=230 25=-40000
+unit	63l	333	19=-99 21=76 25=-13320
+unit	63l	2500	19=-750 21=575 25=-100000
+unit	64r	1000	20=250 22=-350 26=40000
+unit	64r	333	20=83 22=-116 26=13320
+unit	64r	2500	20=625 22=-875 26=100000
+unit	64l	1000	19=250 21=-350 25=40000
+unit	64l	333	19=83 21=-116 25=13320
+unit	64l	2500	19=625 21=-875 25=100000

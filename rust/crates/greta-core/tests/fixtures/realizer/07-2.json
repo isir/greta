@@ -1,0 +1,230 @@
+{
+ "fml": "07-emotion-tristesse",
+ "pass": 2,
+ "last": 5.171666667,
+ "signals": [
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "HeadSignal",
+   "e1_0",
+   {
+    "start": 0.05,
+    "attack": 0.698148156,
+    "sustain": 2.564851844,
+    "end": 3.213
+   }
+  ],
+  [
+   "GestureSignal",
+   "e1_1",
+   {
+    "start": 0.05,
+    "ready": 0.05,
+    "stroke-start": 0.05,
+    "stroke": 0.05,
+    "relax": 3.213,
+    "end": 3.397019409
+   }
+  ],
+  [
+   "GazeSignal",
+   "e1_2",
+   {
+    "start": 0.05,
+    "ready": 1.104333333,
+    "relax": 2.158666667,
+    "end": 3.213
+   }
+  ],
+  [
+   "FaceSignal",
+   "e1_3sadness",
+   {
+    "start": 0.05,
+    "attack": 0.65,
+    "decay": 0.95,
+    "sustain": 2.613,
+    "end": 3.213
+   }
+  ],
+  [
+   "HeadSignal",
+   "s1b_0",
+   {
+    "start": 3.213,
+    "attack": 3.463,
+    "sustain": 3.463,
+    "end": 3.713
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.04",
+   "null",
+   0.04,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "e1_0",
+   "null",
+   0.05,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "rest",
+   "null",
+   0.1,
+   null
+  ],
+  [
+   "TorsoKeyframe",
+   "torso",
+   "rest",
+   "null",
+   0.1975,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.64",
+   "null",
+   0.64,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "gazegenerator_46",
+   "null",
+   0.665486435,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "e1_0",
+   "null",
+   0.698148156,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.92",
+   "null",
+   0.92,
+   null
+  ],
+  [
+   "TorsoKeyframe",
+   "torso",
+   "gazegenerator_44",
+   "null",
+   1.0975,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "gazegenerator_46",
+   "null",
+   2.158666667,
+   null
+  ],
+  [
+   "TorsoKeyframe",
+   "torso",
+   "rest",
+   "null",
+   2.206166667,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "e1_0",
+   "null",
+   2.564851844,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.6",
+   "null",
+   2.6,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "gazegenerator_47",
+   "null",
+   2.724153102,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_3.2",
+   "null",
+   3.2,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.213,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.463,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   3.713,
+   null
+  ],
+  [
+   "TorsoKeyframe",
+   "torso",
+   "restgenerator_45",
+   "null",
+   5.171666667,
+   null
+  ]
+ ]
+}

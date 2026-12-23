@@ -104,6 +104,27 @@ async def test_stop_while_speaking_reports_stopped():
     assert [e.type for e in ends] == ["stopped"]
 
 
+async def test_dead_ends_the_wait():
+    c = make_client()
+    rid = await c.speak("<fml-apml/>")
+    await c.stop(rid)
+    feedback(c, rid, "dead", "1500")
+    event = await c.wait(rid, 1)
+    assert (event.type, event.t) == ("dead", 1.5)
+
+
+async def test_dead_before_the_start_fires_no_callback():
+    c = make_client()
+    ends = []
+    c.on_speech_end(ends.append)
+    # Queued behind another one, then swept away by a request that replaces both.
+    rid = await c.speak("<fml-apml/>")
+    feedback(c, rid, "dead")
+    assert ends == []
+    assert (await c.wait(rid, 1)).type == "dead"
+    assert await c.stop() == []
+
+
 async def test_async_callback():
     c = make_client()
     got = asyncio.Event()

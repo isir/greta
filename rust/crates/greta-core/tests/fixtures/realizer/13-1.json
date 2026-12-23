@@ -1,0 +1,68 @@
+{
+ "fml": "13-accents-fr",
+ "pass": 1,
+ "last": 8.64,
+ "signals": [
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "FaceSignal",
+   "s1b_0frown",
+   {
+    "start": 8.163,
+    "attack": 8.363,
+    "decay": 8.463,
+    "sustain": 8.463,
+    "end": 8.663
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_8.16",
+   "null",
+   8.16,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_8.36",
+   "null",
+   8.36,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_8.44",
+   "null",
+   8.44,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_8.64",
+   "null",
+   8.64,
+   null
+  ]
+ ]
+}

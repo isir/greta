@@ -1,0 +1,19 @@
+{
+ "fml": "12-deux-phrases",
+ "fml_sha256": "951f4f8cb447802446f39be229ff5cefbeca4d615aea2e3a909542ec9846e737",
+ "pass": 3,
+ "request_id": "jtdb4c72a5d4c5",
+ "bml": [
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<bml xmlns=\"http://www.mindmakers.org/projects/BML\" character=\"Greta\"\n    composition=\"blend\" reaction_duration=\"NONE\" reaction_type=\"NONE\" social_attitude=\"neutral\">\n    <speech xmlns=\"\" id=\"s1\" language=\"english\" start=\"0.0\" text=\"\"\n        type=\"SAPI4\" voice=\"marytts\">\n        <description level=\"1\" type=\"gretabml\">\n            <reference>tmp/from-fml-apml.pho</reference>\n        </description>\n        <tm id=\"tm1\"/>First sentence.\n\t\t\t<tm id=\"tm2\"/>\n        <boundary end=\"s1:tm2+0.5\" id=\"s1b\" start=\"s1:tm2\" type=\"LL\"/>\n    </speech>\n    <head end=\"2.626\" id=\"s1b_0\" lexeme=\"Down_Left\" start=\"2.126\">\n        <description priority=\"1\" type=\"gretabml\">\n            <reference>DOWN_LEFT</reference>\n            <intensity>1.000</intensity>\n            <SPC.value>0.400</SPC.value>\n            <TMP.value>-0.700</TMP.value>\n            <FLD.value>0.000</FLD.value>\n            <PWR.value>-0.500</PWR.value>\n            <REP.value>0.000</REP.value>\n            <OPN.value>0.000</OPN.value>\n            <TEN.value>0.000</TEN.value>\n        </description>\n    </head>\n    <speech xmlns=\"\" id=\"s2\" language=\"english\" start=\"s1:end+0.3\"\n        text=\"\" type=\"SAPI4\" voice=\"marytts\">\n        <description level=\"1\" type=\"gretabml\">\n            <reference>tmp/from-fml-apml.pho</reference>\n        </description>\n        <tm id=\"tm1\"/>And here is the second one.\n\t\t\t<tm id=\"tm2\"/>\n        <boundary end=\"s2:tm2+0.5\" id=\"s2b\" start=\"s2:tm2\" type=\"LL\"/>\n    </speech>\n    <face amount=\"1.000\" end=\"5.464\" id=\"s2b_0\" start=\"4.964\">\n        <lexeme lexeme=\"neutral\"/>\n    </face>\n</bml>\n"
+ ],
+ "feedback": [
+  "start",
+  "end"
+ ],
+ "start_ms": 287867,
+ "end_ms": 293303,
+ "audio_start_s": 287.862,
+ "audio_bytes": 149292,
+ "audio_sha256": "4ac13fa89a52967e39474312be94ddb5440f8b2f1c520de07a2a2d3601cb9a54",
+ "end_after_audio_ms": 5441
+}

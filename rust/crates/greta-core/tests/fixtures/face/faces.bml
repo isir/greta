@@ -1,0 +1,54 @@
+request overlap
+<bml composition="blend">
+<face id="n_0" start="0.200" end="2.200" amount="1.000"><lexeme lexeme="joy"/></face>
+<face id="n_1" start="1.000" end="3.000" amount="1.000"><lexeme lexeme="surprise"/></face>
+</bml>
+request inside
+<bml composition="blend">
+<face id="n_0" start="0.200" end="3.200" amount="1.000"><lexeme lexeme="joy"/></face>
+<face id="n_1" start="1.000" end="2.000" amount="1.000"><lexeme lexeme="sadness"/></face>
+</bml>
+request same-frames
+<bml composition="blend">
+<face id="n_0" start="0.500" end="2.000" amount="0.700"><lexeme lexeme="joy"/></face>
+<face id="n_1" start="0.500" end="2.000" amount="1.000"><lexeme lexeme="surprise"/></face>
+</bml>
+request no-time
+<bml composition="blend">
+<face id="n_0" start="1.000" end="1.000" amount="1.000"><lexeme lexeme="joy"/></face>
+</bml>
+request one-frame
+<bml composition="blend">
+<face id="n_0" start="1.000" end="1.050" amount="1.000"><lexeme lexeme="joy"/></face>
+</bml>
+request in-a-row
+<bml composition="blend">
+<face id="n_0" start="0.200" end="1.200" amount="1.000"><lexeme lexeme="joy"/></face>
+<face id="n_1" start="1.200" end="2.200" amount="1.000"><lexeme lexeme="sadness"/></face>
+</bml>
+request face-gaze
+<bml composition="blend">
+<face id="n_0" start="0.200" end="2.200" amount="1.000"><lexeme lexeme="joy"/></face>
+<gaze id="n_1" start="0.500" end="2.500" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request face-unknown-gaze
+<bml composition="blend">
+<face id="n_0" start="0.200" end="2.200" amount="1.000"><lexeme lexeme="joy"/></face>
+<gaze id="n_1" start="0.500" end="1.500" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request unknown-face-gaze
+<bml composition="blend">
+<face id="n_0" start="0.200" end="0.700" amount="1.000"><lexeme lexeme="frown"/></face>
+<gaze id="n_1" start="0.500" end="2.500" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request two-gazes
+<bml composition="blend">
+<gaze id="n_0" start="1.000" end="2.600" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+<gaze id="n_1" start="0.200" end="1.400" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request two-gazes-face
+<bml composition="blend">
+<gaze id="n_0" start="1.000" end="2.600" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+<gaze id="n_1" start="0.200" end="1.400" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+<face id="n_2" start="0.500" end="1.500" amount="1.000"><lexeme lexeme="joy"/></face>
+</bml>

@@ -1,0 +1,118 @@
+{
+ "fml": "12-deux-phrases",
+ "pass": 1,
+ "last": 5.464,
+ "signals": [
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "FaceSignal",
+   "s1b_0neutral",
+   {
+    "start": 2.126,
+    "attack": 2.326,
+    "decay": 2.426,
+    "sustain": 2.426,
+    "end": 2.626
+   }
+  ],
+  [
+   "SpeechSignal",
+   "s2",
+   {
+    "start": 0.3,
+    "end": 0.3
+   }
+  ],
+  [
+   "HeadSignal",
+   "s2b_0",
+   {
+    "start": 4.964,
+    "attack": 5.214,
+    "sustain": 5.214,
+    "end": 5.464
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.12",
+   "null",
+   2.12,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.32",
+   "null",
+   2.32,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.4",
+   "null",
+   2.4,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.6",
+   "null",
+   2.6,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s2b_0",
+   "null",
+   4.964,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s2b_0",
+   "null",
+   5.214,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s2b_0",
+   "null",
+   5.464,
+   null
+  ]
+ ]
+}

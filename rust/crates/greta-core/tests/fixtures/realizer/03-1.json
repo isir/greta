@@ -1,0 +1,262 @@
+{
+ "fml": "03-geste-pointage",
+ "pass": 1,
+ "last": 2.538,
+ "signals": [
+  [
+   "GestureSignal",
+   "d1_0",
+   {
+    "start": 0.0,
+    "ready": 0.05,
+    "stroke-start": 0.05,
+    "stroke": 0.22124116,
+    "relax": 2.038,
+    "end": 2.444051608
+   }
+  ],
+  [
+   "SpeechSignal",
+   "s1",
+   {
+    "start": 0.0,
+    "end": 0.0
+   }
+  ],
+  [
+   "HeadSignal",
+   "d1_1",
+   {
+    "start": 0.05,
+    "attack": 0.827777779,
+    "sustain": 1.260222221,
+    "end": 2.038
+   }
+  ],
+  [
+   "TorsoSignal",
+   "d1_2",
+   {
+    "start": 0.05,
+    "attack": 0.867950188,
+    "sustain": 2.038,
+    "end": 2.038
+   }
+  ],
+  [
+   "FaceSignal",
+   "d1_3neutral",
+   {
+    "start": 0.05,
+    "attack": 0.65,
+    "decay": 0.95,
+    "sustain": 1.438,
+    "end": 2.038
+   }
+  ],
+  [
+   "HeadSignal",
+   "s1b_0",
+   {
+    "start": 2.038,
+    "attack": 2.288,
+    "sustain": 2.288,
+    "end": 2.538
+   }
+  ]
+ ],
+ "keyframes": [
+  [
+   "GestureKeyframe",
+   "gesture",
+   "d1_0-start-left",
+   "useless",
+   0.0,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "d1_0-start-right",
+   "useless",
+   0.0,
+   null
+  ],
+  [
+   "SpeechKeyframe",
+   "speech",
+   "null",
+   "",
+   0.0,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.04",
+   "null",
+   0.04,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "d1_0-stroke-left",
+   "useless",
+   0.05,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "d1_0-stroke-right",
+   "useless",
+   0.05,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "d1_1",
+   "null",
+   0.05,
+   null
+  ],
+  [
+   "TorsoKeyframe",
+   "torso",
+   "rest",
+   "null",
+   0.05,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "d1_0-stroke-left",
+   "stroke_end",
+   0.22124116,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "d1_0-stroke-right",
+   "stroke_end",
+   0.22124116,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.64",
+   "null",
+   0.64,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "d1_1",
+   "null",
+   0.827777779,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_0.92",
+   "null",
+   0.92,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "d1_1",
+   "null",
+   1.260222221,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_1.4000000000000001",
+   "null",
+   1.4,
+   null
+  ],
+  [
+   "AUKeyFrame",
+   "face",
+   "AUs_at_2.0",
+   "null",
+   2.0,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "d1_0-relax-left",
+   "stroke_end",
+   2.038,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "d1_0-relax-right",
+   "stroke_end",
+   2.038,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   2.038,
+   null
+  ],
+  [
+   "TorsoKeyframe",
+   "torso",
+   "d1_2",
+   "null",
+   2.038,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   2.288,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "d1_0-end-left",
+   "useless",
+   2.444051608,
+   null
+  ],
+  [
+   "GestureKeyframe",
+   "gesture",
+   "d1_0-end-right",
+   "useless",
+   2.444051608,
+   null
+  ],
+  [
+   "HeadKeyframe",
+   "head",
+   "s1b_0",
+   "null",
+   2.538,
+   null
+  ]
+ ]
+}

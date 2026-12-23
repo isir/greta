@@ -50,6 +50,8 @@ bin/Common/Lib/Internal/*.TXT
 bin/Common/Lib/External/apache-activemq-5.15.14/data
 
 bin/Common/Data/CereProc/*
+# The voices archive unpacks to this spelling; its .key, .crt and .pem must not be seen by git either
+bin/Common/Data/Cereproc/
 
 bin/Common/Data/**/api_key.txt
 bin/Common/Data/**/SPEECH_KEY.txt
@@ -121,3 +123,18 @@ bin/output/
 
 # Captures written by tests/test_reference.py when a reference test fails
 tests/output/
+
+# Rust port (rust/): build output
+rust/target/
+
+# Proprietary CereProc SDK, voices and licences: never committed. Paths come from the environment
+# (see rust/README.md, "CereProc"): CEREPROC_SDK_DIR, CEREPROC_VOICE, CEREPROC_LICENSE.
+cerevoice_sdk*/
+**/cereproc-sdk/
+*.voice
+*.lic
+
+# Characters made by greta-avatar convert: on this computer only, their licence is open
+renderer/characters/
+# Written by Godot
+renderer/godot/.godot/

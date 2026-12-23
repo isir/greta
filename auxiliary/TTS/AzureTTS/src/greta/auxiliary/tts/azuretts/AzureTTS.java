@@ -465,9 +465,27 @@ public class AzureTTS extends CharacterDependentAdapter implements TTS {
         if (server != null && server.isAlive()) {
             return;
         }
-        server = pythonScript("azuretts_server.py").redirectErrorStream(true).start();
+        server = workerProcess().redirectErrorStream(true).start();
         serverInput = server.getOutputStream();
         serverOutput = new BufferedReader(new InputStreamReader(server.getInputStream(), StandardCharsets.UTF_8));
+    }
+
+    /** Environment variable naming another worker program (absolute path, no arguments), e.g. the Rust one. */
+    public static final String WORKER_VARIABLE = "GRETA_TTS_WORKER";
+
+    /**
+     * The worker to start: the program named by GRETA_TTS_WORKER when it is set and not empty, run like
+     * azuretts_server.py (same folder, environment and protocol); otherwise azuretts_server.py with uv.
+     */
+    static ProcessBuilder workerProcess() {
+        String worker = System.getenv(WORKER_VARIABLE);
+        if (worker == null || worker.isEmpty()) {
+            return pythonScript("azuretts_server.py");
+        }
+        ProcessBuilder builder = new ProcessBuilder(worker);
+        builder.directory(SCRIPTS_DIR.toFile());
+        builder.environment().put("PYTHONIOENCODING", "utf-8");
+        return builder;
     }
 
     /**

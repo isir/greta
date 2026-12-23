@@ -1,0 +1,55 @@
+open	load cerevoice_Gudrun_48k_standard.voice there=true as_java=true
+open	load cerevoice_Gudrun_48k_standard.voice there=true as_java=true
+speech	sentences.xml	marks
+heard	speak <?xml version="1.0" encoding="UTF-8"?>\n<speak version="1.0" xml:lang="en-US" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis/synthesis.xsd"><prosody pitch="0.0%" rate="0.0%"><mark name="tm1"/>One <mark name="tm2"/><break time="500ms"/>two <mark name="tm3"/>three.<mark name="tm4"/><mark name="end"/></prosody></speak>
+marks	start=0.0	tm1=0.0	tm2=0.273	tm3=1.038	tm4=1.395	end=1.395
+phonemes	pause=0.05	e=0.05399999999999999	o=0.09100000000000001	E1=0.07800000000000001	pause=0.5	w=0.052999999999999936	e=0.10400000000000009	e=0.10799999999999998	w=0.052999999999999936	e=0.05899999999999994	e=0.08900000000000019	E1=0.07799999999999985	E1=0.07800000000000007	pause=0.08000000000000007
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	141600	1.475	8468e9c76815681199f03502efa29adf2d3069ed013eda08673ef23f5d8c7c22
+speech	sentences.xml	phones
+heard	speak <?xml version="1.0" encoding="UTF-8"?>\n<speak version="1.0" xml:lang="en-US" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis/synthesis.xsd"><prosody pitch="0.0%" rate="0.0%"><mark name="tm1"/>phones <mark name="tm2"/><mark name="end"/></prosody></speak>
+marks	start=0.0	tm1=0.0	tm2=0.32	end=0.32
+phonemes	pause=0.05	e=0.0029999999999999957	e=0.0030000000000000027	e=0.0029999999999999957	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.002999999999999989	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.002999999999999989	a1=0.0030000000000000027	e=0.0030000000000000027	E1=0.0030000000000000027	E1=0.0030000000000000027	a=0.0030000000000000027	e=0.002999999999999989	e=0.0030000000000000027	e=0.0030000000000000027	b=0.0030000000000000027	e=0.0030000000000000027	d=0.002999999999999989	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	f=0.002999999999999975	g=0.0030000000000000027	h=0.0030000000000000027	i=0.0030000000000000027	e=0.0030000000000000027	i=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	k=0.0030000000000000027	l=0.002999999999999975	m=0.0030000000000000027	n=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	o=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	o=0.0030000000000000027	o=0.0015000000000000013	i=0.0015000000000000013	e=0.0030000000000000027	e=0.002999999999999975	e=0.0030000000000000027	p=0.0030000000000000027	r=0.0030000000000000027	e=0.0030000000000000027	s=0.0030000000000000027	e=0.0030000000000000027	pause=0.0030000000000000027	t=0.0030000000000000027	th=0.0030000000000000027	u=0.002999999999999975	e=0.0030000000000000027	u1=0.0030000000000000027	u1=0.0030000000000000027	u=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	v=0.0030000000000000027	w=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	y=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	e=0.002999999999999947	e=0.0030000000000000027	e=0.0030000000000000027	z=0.0030000000000000027	e=0.0030000000000000027	pause=0.0030000000000000027	tS=0.0030000000000000027	SS=0.0030000000000000027	E1=0.0030000000000000027	O1=0.0030000000000000027	q=0.0030000000000000027	e=0.0030000000000000027	e=0.0030000000000000027	pause=0.08000000000000002
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	38400	0.4	142e29df2b70e97753816e29eb7353c0370f3b9415d1b5be03bfea69b3751615
+speech	sentences.xml	accents
+heard	speak <?xml version="1.0" encoding="UTF-8"?>\n<speak version="1.0" xml:lang="en-US" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis/synthesis.xsd"><prosody pitch="0.0%" rate="0.0%"><mark name="tm1"/>I <mark name="tm2"/><emphasis level="strong">really </emphasis><mark name="tm3"/>mean it. <mark name="tm4"/> <mark name="end"/></prosody></speak>
+marks	start=0.0	tm1=0.0	tm2=0.142	tm3=0.571	tm4=1.023	end=1.023
+phonemes	pause=0.05	o=0.04599999999999999	i=0.04599999999999999	e=0.08900000000000002	E1=0.07799999999999999	e=0.08000000000000002	e=0.056999999999999995	e=0.056999999999999995	u=0.06799999999999995	e=0.07400000000000007	E1=0.07799999999999996	e=0.08000000000000007	o=0.09099999999999997	e=0.07599999999999996	w=0.052999999999999936	pause=0.08000000000000007
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	105888	1.103	405070ca333648439312ec59c458722fd9b9a2cf554ce47f1b32cda26a20341e
+speech	sentences.xml	special
+heard	speak <?xml version="1.0" encoding="UTF-8"?>\n<speak version="1.0" xml:lang="en-US" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis/synthesis.xsd"><prosody pitch="0.0%" rate="0.0%"><mark name="tm1"/>Tom &amp; "Jerry" 'said' <break time="30ms"/> à l'été ok<mark name="tm2"/><mark name="end"/></prosody></speak>
+marks	start=0.0	tm1=0.0	tm2=1.857	end=1.857
+phonemes	pause=0.05	e=0.06899999999999999	e=0.10800000000000001	e=0.07399999999999998	e=0.08000000000000002	e=0.07400000000000001	e=0.05499999999999999	z=0.10899999999999999	E1=0.07799999999999996	e=0.08900000000000008	e=0.08899999999999997	u=0.06799999999999995	k=0.10599999999999998	e=0.08000000000000007	e=0.07600000000000007	e=0.06099999999999994	pause=0.030000000000000027	s=0.06899999999999995	e=0.05699999999999994	e=0.08200000000000007	w=0.052999999999999936	e=0.08200000000000007	e=0.1080000000000001	e=0.10999999999999988	pause=0.08000000000000007
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	185952	1.937	204b02b06dded8d9e9c33e628f8a3e4619ba9e9d284af9097eca55ee17cbc6a0
+speech	sentences.xml	injected
+heard	speak <?xml version="1.0" encoding="UTF-8"?>\n<speak version="1.0" xml:lang="en-US" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis/synthesis.xsd"><prosody pitch="0.0%" rate="0.0%"><mark name="tm1"/>one <mark name="cprc_x"/> two <mark name="extra"/> three <mark name="tm2"/><mark name="end"/></prosody></speak>
+marks	start=0.0	tm1=0.0	tm2=0.592	end=0.949
+phonemes	pause=0.05	e=0.108	o=0.091	E1=0.07800000000000001	w=0.05299999999999999	e=0.10399999999999998	e=0.10799999999999998	w=0.05300000000000005	e=0.05899999999999994	e=0.08900000000000008	E1=0.07799999999999996	E1=0.07799999999999996	pause=0.07999999999999996
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	98784	1.029	ba66c4b45d04ebe397b25dfd255e3862675771b6a143788ee42be17c4e9f7f89
+speech	sentences.xml	emoji
+heard	speak <?xml version="1.0" encoding="UTF-8"?>\n<speak version="1.0" xml:lang="en-US" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis/synthesis.xsd"><prosody pitch="0.0%" rate="0.0%"><mark name="tm1"/>Bravo &#x1f600; <mark name="tm2"/>encore &#x1f389; <mark name="tm3"/><mark name="end"/></prosody></speak>
+marks	start=0.0	tm1=0.0	tm2=0.603	tm3=1.237	end=1.237
+phonemes	pause=0.05	e=0.043	e=0.089	e=0.08000000000000002	e=0.08699999999999997	e=0.10800000000000004	f=0.05099999999999999	e=0.09499999999999997	E1=0.07800000000000007	o=0.09099999999999997	i=0.04399999999999993	e=0.1080000000000001	e=0.08899999999999986	E1=0.07800000000000007	f=0.050999999999999934	e=0.0950000000000002	pause=0.07999999999999985
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	126432	1.317	31d2d38c895853e8e9abf00d4a9a9333d0e1953bfdffbdd7f3b1382464ba3ea0
+speech	sentences.xml	short
+heard	speak <?xml version="1.0" encoding="UTF-8"?>\n<speak version="1.0" xml:lang="en-US" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis/synthesis.xsd"><prosody pitch="0.0%" rate="0.0%"><mark name="tm1"/>a<mark name="tm2"/><mark name="end"/></prosody></speak>
+marks	start=0.0	tm1=0.0	tm2=0.13	end=0.13
+phonemes	pause=0.05	e=0.08	pause=0.07999999999999999
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	20160	0.21	c424f9ebacc4639afa44590df69897104d3a101f2589b823c078dacf33a6c9c3
+speech	sentences.xml	silent
+heard	speak <?xml version="1.0" encoding="UTF-8"?>\n<speak version="1.0" xml:lang="en-US" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis/synthesis.xsd"><prosody pitch="0.0%" rate="0.0%"><mark name="tm1"/><mark name="tm2"/><mark name="end"/></prosody></speak>
+marks	start=0.0	tm1=0.0	tm2=0.0	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5
+speech	sentences.xml	unspeakable
+heard	speak <?xml version="1.0" encoding="UTF-8"?>\n<speak version="1.0" xml:lang="en-US" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/10/synthesis http://www.w3.org/TR/speech-synthesis/synthesis.xsd"><prosody pitch="0.0%" rate="0.0%"><mark name="tm1"/>quite unspeakable things <mark name="tm2"/><mark name="end"/></prosody></speak>
+marks	start=0.0	tm1=0.0	tm2=0.826	end=0.826
+phonemes	pause=0.05	t=0.072	e=0.07	e=0.07600000000000001	w=0.05299999999999999	E1=0.07800000000000001	w=0.05299999999999999	e=0.059	e=0.07599999999999996	o=0.09100000000000008	e=0.041999999999999926	k=0.10599999999999998	pause=0.08000000000000007
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	86976	0.906	1c1ba61bb3b7aa59fd7b3c9986c2034ad4795f687e897e76d0ce2aea295b789c
+speech	sentences.xml	exception
+marks	start=0.0	tm1=none	tm2=none	end=0.0
+phonemes
+audio	none
+speech	sentences.xml	refused
+marks	start=0.0	tm1=none	tm2=none	end=0.0
+phonemes	pause=0.10000000149011612	pause=0.10000000149011612	pause=0.10000000149011612
+audio	PCM_SIGNED 48000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian	192	0.002	5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5

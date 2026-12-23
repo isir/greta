@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fml-apml>
+	<bml>
+		<speech id="strong" start="0.0"><tm id="tm1"/>I <tm id="tm2"/>really <tm id="tm3"/>mean it. <tm id="tm4"/>
+			<pitchaccent id="a1" type="Hstar" level="strong" start="strong:tm2" end="strong:tm3" importance="0.8"/>
+		</speech>
+		<speech id="over" start="0.0"><tm id="tm1"/>One <tm id="tm2"/>two <tm id="tm3"/>three.<tm id="tm4"/>
+			<pitchaccent id="a2" type="Lstar" level="medium" start="over:tm1" end="over:tm3"/>
+		</speech>
+		<speech id="weak" start="0.0"><tm id="tm1"/>Weak <tm id="tm2"/>reduced <tm id="tm3"/>none <tm id="tm4"/>unknown <tm id="tm5"/>
+			<pitchaccent id="a3" type="L*" level="weak" start="weak:tm1" end="weak:tm2"/>
+			<pitchaccent id="a4" type="l*+h" level="Reduced" start="weak:tm2" end="weak:tm3"/>
+			<pitchaccent id="a5" type="LplusHstar" level="none" start="weak:tm3" end="weak:tm4"/>
+			<pitchaccent id="a6" type="foo" level="loud" start="weak:tm4" end="weak:tm5"/>
+		</speech>
+		<speech id="types" start="0.0"><tm id="tm1"/>A <tm id="tm2"/>B <tm id="tm3"/>C <tm id="tm4"/>
+			<pitchaccent id="a7" type="HstarplusL" start="types:tm1" end="types:tm2"/>
+			<pitchaccent id="a8" type="H+L*" start="types:tm2" end="types:tm3"/>
+			<pitchaccent id="a9" start="types:tm3" end="types:tm4"/>
+		</speech>
+		<speech id="noend" start="0.0"><tm id="tm1"/>Up to <tm id="tm2"/>the end.<tm id="tm3"/>
+			<pitchaccent id="a10" type="Lstar" level="strong" start="noend:tm2"/>
+		</speech>
+		<speech id="noend2" start="0.0"><tm id="tm1"/>Another one.<tm id="tm2"/>
+			<pitchaccent id="a11" type="Hstar" level="strong" start="noend2:tm1"/>
+		</speech>
+		<speech id="nowhere" start="0.0"><tm id="tm1"/>The end is <tm id="tm2"/>not a marker.<tm id="tm3"/>
+			<pitchaccent id="a12" type="Hstar" level="strong" start="nowhere:tm2" end="nowhere:tm9"/>
+		</speech>
+		<speech id="case" start="0.0"><tm id="tm1"/>Case <tm id="tm2"/>counts <tm id="tm3"/>here.<tm id="tm4"/>
+			<pitchaccent id="a13" type="Hstar" level="strong" start="CASE:TM1" end="case:TM2"/>
+			<pitchaccent id="a14" type="Hstar" level="moderate" start="case:tm3" end="CASE:tm4"/>
+		</speech>
+		<speech id="offset" start="0.0"><tm id="tm1"/>With <tm id="tm2"/>offsets.<tm id="tm3"/>
+			<pitchaccent id="a15" type="Hstar" level="strong" start="offset:tm1+0.25" end="offset:tm2+0.5" importance="2"/>
+		</speech>
+		<speech id="empty" start="0.0"><tm id="tm1"/>Nothing <tm id="tm2"/><tm id="tm3"/>inside.<tm id="tm4"/>
+			<pitchaccent id="a16" type="Hstar" level="strong" start="empty:tm2" end="empty:tm3"/>
+		</speech>
+		<speech id="break" start="0.0"><tm id="tm1"/>With a <tm id="tm2"/>break <tm id="tm3"/>inside <tm id="tm4"/>&amp; out.<tm id="tm5"/>
+			<boundary type="LL" id="b1" start="break:tm2" end="break:tm2+0.5"/>
+			<pitchaccent id="a17" type="Hstar" level="strong" start="break:tm2" end="break:tm4"/>
+			<boundary type="L" id="b2" start="break:tm3"/>
+		</speech>
+		<speech id="overlap" start="0.0"><tm id="tm1"/>First <tm id="tm2"/>then <tm id="tm3"/>second <tm id="tm4"/>last.<tm id="tm5"/>
+			<pitchaccent id="a18" type="Hstar" level="strong" start="overlap:tm1" end="overlap:tm3"/>
+			<pitchaccent id="a19" type="Hstar" level="moderate" start="overlap:tm2" end="overlap:tm4"/>
+		</speech>
+		<speech id="twice" start="0.0"><tm id="tm1"/>Two at <tm id="tm2"/>one marker.<tm id="tm3"/>
+			<pitchaccent id="a20" type="Hstar" level="strong" start="twice:tm1" end="twice:tm2"/>
+			<pitchaccent id="a21" type="Lstar" level="weak" start="twice:tm1" end="twice:tm3"/>
+		</speech>
+		<speech id="skipped" start="0.0"><tm id="tm1"/>Neither <tm id="tm2"/>counts.<tm id="tm3"/>
+			<pitchaccent type="Hstar" level="strong" start="skipped:tm1" end="skipped:tm2"/>
+			<pitchaccent id="a22" type="Hstar" level="strong" end="skipped:tm2"/>
+		</speech>
+		<speech id="s1" start="0.0"><tm id="tm1"/>The marker <tm id="end"/>named end.<tm id="tm3"/>
+			<pitchaccent id="a23" type="Hstar" level="strong" start="s1:tm1"/>
+			<PitchAccent id="a24" type="Hstar" level="strong" start="s1:tm3"/>
+		</speech>
+		<speech id="lost" start="0.0"><tm id="tm1"/>Nothing <tm id="tm2"/>starts <tm id="tm3"/>here.<tm id="tm4"/>
+			<pitchaccent id="a25" type="Hstar" level="strong" start="lost:tm0" end="lost:tm1"/>
+			<boundary type="LL" id="b3" start="lost:tm9" end="lost:tm9+0.5"/>
+			<pitchaccent id="a26" type="Hstar" level="weak" start="s1:tm1" end="lost:tm4"/>
+			<boundary type="L" id="b4" start="0.5" end="1"/>
+			<pitchaccent id="a27" type="Hstar" level="none" start="0.25" end="lost:tm4"/>
+		</speech>
+	</bml>
+	<fml>
+		<certainty id="c1" type="uncertain" start="s1:tm1" end="s1:tm3" importance="0.7" intensity="0.4"/>
+		<Certainty id="c2" start="s1:tm1" end="s1:tm3"/>
+	</fml>
+</fml-apml>

@@ -1,0 +1,28 @@
+request short
+<bml composition="blend">
+<gaze id="e_0" start="0.500" end="1.400" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request shorter
+<bml composition="blend">
+<gaze id="e_0" start="0.500" end="0.600" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request apart
+<bml composition="blend">
+<gaze id="e_0" start="4.000" end="7.000" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+<gaze id="e_1" start="0.200" end="3.200" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request crossing-gazes
+<bml composition="blend">
+<gaze id="e_0" start="1.000" end="4.500" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+<gaze id="e_1" start="0.200" end="3.200" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+</bml>
+request late-nod
+<bml composition="blend">
+<gaze id="e_0" start="0.200" end="2.600" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+<head id="h_0" lexeme="Nod_Big" start="2.000" end="4.400"><description priority="1" type="gretabml"><reference>Nod_Big</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
+request early-nod
+<bml composition="blend">
+<gaze id="e_0" start="1.200" end="4.200" offsetAngle="0.0" offsetDirection="FRONT" target=""/>
+<head id="h_0" lexeme="Nod_Big" start="0.200" end="2.600"><description priority="1" type="gretabml"><reference>Nod_Big</reference><intensity>1.000</intensity><SPC.value>1.000</SPC.value><TMP.value>1.000</TMP.value><FLD.value>1.000</FLD.value><PWR.value>0.800</PWR.value><REP.value>0.000</REP.value><OPN.value>0.000</OPN.value><TEN.value>0.000</TEN.value></description></head>
+</bml>
